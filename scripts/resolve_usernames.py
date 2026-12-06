@@ -6,6 +6,7 @@ from typing import Optional
 import pandas as pd
 import requests
 
+
 def load_env_file(env_path: str = ".env") -> None:
     if not os.path.exists(env_path):
         return
@@ -18,6 +19,7 @@ def load_env_file(env_path: str = ".env") -> None:
             key = key.strip()
             val = val.strip().strip('"').strip("'")
             os.environ.setdefault(key, val)
+
 
 def sleep_interruptible(seconds: float) -> None:
     end_time = time.monotonic() + max(seconds, 0.0)
@@ -37,7 +39,10 @@ def fetch_github_name(username: str, session: requests.Session) -> tuple[Optiona
 
         if resp.status_code == 200:
             data = resp.json()
-            return data.get("name"), remaining_quota
+            raw_name = data.get("name")
+            if isinstance(raw_name, str) and raw_name.strip():
+                return raw_name.strip(), remaining_quota
+            return None, remaining_quota
 
         if resp.status_code == 404:
             return None, remaining_quota
@@ -102,9 +107,9 @@ def main() -> None:
     # df for already existing names
     known_df = df.dropna(subset=["username", "github_name"])
     known_names = {
-        str(row["username"]): row["github_name"]
+        str(row["username"]): str(row["github_name"])
         for _, row in known_df.iterrows()
-        if str(row["username"]).strip() != ""
+        if str(row["username"]).strip() != "" and str(row["github_name"]).strip() != ""
     }
 
     unique_users = [
@@ -117,7 +122,7 @@ def main() -> None:
     print(f"{year}{month:02d} has {mask.sum()} rows and {len(unique_users)} unique users")
     print(f"{len(unique_users) - len(to_fetch)} users already in csv")
 
-    resolved_this_run: dict[str, Optional[str]] = {}
+    resolved_this_run: dict[str, str] = {}
 
     def apply_updates() -> None:
         combined_map = {**known_names, **resolved_this_run}
@@ -142,7 +147,7 @@ def main() -> None:
         try:
             for idx, username in enumerate(to_fetch, start=1):
                 real_name, remaining_quota = fetch_github_name(username, session)
-                resolved_this_run[username] = real_name
+                resolved_this_run[username] = real_name if real_name else username
 
                 if idx % 100 == 0 or idx == len(to_fetch):
                     print(f"fetched {idx}/{len(to_fetch)} (remaining quota: {remaining_quota})")
@@ -152,12 +157,12 @@ def main() -> None:
             print("\nctrl+c hit")
             apply_updates()
             write_csv(df, out_csv)
-            print(f"usernames saved")
+            print("usernames saved")
             sys.exit()
 
     apply_updates()
     write_csv(df, out_csv)
-    print(f"usernames saved")
+    print("usernames saved")
 
 
 if __name__ == "__main__":
