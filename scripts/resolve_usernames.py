@@ -155,14 +155,14 @@ def main() -> None:
                 sleep_interruptible(0.08)
         except KeyboardInterrupt:
             print("\nctrl+c hit")
+        except Exception as exc:
+            print(f"\nerror occurred: {exc}")
+            raise
+        finally:
             apply_updates()
             write_csv(df, out_csv)
             print("usernames saved")
-            sys.exit()
-
-    apply_updates()
-    write_csv(df, out_csv)
-    print("usernames saved")
+            sys.exit(0)
 
 
 if __name__ == "__main__":
