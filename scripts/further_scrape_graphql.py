@@ -3,6 +3,7 @@ import os
 import re
 import sys
 import time
+from urllib.parse import parse_qs, urlparse
 from typing import Optional
 import pandas as pd
 import requests
@@ -15,6 +16,14 @@ PRONOUN_CHAIN_PATTERN = re.compile(
     re.IGNORECASE,
 )
 TARGET_PRONOUNS = {"she", "her", "he", "him"}
+
+ENRICH_COLS = (
+    "avatar_url",
+    "bio",
+    "pronouns",
+    "website_url",
+    "social_accounts",
+)
 
 
 def load_env_file(env_path: str = ".env") -> None:
@@ -38,6 +47,54 @@ def sleep_interruptible(seconds: float) -> None:
         if remaining <= 0:
             break
         time.sleep(min(remaining, 0.5))
+
+
+def single_line(val: object) -> str:
+    if val is None or pd.isna(val):
+        return ""
+    s = str(val).strip()
+    if not s or s.lower() == "nan":
+        return ""
+    # join lines so newlines don't break csv rows or look messy
+    return " ".join(part.strip() for part in s.splitlines() if part.strip())
+
+
+def is_default_or_blank_pfp(avatar_url: str) -> bool:
+    u = single_line(avatar_url)
+    if not u or u == "RESOLVED_BLANK":
+        return True
+
+    low = u.lower()
+    if "/identicons/" in low or "default" in low:
+        return True
+
+    try:
+        parsed = urlparse(u)
+        qs = parse_qs(parsed.query)
+        host = parsed.netloc.lower()
+        path = parsed.path.lower()
+
+        # gravatar default fallbacks
+        if "gravatar.com" in host and "d" in qs:
+            d_val = (qs["d"][0] or "").lower()
+            if d_val in {"identicon", "mp", "mm", "monsterid", "wavatar", "retro", "robohash", "blank", "404"}:
+                return True
+
+        # uploaded github avatars usually include a custom u= hash query param
+        if "githubusercontent.com" in host and path.startswith("/u/"):
+            if "u" not in qs or not qs["u"][0].strip():
+                return True
+    except Exception:
+        pass
+
+    return False
+
+
+def normalize_avatar(avatar_url: str) -> str:
+    u = single_line(avatar_url)
+    if is_default_or_blank_pfp(u):
+        return "RESOLVED_BLANK"
+    return u
 
 
 def extract_pronouns(*texts: str) -> str:
@@ -92,8 +149,9 @@ def build_batch_query(usernames: list[str]) -> tuple[str, dict[str, str]]:
 
 
 def empty_profile() -> dict[str, str]:
+    # checked account with no usable pfp -> RESOLVED_BLANK
     return {
-        "avatar_url": "",
+        "avatar_url": "RESOLVED_BLANK",
         "bio": "",
         "pronouns": "",
         "website_url": "",
@@ -106,10 +164,10 @@ def parse_user_node(node: Optional[dict]) -> dict[str, str]:
     if not isinstance(node, dict):
         return empty_profile()
 
-    official_pronouns = str(node.get("pronouns") or "").strip()
-    bio = str(node.get("bio") or "").strip()
-    avatar_url = str(node.get("avatarUrl") or "").strip()
-    website_url = str(node.get("websiteUrl") or "").strip()
+    official_pronouns = single_line(node.get("pronouns"))
+    bio = single_line(node.get("bio"))
+    avatar_url = normalize_avatar(node.get("avatarUrl"))
+    website_url = single_line(node.get("websiteUrl"))
 
     social_entries: list[str] = []
     social_container = node.get("socialAccounts")
@@ -118,8 +176,8 @@ def parse_user_node(node: Optional[dict]) -> dict[str, str]:
         if isinstance(nodes, list):
             for item in nodes:
                 if isinstance(item, dict):
-                    provider = str(item.get("provider") or "").strip()
-                    s_url = str(item.get("url") or "").strip()
+                    provider = single_line(item.get("provider"))
+                    s_url = single_line(item.get("url"))
                     if provider and s_url:
                         social_entries.append(f"{provider}:{s_url}")
                     elif s_url:
@@ -198,7 +256,7 @@ def write_csv(df: pd.DataFrame, out_csv: str) -> None:
         os.makedirs(out_dir, exist_ok=True)
 
     tmp_path = f"{out_csv}.tmp"
-    df.to_csv(tmp_path, index=False)
+    df.to_csv(tmp_path, index=False, na_rep="")
     os.replace(tmp_path, out_csv)
 
 
@@ -215,15 +273,15 @@ def main() -> None:
     source_csv = out_csv if os.path.exists(out_csv) else in_csv
     df = pd.read_csv(source_csv)
 
-    for col in (
-        "avatar_url",
-        "bio",
-        "pronouns",
-        "website_url",
-        "social_accounts",
-    ):
+    # clean multiline names and replace NaNs in enrichment cols with empty strings
+    if "github_name" in df.columns:
+        df["github_name"] = df["github_name"].map(single_line)
+
+    for col in ENRICH_COLS:
         if col not in df.columns:
             df[col] = ""
+        else:
+            df[col] = df[col].map(single_line)
 
     df["gender_num"] = pd.to_numeric(df["gender"], errors="coerce").fillna(0.0)
     mask = (df["year"] == year) & (df["month"] == month) & (df["gender_num"] == 0.0)
@@ -234,35 +292,29 @@ def main() -> None:
         write_csv(df, out_csv)
         sys.exit(0)
 
-    # reuse existing
+    # reuse existing (RESOLVED_BLANK counts as already checked)
     already_done_df = df[
         df["username"].notna()
         & (df["username"].astype(str).str.strip() != "")
         & (
-            (df["avatar_url"].fillna("").astype(str).str.strip() != "")
-            | (df["bio"].fillna("").astype(str).str.strip() != "")
-            | (df["pronouns"].fillna("").astype(str).str.strip() != "")
-            | (df["website_url"].fillna("").astype(str).str.strip() != "")
-            | (df["social_accounts"].fillna("").astype(str).str.strip() != "")
+            (df["avatar_url"] != "")
+            | (df["bio"] != "")
+            | (df["pronouns"] != "")
+            | (df["website_url"] != "")
+            | (df["social_accounts"] != "")
         )
     ]
     known_profiles: dict[str, dict[str, str]] = {}
     for _, row in already_done_df.iterrows():
-        u = str(row["username"]).strip()
-        if u not in known_profiles:
-            known_profiles[u] = {
-                "avatar_url": str(row.get("avatar_url") or ""),
-                "bio": str(row.get("bio") or ""),
-                "pronouns": str(row.get("pronouns") or ""),
-                "website_url": str(row.get("website_url") or ""),
-                "social_accounts": str(row.get("social_accounts") or ""),
-            }
+        u = single_line(row["username"])
+        if u and u not in known_profiles:
+            known_profiles[u] = {col: single_line(row.get(col)) for col in ENRICH_COLS}
 
     # unique users with no gender
     zero_users = [
-        str(u).strip()
-        for u in df.loc[mask, "username"].dropna().unique()
-        if str(u).strip() != ""
+        u
+        for u in df.loc[mask, "username"].map(single_line).unique()
+        if u != ""
     ]
     to_fetch = [u for u in zero_users if u not in known_profiles]
 
@@ -275,15 +327,9 @@ def main() -> None:
         combined = {**known_profiles, **fetched_this_run}
         if not combined:
             return
-        target_usernames = df.loc[mask, "username"].astype(str).str.strip()
+        target_usernames = df.loc[mask, "username"].map(single_line)
         updatable = mask & target_usernames.isin(combined)
-        for col in (
-            "avatar_url",
-            "bio",
-            "pronouns",
-            "website_url",
-            "social_accounts",
-        ):
+        for col in ENRICH_COLS:
             df.loc[updatable, col] = target_usernames[updatable].map(
                 lambda u, c=col: combined[u][c]
             )
