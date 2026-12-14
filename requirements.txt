@@ -5,3 +5,10 @@ torchaudio
 nametrace
 pandas
 requests
+pillow
+opencv-python
+onnxruntime-gpu
+insightface
+deepface
+retina-face
+tf-keras
