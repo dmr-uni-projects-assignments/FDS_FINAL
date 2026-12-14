@@ -2,3 +2,7 @@
 .env
 name_cache.json
 .DS_Store
+
+test.py
+test.bat
+test.sh
