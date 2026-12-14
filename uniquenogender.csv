@@ -1,0 +1,920 @@
+year,month,rank_in_month,username,push_count,github_name,gender,avatar_url,bio,pronouns,website_url,social_accounts
+2015,1,14,dsm-git,5490,DSM Bot,0.0,https://avatars.githubusercontent.com/u/7387879?u=a99c1ee44dbe0b15ad198a7065e7f6e58eab339d&v=4,I am made of code and wires.,,,
+2015,1,29,gnomesysadmins,3091,GNOME Infrastructure Automation Bot,0.0,https://avatars.githubusercontent.com/u/5095603?u=975c366195a938de8e1519ca0ae1d223658ee54c&v=4,https://handbook.gnome.org/infrastructure/github_mirror.html,,https://www.gnome.org,
+2015,1,75,soone,1276,soone,0.0,RESOLVED_BLANK,,,http://soone.me,
+2015,1,91,gyuho,1100,Gyuho Lee,0.0,https://avatars.githubusercontent.com/u/6799218?u=bd3251fb2e31cea23bf5f1b4c5cbb1ccc66ed9ad&v=4,"@NVIDIA (prev. @leptonai @aws EKS/etcd, @coreos)",,https://gyuho.dev,TWITTER:https://x.com/gyuhox | LINKEDIN:https://linkedin.com/in/gyuho
+2015,1,130,westcripp,842,altankrk,0.0,https://avatars.githubusercontent.com/u/3596538?u=1636ca85c0f937867a83eddca7f186a3fd3f4861&v=4,#getresurrected,,,
+2015,1,141,CallMeKohei,801,callmekohei,0.0,https://avatars.githubusercontent.com/u/17691683?u=c3db2ee2e16b993fdba24b3a778349e52aaff898&v=4,I love 🐈,,,
+2015,1,191,svn2github,671,svn2github,0.0,RESOLVED_BLANK,,,http://svn2github.com/,
+2015,1,193,reviewtypo3org,670,Replication from review.typo3.org and git.typo3.org,0.0,RESOLVED_BLANK,,,https://review.typo3.org,
+2015,1,227,weblate,601,Weblate (bot),0.0,https://avatars.githubusercontent.com/u/1607653?u=bc5f37f930de877a8f9fed40f80ab0516b2a7974&v=4,I'm user pushing changes from Hosted Weblate. See @WeblateOrg for our code.,,https://weblate.org/hosting/,TWITTER:https://twitter.com/WeblateOrg | MASTODON:https://fosstodon.org/@weblate | LINKEDIN:https://www.linkedin.com/company/weblate/ | BLUESKY:https://bsky.app/profile/weblate.org
+2015,1,249,songchenwen,578,songchenwen,0.0,https://avatars.githubusercontent.com/u/6240753?u=f911ea2eddb5e02b51a7a2a4a2262419161b5c5e&v=4,,,songchenwen.com,
+2015,1,258,brownman,565,brownman,0.0,RESOLVED_BLANK,,,javascript:alert(1),
+2015,1,271,RnbWd,548,RnbWd,0.0,https://avatars.githubusercontent.com/u/5370305?u=8a078a797272f7684e837bc0cbde97de8787345a&v=4,Do Androids Dream of Electric Sheep?,,,
+2015,1,294,Hybridmax,522,Hybridmax,0.0,https://avatars.githubusercontent.com/u/6017736?u=0af2cb74894339f05947c871a616ab2e22d62c4e&v=4,,,http://forum.xda-developers.com/member.php?u=5432322,
+2015,1,300,csviz,513,CSViz,0.0,https://avatars.githubusercontent.com/u/8248414?u=3e442c72603442acd7f8d23ff40e3b65bcb86662&v=4,,,http://csviz.org/,
+2015,1,326,XhmikosR,490,XhmikosR,0.0,https://avatars.githubusercontent.com/u/349621?u=7a5274e187f0b3476d3d1ea2ad2f9974a8bca846&v=4,"@twbs maintainer, open-source software believer",,,
+2015,1,337,t-rex600,481,LiquidDark,0.0,https://avatars.githubusercontent.com/u/2953225?u=0fdf9b959677a6c03a195e271acfba877de4e5bc&v=4,,,https://plus.google.com/u/0/communities/104702251160373892339,
+2015,1,370,omega8cc,451,BOA Dev Team,0.0,https://avatars.githubusercontent.com/u/128547?u=058de22bab355fd7cca9efd09220bc558ad4f823&v=4,"Already 900+ other hosts powering thousands of Drupal sites are running on our high-performance, Free/Libre Open Source Aegir BOA Software.",,https://omega8.cc,TWITTER:https://twitter.com/omega8cc
+2015,1,381,rforge,438,R-Forge mirror bot,0.0,https://avatars.githubusercontent.com/u/6378485?u=ae75c2f0b70474e21c18df8f51f23affa44c31a2&v=4,I mirror @r-forge repositories,,https://github.com/r-forge,
+2015,1,476,exo-swf,385,eXo Software Factory,0.0,https://avatars.githubusercontent.com/u/1565469?u=2966b9d5a15d60eb11dab6034da30cb9c828d14c&v=4,eXo Continuous Integration Bot Agent,,http://www.exoplatform.com,
+2015,1,544,whizzosoftware,360,whizzosoftware,0.0,RESOLVED_BLANK,,,http://www.whizzosoftware.com,
+2015,1,556,wzxjohn,357,wzxjohn,0.0,RESOLVED_BLANK,,,https://wzxjohn.com,
+2015,1,663,dmodoomsirius,326,Dmodoom Sirius,0.0,https://avatars.githubusercontent.com/u/4022743?u=2febf86b4186803a55e431b6308d234a53242067&v=4,no Bio for you!,,,
+2015,1,664,jmeas,326,jmeas,0.0,https://avatars.githubusercontent.com/u/36616589?u=7389ed33bdcc805af48539793dbc655bb319060f&v=4,Moved to @jamesplease,,https://github.com/jamesplease,
+2015,1,742,ldwonday,310,ldwonday,0.0,RESOLVED_BLANK,,,ldwonday.github.com,
+2015,1,749,sils1297,309,sils1297,0.0,RESOLVED_BLANK,You found the wrong profile! This user was renamed to @sils for simplification. Please write an email to lasse.schuirmann@gmail.com if there is any problem.,,,
+2015,1,872,urho3d-travis-ci,286,urho3d-travis-ci,0.0,https://avatars.githubusercontent.com/u/6227399?u=9464329c58bc647c9f0de0049c9ce6ea82ca2bbc&v=4,I am a robot. Don't follow me.,,,
+2015,1,987,englishextra,268,englishextra,0.0,https://avatars.githubusercontent.com/u/537127?u=e6e4bce757752bc3d405eeac3ee1c5ce68f75a5b&v=4,front-end designer and developer,,https://codepen.io/englishextra,TWITTER:https://twitter.com/englishextra
+2015,2,17,rydnr,7885,rydnr,0.0,RESOLVED_BLANK,,,http://www.acm-sl.org,TWITTER:https://twitter.com/JoseSanLeandro
+2015,2,47,krossblack777,2616,krossblack777,0.0,RESOLVED_BLANK,,,http://cross-black777.hatenablog.com/,
+2015,2,136,FGDATA,888,FGDATA,0.0,RESOLVED_BLANK,,,http://thejabberwocky.net/,
+2015,2,140,freepbx-tango,878,FreePBX Mirror,0.0,RESOLVED_BLANK,,,http://www.freepbx.org,
+2015,2,293,r12a,532,r12a,0.0,RESOLVED_BLANK,"Apps and information related to language and writing systems, and how to write them in Unicode. Also contributor to W3C & Unicode repos.",,https://r12a.github.io/,MASTODON:https://typo.social/@ri
+2015,2,382,orientationsys,455,Orientationsys,0.0,https://avatars.githubusercontent.com/u/2968891?u=374a5715514d7fcd4ec060cf3eba4ea9ab39ac65&v=4,,,www.orientationsys.com,
+2015,2,474,ufasoft,393,Ufasoft,0.0,https://avatars.githubusercontent.com/u/5566221?u=966a11de1f08980e4fc060d14394342bfd4e97b0&v=4,,,http://ufasoft.com,
+2015,2,499,Alexander01998,379,Alexander01998,0.0,https://avatars.githubusercontent.com/u/10100202?u=2afd6dc88fe19bd49325165e63bdeca448054379&v=4,"I make the Wurst Client, WI Zoom and Mo Glass.",,https://www.wimods.net/,TWITTER:https://twitter.com/Wurst_Imperium | YOUTUBE:https://www.youtube.com/@Alexander01998 | GENERIC:https://wurstforum.net/u/Alexander01998
+2015,2,524,ttarvis,369,ttarvis,0.0,RESOLVED_BLANK,,,https://tarvis.org,
+2015,2,717,actionless,311,Actionless Loveless,0.0,https://avatars.githubusercontent.com/u/1655669?u=ee5c7261d4ace07acfda207b7f8a59c12787a468&v=4,making open source software and industrial music 🔨🔨🔨😼🚬💨,,actionless.github.io,YOUTUBE:https://www.youtube.com/@ActionlessLoveless/ | INSTAGRAM:https://www.instagram.com/actionless_13/ | GENERIC:https://open.spotify.com/artist/1orqOPB1iqqRWeMlp4nrqQ | TWITTER:https://twitter.com/actionless13
+2015,2,738,HallofFamer,306,HallofFamer,0.0,https://avatars.githubusercontent.com/u/1847482?u=cb399df8b942778a25a6d65f8269e008ee22b984&v=4,,,https://mysidiainc.com,
+2015,2,785,vsimon,297,vsimon,0.0,RESOLVED_BLANK,"❤️ Kubernetes, Terraform, Go, Python, Typescript",,,
+2015,2,881,discoursebuild,279,Discourse Build,0.0,https://avatars.githubusercontent.com/u/2087059?u=2bfeb749f666fc94b64a9aa8c68f0b6bfa1bad8f&v=4,,,https://www.discourse.org,
+2015,3,34,rhinocoders,3151,RhinoCoders,0.0,https://avatars.githubusercontent.com/u/7853731?u=23ac38c3d0111ea946a4a27751ac82e21d33d0fb&v=4,,,http://www.rhinocoders.com,
+2015,3,98,big-thoward,1269,Reveal,0.0,https://avatars.githubusercontent.com/u/11098181?u=20222f12c819b3c761573c9bf9fa944d4e761918&v=4,,,http://impactgroup.us,
+2015,3,159,d08ble,838,d08ble,0.0,https://avatars.githubusercontent.com/u/4413723?u=fa1b8299d289bb9ab0472aa08ba316f74e1dcc3b&v=4,Polyglot dev,,http://acpul.tumblr.com/,
+2015,3,283,evoup,579,evoup,0.0,RESOLVED_BLANK,,,http://evoupsight.com,
+2015,3,291,HughP,568,HughP,0.0,RESOLVED_BLANK,"At the cross sections of Language, Metadata, and Life.",,hughandbecky.us/Hugh-CV,
+2015,3,548,ghc-mirror,384,ghc-mirror,0.0,https://avatars.githubusercontent.com/u/705815?u=01c44d5dc487613c5571131a37a5656dacce8f3e&v=4,,,https://github.com/ghc,
+2015,3,673,chyyuu,353,chyyuu,0.0,https://avatars.githubusercontent.com/u/2077445?u=e8ffc3bd01c8db4700da43832835fbb839b3718f&v=4,"I'm teaching & researching AI4OS & OS4AI in Dept. of Computer Sci. & Tech., Tsinghua Univ.",,https://chyyuu.github.io/,
+2015,3,694,tonytony99,349,tonytony99,0.0,RESOLVED_BLANK,Alright with computers,,,
+2015,3,793,Robpol86,328,Robpol86,0.0,RESOLVED_BLANK,,,https://www.robpol86.com/,
+2015,3,806,PrinceOfAmber,326,"Old account, new is Lothrazar",0.0,https://avatars.githubusercontent.com/u/82832140?u=67de5e2c89a243395e69e207eedc5076001f4f85&v=4,"This was my old account, new is https://github.com/Lothrazar/ since i renamed it",,https://github.com/Lothrazar/,
+2015,3,845,hikeventures,321,HikeVentures,0.0,https://avatars.githubusercontent.com/u/2780457?u=96238642caeac4ce130610be0e8c144c06b0608b&v=4,,,www.hikeventures.com,
+2015,3,885,rcmdnk,313,rcmdnk,0.0,https://avatars.githubusercontent.com/u/1818935?u=ab374b9cb3aec56174c9514b51daf222d78e1bc0&v=4,,,https://rcmdnk.com,TWITTER:https://twitter.com/rcmdnk
+2015,4,165,pmvs-deploy,882,Insight Jenkins,0.0,https://avatars.githubusercontent.com/u/8864383?u=e0f550a5c41e58adf45e0bb721b6604d394f509c&v=4,,,https://github.com/NSIT,
+2015,4,521,jacobgibbs,398,jacobgibbs,0.0,https://avatars.githubusercontent.com/u/6186174?u=4d16470d7e7e5f8ce721b6c21697dd3ba8256b30&v=4,Hi,,https://jacobgibbs.co.uk,
+2015,4,549,DoubleSpout,387,spout,0.0,RESOLVED_BLANK,I want to be a Photographer,,http://www.wujb.net,
+2015,4,553,HisenWu,385,Wu Haixing,0.0,https://avatars.githubusercontent.com/u/5996730?u=c39a8eb7290a6d11f1d48dfa2c6c9c0ddacdbf52&v=4,open mind & humble,,,
+2015,4,585,tlevine,374,tlevine,0.0,https://avatars.githubusercontent.com/u/10280?u=b9252a20ba1155f147aeb0fef79bd600f6540351&v=4,,,https://tamar.website,
+2015,4,832,vczh,323,vczh,0.0,https://avatars.githubusercontent.com/u/773569?u=6e9b51d46dc1c12778b42b944d1ccaa3cda5446f&v=4,Main contributor of @vczh-libraries,,,
+2015,4,969,enovance-jenkins,299,eNovance Jenkins,0.0,https://avatars.githubusercontent.com/u/6404474?u=1a4612101ffa6b00f4e1709937374a23293dab48&v=4,,,http://www.enovance.com/,
+2015,4,988,Steveice10,295,Steveice10,0.0,https://avatars.githubusercontent.com/u/171292317?u=d0920fc7b004c8622ea2b83f302c84116be8773d&v=4,**WARNING** Im not The Real Steveice10,,,
+2015,4,994,sanctum32,295,sanctum32,0.0,RESOLVED_BLANK,"Developer, IT hardware technician",,,
+2015,5,334,257,553,pmn,0.0,https://avatars.githubusercontent.com/u/1268392?u=0d67c6a4e0be1dc4a0fc5d127fd90b00ab78303e&v=4,,,http://257.github.io/,MASTODON:https://mastodon.social/@paymon
+2015,5,712,quickapps,352,QuickApps,0.0,RESOLVED_BLANK,,,http://www.quickappscms.org,
+2015,5,863,DuckboxJob,320,DuckboxJob,0.0,RESOLVED_BLANK,,,http://duckbox.de:8080/job/STLinux.BSP-Duckbox-MigrateTask/,
+2015,5,899,tcOops,313,RejudgeX,0.0,https://avatars.githubusercontent.com/u/10668808?u=655ff64eca00cfacfb70c51108268a738a9e3bd9&v=4,WoW,,http:www.spacenx.pw,
+2015,5,900,cschadewitz,312,cschadewitz,0.0,https://avatars.githubusercontent.com/u/7377200?u=9736f04fa6b551ab48c7cf0d59d39428ad1e1295&v=4,,,,LINKEDIN:https://www.linkedin.com/in/casey-schadewitz-7a686232/
+2015,6,380,iphydf,498,iphydf,0.0,https://avatars.githubusercontent.com/u/10647936?u=607252cea71e800ff605068d7150ff602cf7db82&v=4,TokTok / Tox developer,,https://toktok.ltd,
+2015,6,657,wrmsr,360,wrmsr,0.0,https://avatars.githubusercontent.com/u/559096?u=3fc18232acb9f5dffd0379ded408ecf14695f0c3&v=4,VirtualQueryEx,,http://wrmsr.com/,
+2015,6,837,ezpublishlegacy,320,eZ Publish Legacy,0.0,https://avatars.githubusercontent.com/u/9329977?u=5556709e5574a1ceadf43356e5207cec1d63e14c&v=4,eZ Publish Legacy is an eZ Publish Distribution Mirror Project,,https://ezpublishlegacy.com,
+2015,6,894,textbrowser,306,textbrowser,0.0,https://avatars.githubusercontent.com/u/10701156?u=b55a0e4337215f8cda486340431405f406dc2eee&v=4,https://codeberg.org/textbrowser,,,GENERIC:https://codeberg.org/textbrowser
+2015,6,1000,pdh,291,pdh,0.0,https://avatars.githubusercontent.com/u/1621357?u=f00bc51de62574e248db36b9b54ea696a8b16f0d&v=4,haz cheeseburger,,,
+2015,7,214,gojb,743,GoJb Development,0.0,https://avatars.githubusercontent.com/u/7979404?u=b9faaf25c14f672202045d3860758087d5920e38&v=4,,,http://gojb.tk,
+2015,7,261,spxds,636,spxds,0.0,https://avatars.githubusercontent.com/u/4062882?u=4fe6344111fd7c1d7b5cb2ff2c6686d91863b084&v=4,"web developer & digital designer. Likes the command line, and building web servers.",,http://www.technocolor.net,
+2015,7,323,iD70my,551,iD70my,0.0,https://avatars.githubusercontent.com/u/3148985?u=8a4afd2839cdfaa4f608af77da24c999a16eb68b&v=4,,,https://twitter.com/iD70my,
+2015,7,398,aberdnikov,489,Berdnikov Alexey,0.0,https://avatars.githubusercontent.com/u/478597?u=2364102b5a9d615a16d9618e1ba2bcc1feba1d12&v=4,,,http://brainstorage.me/aberdnikov,
+2015,7,706,dmed256,353,dmed (David Medina),0.0,https://avatars.githubusercontent.com/u/1812355?u=26830320f65ac82cf914ece2812ca6628df0e77e&v=4,,,https://dmed256.com,TWITTER:https://twitter.com/dmed256
+2015,7,869,landasystems,322,landasystems,0.0,https://avatars.githubusercontent.com/u/4964572?u=582d81e088a755c605c497b7ef9823d8c67a004b&v=4,,,http://www.landa.co.id,
+2015,7,903,ravuthz,316,Ravuthz,0.0,RESOLVED_BLANK,I'm senior developer,,https://ravuthz.github.io,FACEBOOK:https://www.facebook.com/ravuthz/ | TWITTER:https://twitter.com/ravuthz | GENERIC:https://t.me/ravuthz
+2015,8,58,scriptzteam,2273,[sCRiPTz-TEAM],0.0,https://avatars.githubusercontent.com/u/533180?u=a0a005ffed37eba281a97c0b5242923844f1635d&v=4,[BITCOIN-BTC]-[CYPHERPUNK]-[PGP]-[TOR]-[SSH]-[FTPS]-[VPN]-[NNTPS]-[WAREZ.SCENE]-[P2P.SCENE]-[PHP/HTML/CSS/JS],,,
+2015,8,362,gavinsaunders,497,gavinsaunders,0.0,https://avatars.githubusercontent.com/u/740921?u=b05e72f11d9828ee21d0ed4257e15e63e6eeeac4&v=4,Software Developer,,,
+2015,8,435,IgorTimofeev,455,IgorTimofeev,0.0,https://avatars.githubusercontent.com/u/11760002?u=d6a5bdb63d1eed9e1fb63c6f0fcfe15e4e634038&v=4,"Self-taught programmer, roller skater, ice cream eater and cat lover",,,GENERIC:https://vk.com/id7799889
+2015,8,569,hschema,394,Health E. Schema,0.0,https://avatars.githubusercontent.com/u/1943236?u=d859c001844a0073db12a8c76440d0fe5ef765f7&v=4,,,https://healthschema.github.io,
+2015,8,578,rexapex,392,rexapex,0.0,https://avatars.githubusercontent.com/u/13849816?u=e6bb4a50b508ae9c40399e330bda6d4cec7a3a97&v=4,Game Systems Programmer,,,
+2015,8,606,viewcont,384,ViewCont,0.0,https://avatars.githubusercontent.com/u/13566693?u=fac5a44e0eafd6a022349adda277a9743d88ae19&v=4,,,http://viewcont.com,
+2015,8,644,pexcn,370,pexcn,0.0,https://avatars.githubusercontent.com/u/4590439?u=97e68b85972ef0839239f46cef5dba695d61ca04&v=4,無國境のBuddy,,,
+2015,8,775,syui,339,syui,0.0,https://avatars.githubusercontent.com/u/1867108?u=076d19b3a55c005f1c6a409df071a7031418359d&v=4,,,https://syui.ai,BLUESKY:https://bsky.app/profile/syui.bsky.social
+2015,8,999,t9md,301,t9md,0.0,RESOLVED_BLANK,,,https://twitter.com/t9md,
+2015,9,49,Maxwolf,3010,Maxwolf,0.0,https://avatars.githubusercontent.com/u/6830398?u=6b45e7a4dae2c36f12c701ed13cb4cab48bcbc7e&v=4,Macro Anthropomorphic Xenobiology | Furry/Gay🏳️‍🌈 (Demi) | Dev/Animator | 40+ | He/She/They | Stomping around Seattle,he; she,bigmaxwolf.com,BLUESKY:https://bsky.app/profile/bigmaxwolf.com
+2015,9,60,ChenYilong,2257,ChenYilong,0.0,https://avatars.githubusercontent.com/u/2911921?u=418a6180264738f33cf0ea2b6ce1c9fd79d992f2&v=4,I am a developer and focus on dev. You can call me Elon Chan. Welcome to click the Follow button below. ⬇️⬇️⬇️⬇️⬇️⬇️⬇️⬇️⬇️⬇️⬇️⬇️⬇️⬇️,,http://weibo.com/luohanchenyilong/,TWITTER:https://twitter.com/iOSChenYilong
+2015,9,68,richox,1978,Zhang Li,0.0,https://avatars.githubusercontent.com/u/3712731?u=513903b7d3b58980b6f3acf7923be2b266e5ec10&v=4,Noob in Big-data infra & Rust,,,
+2015,9,390,rekyuu,482,rekyuu,0.0,https://avatars.githubusercontent.com/u/14059899?u=4dec3e08536da727154f935fe4c7f3a1f649439b&v=4,,,https://riichi.me,BLUESKY:https://bsky.app/profile/rekyuu.riichi.me
+2015,9,590,fxfactorial,383,@edgararout,0.0,https://avatars.githubusercontent.com/u/3036816?u=8498c4fd967b051702544bcc58770d774c6cfc9b&v=4,blockchain,,https://hyegar.com,TWITTER:https://twitter.com/edgararout
+2015,9,614,lzufalcon,375,Wu Zhangjin,0.0,RESOLVED_BLANK,,,http://tinylab.org,
+2015,9,635,VKEDCO,366,vkedco,0.0,RESOLVED_BLANK,"VKEDCO - Vladimir Kulyukin's Electronic, Digital COding repo.",,https://cs.usu.edu/people/faculty/kulyukin-vladimir,
+2015,9,653,her0e1c1,362,her0e1c1,0.0,RESOLVED_BLANK,Web Application Engineer / Guardian at LeetCode (top 1%),,,GENERIC:https://leetcode.com/u/her0e1c1/
+2015,9,666,freifunkmwu,358,Freifunk-MWU aut-o-mat,0.0,https://avatars.githubusercontent.com/u/9317471?u=82cfe2791566b2694e0f67c1bbba0314f502a57d&v=4,,,freifunk-mwu.de,
+2015,9,679,huangguiyang,355,HGY,0.0,https://avatars.githubusercontent.com/u/3087203?u=7d0b60758119d85dd6a341dbf60ea656399c622b&v=4,Nostalgia for good old software that was simple enough for one person to fully understand.,,,
+2015,9,735,jack6liu,342,Jack6 Liu,0.0,https://avatars.githubusercontent.com/u/8843389?u=00e1860b3674e48e885cdbc825805f1749e0895d&v=4,Neither dev nor ops,,,
+2015,9,836,wolfy1339,319,wolfy1339,0.0,https://avatars.githubusercontent.com/u/4595477?u=2ca3237c89ad5ac58c654b993129276e19e27716&v=4,Enthusiast developer during my free time,,wolfy1339.com,TWITTER:https://twitter.com/wolfy1339 | MASTODON:https://mstdn.ca/@wolfy1339
+2015,9,863,whit537,314,whit537,0.0,https://avatars.githubusercontent.com/u/35872349?u=e2b0775ddf9b9960902753221fc4e0ca1ec240d5&v=4,Moved to @chadwhitacre.,,,
+2015,9,868,andforce,312,andforce,0.0,https://avatars.githubusercontent.com/u/512972?u=69be0561ee5214003baab8d8cb494bfdbe3e00f3&v=4,Full Stack Engineer,,,
+2015,9,945,neetsdkasu,303,Leonardone @ NEETSDKASU,0.0,https://avatars.githubusercontent.com/u/5462263?u=f99ad820bd2107334361f805f2a77de5da11ed24&v=4,I can't do anything right.,,https://neetsdkasu.github.io/,TWITTER:https://twitter.com/neetsdkasu
+2015,9,969,toybreaker,300,toybreaker,0.0,https://avatars.githubusercontent.com/u/8560097?u=641fe401f9061235668b7038aa69ff923fd35610&v=4,,,https://tldr.rokma.com,TWITTER:https://twitter.com/rokmatwit
+2015,10,470,PapyPev,465,PapyPev,0.0,https://avatars.githubusercontent.com/u/8548854?u=17479d50bf0ebf5335ed05d2076d513c380f0618&v=4,GIS Expert & Python Dev,,,
+2015,10,486,Watchd0ge,453,WatchD0ge,0.0,RESOLVED_BLANK,Hello world!,,,
+2015,10,548,vtange,419,vtange,0.0,https://avatars.githubusercontent.com/u/4667949?u=6c24059b6412a592070eebc1f3e76eb404157695&v=4,"Self-taught Web Engineer - JS/TS, NodeJS, BabylonJS, etc. Twitter: @vtange",,https://www.vtange.com,TWITTER:https://twitter.com/vtange | GENERIC:https://bsky.app/profile/vtange.bsky.social
+2015,10,719,Hitman007,362,Hitman007,0.0,RESOLVED_BLANK,WordPress Behavior Driven Development developer,,https://wordpress-bdd.com,
+2015,10,808,AdrianTM,342,AdrianTM,0.0,RESOLVED_BLANK,Working on some MX Linux tools...,,mxlinux.org,GENERIC:https://github-roast.pages.dev/share/adriantm
+2015,10,837,openscreencast,335,openscreencast,0.0,https://avatars.githubusercontent.com/u/5952325?u=f49026db845676393ef86f44cad9cd10fc587452&v=4,,,http://www.openscreencast.de,
+2015,10,862,UDOOboard,330,UDOOboard,0.0,https://avatars.githubusercontent.com/u/4245417?u=35441be383a3aaee0a11b3c6fbd66bd19a5689aa&v=4,,,http://www.udoo.org/,
+2015,10,878,Rendxx,327,Rendxx,0.0,https://avatars.githubusercontent.com/u/4615444?u=dedd2875db72fdc52f5ab76b0b5420f57f5bd5e3&v=4,,,http://www.rendxx.com,
+2015,10,913,SuperV1234,320,SuperV1234,0.0,https://avatars.githubusercontent.com/u/95309398?u=2daf1bdbb50b1c9c7d4f81f35d02e48fe0914b9f&v=4,I renamed by account: https://github.com/vittorioromeo,,https://github.com/vittorioromeo,
+2015,10,940,alvaro-gr,315,alvaro-gr,0.0,https://avatars.githubusercontent.com/u/11256974?u=9acd04ec37b096fd6e7fba6392cc72b772395907&v=4,Computer Engineer by University of Granada,,,
+2015,10,953,openstreetmap-mirror,313,OpenStreetMap Mirror,0.0,RESOLVED_BLANK,,,http://github.com/openstreetmap,
+2015,10,988,sbDevGit,307,sbdev-linux,0.0,https://avatars.githubusercontent.com/u/47051122?u=a3ee818bd4afcebac2f8681f0258d075c5bf1d7f&v=4,BIO,,http://www.sbdev.org.pl/,
+2015,11,149,sydneyjd,1462,sydneyjd,0.0,https://avatars.githubusercontent.com/u/8949851?u=ce831f7aca2dfb07885508346bf9790031aedbec&v=4,,,https://sydev.us,
+2015,11,165,wangxiaomo,1257,wangxiaomo,0.0,https://avatars.githubusercontent.com/u/1225272?u=4af2ef86c5947a238c37556807c34fafcc0770a1&v=4,Security Analyst,,http://wangxiaomo.github.io,
+2015,11,580,Vtek,429,Vtek,0.0,RESOLVED_BLANK,Legacy account of @spontoreau. Just here as an archive,,,
+2015,11,602,zoffixznet,419,Zoffix Znet,0.0,https://avatars.githubusercontent.com/u/5747918?u=89ffb44c80a3cc6f9e1e1647f8b34d6e0d57155b&v=4,😂,,http://zoffix.com/,
+2015,11,638,XebiaLabsCI,405,XebiaLabs CI Servers,0.0,RESOLVED_BLANK,,,http://www.xebialabs.com,
+2015,11,790,ReadmeCritic,356,ReadmeCritic,0.0,https://avatars.githubusercontent.com/u/15367484?u=3fe94b42c9beca7babf4912557312ed613748926&v=4,👀🔎,,https://twitter.com/ReadmeCritic,
+2015,11,890,opensuseqa-pusher,333,opensuseqa-pusher,0.0,RESOLVED_BLANK,,,https://openqa.opensuse.org/,
+2015,11,951,yxqd,322,YXQD,0.0,https://avatars.githubusercontent.com/u/1796155?u=3ef6db0fd778f520fca3dc331028e2048ed7943f&v=4,Computational Scientist,,,
+2015,11,991,openankus,315,OPEN ANKUS,0.0,https://avatars.githubusercontent.com/u/8108966?u=33e629ef0db42d9b5e55b78a0297146a9091c2c6&v=4,OSS BigData Community,,http://openankus.com,
+2015,12,275,practicalswift,681,practicalswift (Thomas J),0.0,https://avatars.githubusercontent.com/u/7826565?u=5ff13e375b40ea55ecd3c108337dd6a23f68eddf&v=4,Mail: thomas.j.bitcoin at protonmail dot tld. Avoid mail if possible: I like my Bitcoin communication to be public for transparency/documentation purposes.,,,
+2015,12,313,alrightchiu,620,ChiuCC,0.0,https://avatars.githubusercontent.com/u/15257065?u=15b2ad69f04291ea0b8d2eafb82e154793657051&v=4,interview-driven developer,,,
+2015,12,356,Xabacadabra,571,Xab,0.0,https://avatars.githubusercontent.com/u/16356431?u=8f3cc312065ec4ef2be041c7c5ba9203ca2a8331&v=4,A web world citizen,,,
+2015,12,545,gnieark,426,Gnieark,0.0,RESOLVED_BLANK,"System administrator, developer, for a french administration.",,https://blog-du-grouik.tinad.fr/,
+2015,12,688,xxaxxelxx,374,xxaxxelxx,0.0,RESOLVED_BLANK,,,http://bytesandbones.com,
+2015,12,785,Wonderfall,350,Wonderfall,0.0,https://avatars.githubusercontent.com/u/5507232?u=8cb94d3c36bb3b9f2d7b4792ee7a044a3b41e18f&v=4,Breaking computers,,https://wonderfall.space,TWITTER:https://twitter.com/w0nderfall
+2015,12,840,handong1587,333,handong1587,0.0,https://avatars.githubusercontent.com/u/2013252?u=2d53a7484d626b42e02c09da0e86a8b171827675&v=4,,,https://handong1587.github.io/,
+2015,12,888,monsterkodi,322,monsterkodi,0.0,https://avatars.githubusercontent.com/u/581442?u=e7644cfaadbb0223c5802b7ac78d001691ea104d&v=4,monsterkodi,,https://monsterkodi.github.io,
+2015,12,909,mozillazg,318,Huang Huang,0.0,RESOLVED_BLANK,,,https://mozillazg.com,TWITTER:https://twitter.com/mozillazg | GENERIC:https://mozillazg.bsky.social
+2015,12,972,gfyoung,306,gfyoung,0.0,https://avatars.githubusercontent.com/u/9273653?u=d96469fefe3720706463a478dfa9f2ec496dc12f&v=4,,,https://gitlab.com/gfyoung,
+2015,12,976,slact,306,slact,0.0,https://avatars.githubusercontent.com/u/5745?u=8a14162d509588137ff6c4f5d9380334ed78f042&v=4,"Full-Stacker, C hacker",,https://nchan.io,
+2016,1,159,ddyok-mkgnao,1164,mkgnao,0.0,RESOLVED_BLANK,,,https://mkgnao.co,
+2016,1,319,ynupc,690,ynupc,0.0,https://avatars.githubusercontent.com/u/15312642?u=033919efa0e1075c4c39e996dd0b4201a7fec83d&v=4,,,http://ynupc.github.io/,
+2016,1,513,omarbv,488,omarbv,0.0,https://avatars.githubusercontent.com/u/3378898?u=edb0b611bfe894decd1626dea3c2c77ff3d2206c&v=4,Infosec and Stuff :),,,
+2016,1,627,loganfreeman,424,loganfreeman,0.0,https://avatars.githubusercontent.com/u/6404343?u=2b22b9bcb8555d583bb56964dacf911ec2cd9d50&v=4,I am a web and android developer,,,
+2016,1,765,brontosaurusrex,381,brontosaurusrex,0.0,https://avatars.githubusercontent.com/u/4248721?u=529142fe8141909d27164c42996656032fd2d721&v=4,"Videographer, Linux entusiast, Blender noob, slightly interested in web as well, always wanted to fly.",,,
+2016,1,766,m1cm1c,381,m1cm1c,0.0,https://avatars.githubusercontent.com/u/11382432?u=fa6a858d4717da0a12d62fe788096cd25fb24b95&v=4,I like cheese. Cheese is awesome!,,,
+2016,1,777,leijurv,378,leijurv,0.0,RESOLVED_BLANK,screen recordings of advent of code: https://www.youtube.com/playlist?list=PLvHtKO2sFw2w5PrIV_UPs6dlmMerXmJuC,,https://leijurv.com,GENERIC:https://www.youtube.com/playlist?list=PLvHtKO2sFw2w5PrIV_UPs6dlmMerXmJuC
+2016,1,821,JMSDOnline,364,JMSolo,0.0,https://avatars.githubusercontent.com/u/16356910?u=f8f1bc351a04964f18bf179443f371a766008a1c&v=4,"Founder of QuickBox.IO. Websites, hosting, and custom software in Oklahoma City as JMSolo Designs since 2011. Agentic workflows, RAG, and MCP.",,https://jmsolodesigns.com,LINKEDIN:https://www.linkedin.com/in/jason-allen-matthews/
+2016,1,886,UnknownShadow200,350,UnknownShadow200,0.0,RESOLVED_BLANK,Discord: unknownshadow200,,,
+2016,1,966,DarkPark,332,DarkPark,0.0,RESOLVED_BLANK,,,https://fortnotes.com/,
+2016,2,430,opentreeapi,572,Open Tree Of Life API,0.0,RESOLVED_BLANK,,,http://opentreeoflife.org,
+2016,2,538,FullGreen,490,Fullgreen,0.0,https://avatars.githubusercontent.com/u/15714967?u=a943a21a8b950810747c2cb1804b9f5db32e7662&v=4,c1skt/c1ktt/c1lgt/frescolteskt/frescoltektt/frescoltelgt,,fullgreen.github.io,
+2016,2,691,uncovery,410,WerkRaum,0.0,https://avatars.githubusercontent.com/u/583808?u=df08d8dcdcef5e7b489f3c046e8838ffe9570d46&v=4,,,https://werkraum.hk,
+2016,2,755,TheAlphaNerd,389,Find me over at @MylesBorins,0.0,https://avatars.githubusercontent.com/u/24886430?u=a73d87b123b992d035bd5f0cef272a688e36e3a4&v=4,I am now @MylesBorins,,,
+2016,2,810,HelloKitty,373,HelloKitty,0.0,https://avatars.githubusercontent.com/u/5829095?u=177d61bf7c72765aa8ec7e819526aa8dafbf5286&v=4,.NET and Unity3D network programmer with a love for writing emulation software for MMOs.,,,
+2016,3,594,XuefengHuang,496,Xuefeng,0.0,RESOLVED_BLANK,,,https://xuefenghuang.github.io/,
+2016,3,771,sqc1999,423,Stalker,0.0,https://avatars.githubusercontent.com/u/11770489?u=ef8975d81fb9c1d90a5c4f34c06b336202d74595&v=4,"此账号已停用，新账号为@DDoSolitary。 This account is no longer in use, the new account is @DDoSolitary.",,,
+2016,3,954,Mylittleswift,378,mylittleswift,0.0,https://avatars.githubusercontent.com/u/8519553?u=d29cf1cd9c75b0cd6e8bb690cebc4d31e60f6085&v=4,Mobile Software Engineer,,https://mylittleswift.github.io,
+2016,4,85,githgmirror,3372,Git-hg Mirror Bot,0.0,https://avatars.githubusercontent.com/u/18075099?u=277903aa759d92c5439a926be1bb5e1361b09aa6&v=4,I'm a retired product of Lombiq Technologies (https://lombiq.com).,,https://www.githgmirror.com,
+2016,4,302,opsxcq,790,opsxcq,0.0,https://avatars.githubusercontent.com/u/16995025?u=9b4085c7575c0b9a67aa6bdae224948891277fd5&v=4,https://keybase.io/terminator,,https://strm.sh,TWITTER:https://twitter.com/opsxcq
+2016,4,378,nmgrluser,678,NMGRL User,0.0,RESOLVED_BLANK,,,https://geoinfo.nmt.edu/labs/argon/home.html,
+2016,4,606,SofWa,499,Lifream,0.0,https://avatars.githubusercontent.com/u/5593267?u=444f7ec948df3f0948d1d0c55496f00f4436dd72&v=4,,,http://blog.swcode.net,
+2016,4,855,diasdavid,400,diasdavid,0.0,RESOLVED_BLANK,Now I'm using @daviddias http://github.com/daviddias,,,
+2016,4,987,dreftymac,367,Dreftymac,0.0,https://avatars.githubusercontent.com/u/4074354?u=06b996f403a85672f51cc6aed3105a0bee05b95c&v=4,"Ask and answer, share alike.",,http://dreftymac.org,
+2016,5,45,GitHgMirror,5908,Git-hg Mirror Bot,0.0,https://avatars.githubusercontent.com/u/18075099?u=277903aa759d92c5439a926be1bb5e1361b09aa6&v=4,I'm a retired product of Lombiq Technologies (https://lombiq.com).,,https://www.githgmirror.com,
+2016,5,103,moz-v2v-gh,2944,moz-v2v-gh,0.0,RESOLVED_BLANK,,,https://wiki.mozilla.org/ReleaseEngineering/VCSSync/HowTo,
+2016,5,115,liferay-continuous-integration,2452,Liferay Continuous Integration,0.0,https://avatars.githubusercontent.com/u/4502793?u=a77779de23d1949855b45f49b5df01081446837c&v=4,,,http://www.liferay.com,
+2016,5,175,PTSDLQA,1445,We are hire!,0.0,RESOLVED_BLANK,,,ptsecurity.com,
+2016,5,207,DarknessShadow,1170,DarknessShadow,0.0,https://avatars.githubusercontent.com/u/39763807?u=c188d7921a2f7b311a53bde460728f6a362f8f5d&v=4,darknessshadows@163.com,,https://www.cnblogs.com/myfaith-feng/,
+2016,5,633,CB2L,494,Computational Biology & Bioinformatics Laboratory,0.0,RESOLVED_BLANK,"Computational Biology & Bioinformatics Laboratory, Bangalore, India.",,http://CB2L.github.io/,
+2016,5,651,Lookat2,484,Lookat2,0.0,https://avatars.githubusercontent.com/u/18259614?u=8fe2e7a99377da9380776ad514a3e43a24c18124&v=4,,,https://studentforum.co.in,
+2016,5,680,enpeizhao,472,enpeiCV,0.0,https://avatars.githubusercontent.com/u/6524256?u=3edc2c1c423f5c6b8b04177e429ab4004aa2da27&v=4,I love tech,,enpeicv.com,
+2016,5,693,poetries,465,程序员poetry,0.0,https://avatars.githubusercontent.com/u/16177576?u=6f61ea35c21b737f238fe91b2ae9ae731fcd0f83&v=4,公众号「前端进阶之旅」分享AI编程经验,,https://interview.poetries.top,
+2016,5,782,phuslu,427,Phus Lu,0.0,https://avatars.githubusercontent.com/u/195836?u=701cb4099e8abed179a130f1aebee7cd8d68ebde&v=4,Geek,,https://phus.lu,
+2016,5,932,xgqfrms,385,xgqfrms,0.0,https://avatars.githubusercontent.com/u/7291672?u=06c50afaceffc3440781629a8a88e5c7a0b0d548&v=4,👻 Hello World! 👽 *************************************** ❤️💻 code. eat. sleep. loop ✌🔥 🎉❄🎅🚀 ✈️ 🚄🕵️‍♂️👻,,https://www.xgqfrms.xyz,TWITTER:https://twitter.com/xgqfrms | YOUTUBE:https://www.youtube.com/@xgqfrms
+2016,5,947,ecprod,381,Economist Production,0.0,RESOLVED_BLANK,,,www.economist.com,
+2016,5,967,kikidesign,377,Kikidesign,0.0,https://avatars.githubusercontent.com/u/3746403?u=b027bf174b43547db2a5cf4458bc1d336175af5b&v=4,,,http://kikidesign.github.io/,
+2016,6,8,embpgp,23607,Rutk1t0r,0.0,https://avatars.githubusercontent.com/u/16539920?u=0dc705c688489e6c0a6f7491fa69177be1995a7d&v=4,"Microsoft gives you Windows, Linux gives you the whole house.",,www.rutk1t0r.org,
+2016,6,10,commitwars,19528,Commit Wars,0.0,https://avatars.githubusercontent.com/u/19627902?u=7a7b22719c4f0b51096204ce2b904db9fb25eb80&v=4,Commit Wars,,,
+2016,6,212,anyks,1072,ANYKS,0.0,https://avatars.githubusercontent.com/u/12011834?u=771fd0379858ab441063efcdce288cb8441161a4&v=4,,,https://anyks.com,
+2016,6,259,FantasyJXF,880,FantasyJXF,0.0,https://avatars.githubusercontent.com/u/16235526?u=bd73d2cb0155fbe144079d0eb216881a535facf6&v=4,Keep Calm and Carry On,,,
+2016,6,270,rclakmal,849,rclakmal,0.0,https://avatars.githubusercontent.com/u/794011?u=f9f99ea0735eb59bb8e57050b7379e8a8a9b7f6d&v=4,Likes to play with new tech,,,
+2016,6,433,DevIntensive,607,DevIntensive,0.0,https://avatars.githubusercontent.com/u/19772956?u=e83cfa76237492b2c8199909033b17f2e15c9234&v=4,,,education.softdesign-apps.ru,
+2016,6,638,asmodehn,456,AlexV,0.0,RESOLVED_BLANK,"Senior software engineer · distributed systems · Elixir, Rust, Python · Distributed Nerd",,,
+2016,6,663,hzjjg,448,hzjjg,0.0,https://avatars.githubusercontent.com/u/14288079?u=e4aa9bab7e0bfcd6f63d9b25fbaf153a062f407d&v=4,,,www.hzjio.com,
+2016,6,678,JimmyXie123,442,JimmyXie123,0.0,RESOLVED_BLANK,Sleepy Xie,,,
+2016,6,736,georational,421,georational,0.0,https://avatars.githubusercontent.com/u/16353515?u=b3995308ea3bb0d6e6a47d6f71d3807d0593cabe&v=4,,,georational.github.io,
+2016,6,742,cpudream,419,liucoder,0.0,https://avatars.githubusercontent.com/u/8148641?u=59e822fd6cae76298ac8d9281de86c9ee0bbdd73&v=4,生活是一种态度,,https://liucoder.com,TWITTER:https://twitter.com/cpudream
+2016,6,897,4flyers,376,4flyers,0.0,https://avatars.githubusercontent.com/u/17337127?u=ba246566a7b6c14a81324082a0495e3965971e3b&v=4,,,http://fourflyers.com,
+2016,6,964,zdrjson,360,zdrjson,0.0,https://avatars.githubusercontent.com/u/9263473?u=5704a7d2ae3932d6165ff3448251e20ca475b0fd&v=4,Hands-on learning,,,
+2016,7,38,teku45,8101,Sidd Subramanyam,0.0,RESOLVED_BLANK,PhD Student in Aero & Astro Engineering @ Purdue,,,
+2016,7,69,aB0T,5144,VDM,0.0,https://avatars.githubusercontent.com/u/20301117?u=17a5502be201b16c64049c5632729cd66ddaa446&v=4,Mr Robot @Llewellynvdm,,,
+2016,7,341,Link2006,760,Link2006,0.0,https://avatars.githubusercontent.com/u/984642?u=0b3a87faeb6f0ebd6971ff772f4b3e61c748ecd8&v=4,Lua scripter,,https://link2006.me/,BLUESKY:https://bsky.app/profile/link2006.me
+2016,7,502,csf30816,566,csf30816,0.0,https://avatars.githubusercontent.com/u/18520232?u=978442956e1c79b7cac0e7b10f1794655a7153e7&v=4,Hey. I'm bored and not very active... On anything.,,,
+2016,7,901,c-r-y-p-t-e-x,386,Crypto Artist,0.0,RESOLVED_BLANK,,,https://qfoldit.github.io,
+2016,7,903,blackops97,385,blackops97,0.0,https://avatars.githubusercontent.com/u/20492333?u=e0208b7584b8c0f41b37c82ea905b84b574f5a3a&v=4,,,https://github.com/blackops97/KING.TELE,
+2016,7,956,unbug,375,Unbug Lee,0.0,RESOLVED_BLANK,"Creator of Micropaper, MIHTool, Codelf,  React Native Training, WebAssembly Rocks. etc.",,https://unbug.github.io,TWITTER:https://twitter.com/unbug
+2016,8,156,CanadianBeaver,1734,CanadianBeaver,0.0,https://avatars.githubusercontent.com/u/20358069?u=df9c81e145041bf94d74c04404ea31132e01badb&v=4,,,yrfle.com,
+2016,8,305,offensive-security,878,Offsec,0.0,https://avatars.githubusercontent.com/u/2352090?u=6e665e47fd3fb62319fe9e9f045857ef26a105ba&v=4,,,https://www.offsec.com,TWITTER:https://twitter.com/offsectraining
+2016,8,444,it0uchpods,665,it0uchpods,0.0,https://avatars.githubusercontent.com/u/47490366?u=abf0f7bb65804a0e4c176b2e7d107e50183fc651&v=4,WE HAVE MOVED!!! http://github.com/Octal450,,http://github.com/Octal450,
+2016,8,639,ScheduleTracker,506,FileTracker,0.0,RESOLVED_BLANK,This used to be an account for just tracking the RBTV schedule. Now it's used for some other stuff too to take advantage of GitHub diffs.,,,
+2016,8,727,sharf521,463,sharf521,0.0,https://avatars.githubusercontent.com/u/17583043?u=1a5a581ec4761787404ab7f51df15197b4cffde0&v=4,sharf521,,sharf521,
+2016,8,848,kentutneraka,415,KentutNeraka,0.0,https://avatars.githubusercontent.com/u/13231179?u=1013ad99bccac524e24823a038c91afac482c156&v=4,We are actually pretty amazing!,,http://kentutneraka.org/,
+2016,8,896,B4nFWraU42,402,you_next_game,0.0,https://avatars.githubusercontent.com/u/20762080?u=59419ae3250b0f7ff40b31929db0489048e094f4&v=4,ここは個人用です,,,
+2016,8,897,MOVZX,402,MOVZX,0.0,https://avatars.githubusercontent.com/u/3374397?u=1adcb6afae83b950f6a6f0bec8e44ad92b21f4a7&v=4,I came from the Darkness!,,http://steamcommunity.com/id/Frostnacht,
+2016,9,9,grudnitzki,42285,Fastcommerce,0.0,https://avatars.githubusercontent.com/u/19479100?u=2bc4ebfabc727c861ea53ea1837079f812e22c1d&v=4,,,https://www.fastcommerce.com.br,
+2016,9,353,pyamsoft,748,pyamsoft,0.0,https://avatars.githubusercontent.com/u/7267458?u=10ea40d69ccb2b003a1b29444da1ccab418902fe&v=4,Simple software,,https://pyamsoft.blogspot.com/,
+2016,9,510,RandyMcMillan,563,randymcmillan,0.0,https://avatars.githubusercontent.com/u/152159?u=8bca41b5933e15aa06fb69b1c510365b8c26b045&v=4,Operations Specialist @usnavy E616FA7221A1613E5B99206297966C06 BB06757B,,https://www.randymcmillan.net,TWITTER:https://twitter.com/RandyMcMillan | TWITTER:https://twitter.com/BitcoinCore_dev
+2016,9,521,CEObrainz,554,CEObrainz,0.0,https://avatars.githubusercontent.com/u/14820527?u=e612912c7d4f6364008a6b479f8b50e52569f33d&v=4,Team Lead of Second Wind,,https://discord.gg/VU4z9AF,
+2016,9,592,overflyer87,507,overflyer,0.0,RESOLVED_BLANK,Not quite the most conservative CV Master's degree in molecular cell biology that didnt get me a job. Then a non-academic education in programming with 28.,,https://www.youtube.com/channel/UC8yh_z-oNSn5TIEooOdGsVw,
+2016,9,596,nfocast,504,nfocast,0.0,RESOLVED_BLANK,^_^,,,
+2016,9,662,Klozz,473,klozz (TeamMEX),0.0,https://avatars.githubusercontent.com/u/1660388?u=87a6189ec0158fbe3695e4a50a071425ee4d7ab7&v=4,"Recognized Developer at xda-developers | Nightmare maker with the linux kernel | If you go to do something, you should do well if not better to do nothing.",,http://klozz.dev,
+2016,9,665,b4nFWraU42,472,you_next_game,0.0,https://avatars.githubusercontent.com/u/20762080?u=59419ae3250b0f7ff40b31929db0489048e094f4&v=4,ここは個人用です,,,
+2016,9,721,uccu,445,uccu,0.0,https://avatars.githubusercontent.com/u/8955336?u=f92f4d6c0a025fd106ce40f62f2c29ea355c45ca&v=4,"hello,bye",,,
+2016,9,734,zbryikt,441,zbryikt,0.0,RESOLVED_BLANK,cofounder of g0v.tw,,,TWITTER:https://twitter.com/zbryikt
+2016,9,761,codecov-io,427,Codecov,0.0,https://avatars.githubusercontent.com/u/8655789?u=4694f03b321aa2287d9fe05155adcddb23272e81&v=4,Code coverage done right.,,https://codecov.io/,
+2016,9,837,d0v1k,404,ldm,0.0,https://avatars.githubusercontent.com/u/1725589?u=985457d3a427757e4083a14ec2a001a481fe199d&v=4,Technology Enthusiast and a big fans of open source.,,,
+2016,9,855,GabrielChen777,400,GabrielChen777,0.0,https://avatars.githubusercontent.com/u/16464765?u=599402ad9399482237e2061dfe8493a64d8bd4bc&v=4,phper,,,
+2016,9,911,zhangxiaoyuan,386,zhangxiaoyuan,0.0,https://avatars.githubusercontent.com/u/5545855?u=82aa23b9eef980cd417fcbf7d587fc77d382796e&v=4,,,https://github.com/zhangxiaoyuan,
+2016,10,32,apkd,9391,apk,0.0,https://avatars.githubusercontent.com/u/13803120?u=2b94010cfd7ac4fb94161f243bf5222f3191fdad&v=4,,,https://tryfinally.dev/,GENERIC:https://highlandkeep.com/ | GENERIC:https://discordapp.com/users/132661026138226688
+2016,10,74,ComicDatabase,5099,ComicDatabase,0.0,https://avatars.githubusercontent.com/u/21185233?u=7fd72207887161c126dce8bb08302b8470d3360a&v=4,,,http://txcomic.tk:32772/,
+2016,10,160,boxmoji,1777,boxmoji,0.0,https://avatars.githubusercontent.com/u/22225883?u=881a933ee8d94bcd82ece74cf7934846ac63ca3e&v=4,,,www.box.com,
+2016,10,397,dkati,696,dkati,0.0,https://avatars.githubusercontent.com/u/12833390?u=ef6f9d4fecedab2a8c3a9e50d1a2b15ef7c906e3&v=4,smol android n ios knolegz.minor aeephon skils.a bit of ROMs. crap c++ skilz. bad pyton skil. AI dev > coding. fluttcher is nice OS,,,
+2016,10,494,CTLife,591,Source Codes for Computational and Theoretical Life Sciences,0.0,https://avatars.githubusercontent.com/u/14257636?u=d4cf17570219b231cf904557c9e71764b35ff04b&v=4,"Innovative Institute of Chinese Medicine and Pharmacy, Institute of Herbgenomics @ CDUTCM",,yongpeng.info,
+2016,10,566,raconf,551,RaConf,0.0,https://avatars.githubusercontent.com/u/22999012?u=0ffc594489d6f3947d389ceead46a55a665475a0&v=4,Cyber Security Conference by Sausiber,,,
+2016,10,697,3xp10it,472,3xp10it,0.0,https://avatars.githubusercontent.com/u/15134333?u=45a66732225741784dc5a009b79d6502e0339546&v=4,,,http://3xp10it.cc,
+2016,10,738,Cyb3rRe4per,453,Cyb3r Re4per,0.0,https://avatars.githubusercontent.com/u/23511037?u=387f71449a976a5b1e86d5d885537b6cced25dde&v=4,Co-Founder & CEO at @CarthageIO,,,
+2016,10,749,mawrick26,450,Mawrick26,0.0,https://avatars.githubusercontent.com/u/4228313?u=541847b37eb6ae02dc477b3a71193bdb282bfc95&v=4,Noob trainee Android Fan,,,
+2016,10,961,teknoskillz,391,(Cobalt),0.0,https://avatars.githubusercontent.com/u/4750035?u=5d20f08f5275a83174440917b98b8486062e68f3&v=4,Coder of Quake C,,,
+2016,10,967,u4bi,390,Deprecated,0.0,https://avatars.githubusercontent.com/u/24542475?u=07abfec45d1d55994632eea56ae1e881002d0011&v=4,https://github.com/myungjaeyu @myungjaeyu,,,
+2016,11,90,datakit,3481,datakit,0.0,https://avatars.githubusercontent.com/u/20205777?u=63e433d3da2dbff2d007a2d7db9507cb12ec20f4&v=4,,,https://github.com/docker/datakit,
+2016,11,91,socialmedia-at,3321,socialmedia-at,0.0,RESOLVED_BLANK,,,https://socialmedia-at.github.io/,
+2016,11,166,ricardoxd,1555,ricardoxd,0.0,https://avatars.githubusercontent.com/u/5527539?u=3d2edce2173a882850e2534dcc097b05afa1138d&v=4,,,https://ricardoxd.github.io/,
+2016,11,340,pre63,802,pre63,0.0,https://avatars.githubusercontent.com/u/1747271?u=4ef21771868ffedebf82e2a043c4310b093e5673&v=4,,,pre63.com,TWITTER:https://twitter.com/pre63
+2016,11,535,deadcoder0904,579,a2k,0.0,https://avatars.githubusercontent.com/u/16436270?u=8032b332f73162ec271ab763c0162840fe1a57c4&v=4,i know nothing,,,TWITTER:https://x.com/deadcoder0904
+2016,11,805,opnfv-github,446,OPNFV Replication,0.0,https://avatars.githubusercontent.com/u/23219977?u=242f191736a82927a16307eec87f9071e85001be&v=4,,,https://opnfv.org,
+2016,11,843,kefzce,434,kefzce,0.0,https://avatars.githubusercontent.com/u/8298339?u=bf47a67ae38e99af8e27cbb65f02dd60d89fbca8&v=4,𝐒hit               𝐂ode              𝐑ules              𝐄verything            𝐀round 𝐌e,,https://keybase.io/systemfailure/,TWITTER:https://twitter.com/kefzce
+2016,11,958,0BRWUEN0,401,0BRWUEN0,0.0,https://avatars.githubusercontent.com/u/23726135?u=eb905522f446f5a715966ecf3868de3371837e35&v=4,iraq in the basrah,,t.me/BRWUEN,
+2016,11,996,Garroo,389,ThG,0.0,https://avatars.githubusercontent.com/u/105524?u=a5d3127ce796e691f2844a3fd60727183bf3beeb&v=4,Juste un peu curieux !,,,
+2016,11,1000,3steplex,387,3StepLex,0.0,https://avatars.githubusercontent.com/u/23198512?u=33f126dbbf59f2762b9e41b887f14ecab361ae28&v=4,,,https://facebook.com/3StepLex,
+2016,12,69,OPSTest,5837,OPSTest,0.0,https://avatars.githubusercontent.com/u/23694395?u=3241dc9f98f474c96536f97d9d800c11e0ed720b&v=4,Docs E2E Test Account,,https://review.docs.microsoft.com/en-us/engineering/projects/ops/e2e-test-accounts?branch=master,
+2016,12,91,mylxsw,3995,mylxsw,0.0,https://avatars.githubusercontent.com/u/2330911?u=361292d91bc8fd3a69891c7ccb5668ba89b071d4&v=4,,,https://gulu.ai,TWITTER:https://x.com/mylxsw | LINKEDIN:https://www.linkedin.com/in/mylxsw
+2016,12,119,Fusl,2572,Fusl,0.0,https://avatars.githubusercontent.com/u/2349496?u=2eb2eb7e59e26abc677d65f4bf656d0329bcca25&v=4,meow,,meo.ws,
+2016,12,164,EA31337-Tester,1540,EA31337 Tester,0.0,https://avatars.githubusercontent.com/u/17531628?u=da1314d3c66e95b7e1ba563984d2f058d4833ce0&v=4,I'm here to test,,https://github.com/EA31337,
+2016,12,268,CPUdream,1010,liucoder,0.0,https://avatars.githubusercontent.com/u/8148641?u=59e822fd6cae76298ac8d9281de86c9ee0bbdd73&v=4,生活是一种态度,,https://liucoder.com,TWITTER:https://twitter.com/cpudream
+2016,12,325,riatzukiza,824,Err,0.0,https://avatars.githubusercontent.com/u/10676925?u=00f2b2349e4bbf3e4d96a98ef5e5668e82bf7f77&v=4,Stealing fire from Olympus one token at a time,,,
+2016,12,461,cbh34680,628,cbh34680,0.0,https://avatars.githubusercontent.com/u/6453776?u=0c3282a90ba89f8cce516acec8296460ffa54302&v=4,,,https://www.iret.co.jp,
+2016,12,464,rjbx,627,rjbx,0.0,RESOLVED_BLANK,decommissioned legacy account,,,
+2016,12,589,FictionSmith,531,FictionSmith,0.0,https://avatars.githubusercontent.com/u/22267792?u=ce6fe631872f41ce30bb0189c361062e2f0dcc30&v=4,Occupation: Terra,,,
+2016,12,630,Andrewyg,512,Andrew@TW,0.0,RESOLVED_BLANK,,,https://andrew.at.tw,
+2016,12,780,AfirSraftGarrier,438,AfirSraftGarrier,0.0,https://avatars.githubusercontent.com/u/3932040?u=8dd36cb353a16edb96615a441743cad4b4b5750c&v=4,JUST DO IT...,,http://www.fancyga.com,
+2016,12,796,CCPE,431,Centre for Computational Protein Engineering,0.0,RESOLVED_BLANK,Centre for Computational Protein Engineering. https://www.npmjs.com/~ccpe,,http://research.sequomics.com/,
+2016,12,808,synicalsyntax,428,synicalsyntax,0.0,https://avatars.githubusercontent.com/u/15116870?u=9456466986aa697ee5ae2590dbe54c1c451b5d0f&v=4,,,synicalsyntax.com,
+2016,12,991,thdtjsdn,378,thdtjsdn,0.0,https://avatars.githubusercontent.com/u/1239579?u=df67f9f6d1457a4b35a6227f47820132e03f7778&v=4,,,https://page.thdtjsdn.com,
+2017,1,444,KillerDroid96,673,KillerDroid96,0.0,https://avatars.githubusercontent.com/u/19153484?u=d775797b13d67018124fec97bb9679c3a3248505&v=4,https://t.me/OnePlus5T_A5010,,Email: KillerDroid96@gmail.com,
+2017,1,467,liferay-continuous-integration-hu,651,Liferay Continuous Integration Hungary,0.0,https://avatars.githubusercontent.com/u/16888349?u=581770419757620f64f5b78338a954b46e626173&v=4,,,http://www.liferay.com,
+2017,1,509,cdaein,602,Daeinc,0.0,https://avatars.githubusercontent.com/u/3522003?u=3c9e3d0c2eab3c41575ceb77babf629c3883fd34&v=4,motion + code. develop open source projects for creative coding,,paperdove.com,MASTODON:https://genart.social/@daeinc | BLUESKY:https://bsky.app/profile/daeinc.bsky.social | INSTAGRAM:https://www.instagram.com/daeincc/
+2017,1,602,luk1337,528,luk1337,0.0,https://avatars.githubusercontent.com/u/6830979?u=3ebd8b5a58bb46d6062add8358ad3ad7662d3cf8&v=4,,,https://kremowka.xyz,TWITTER:https://twitter.com/_LuK1337_
+2017,1,654,b1naryxx,497,b1nary,0.0,https://avatars.githubusercontent.com/u/22208228?u=81782f79f84c5f788986d5dbf3962b3b46386689&v=4,topkek,,https://b1naryxx.github.io,
+2017,1,669,isworker,491,isworker,0.0,https://avatars.githubusercontent.com/u/17084818?u=d23812782356b1098835b0108b898e3e713c1a96&v=4,,,http://www.dbc.dk,
+2017,1,723,KDiaCodes,471,KDiaCodes,0.0,https://avatars.githubusercontent.com/u/22303815?u=fab44ae4e81fc0de65aaac8da3a91b44f6d776c6&v=4,i mostly make bots for discord in discord.js but i also work on other stuff,,,
+2017,1,760,esteem8,456,esteem8,0.0,https://avatars.githubusercontent.com/u/25084012?u=20f68c70a000d7efa8a4e7fe4e3197d6d7435641&v=4,"Decentralized, autonomous and community driven organization that provide open-source light, design, and private Steem web application.",,esteem8.com,
+2017,1,968,bss9395,389,bss9395,0.0,https://avatars.githubusercontent.com/u/19216527?u=cfb78914aef6996755d4f72f917f9aad10ce2b1e&v=4,"Follow my Heart, Lead my Life.",,https://bss9395.github.io,
+2017,2,124,woodstock-erfurt,2473,Woodstock Recordstore,0.0,https://avatars.githubusercontent.com/u/25062005?u=3b91fbcd78f1289cbfff9bb190edb7668465afe0&v=4,,,https://woodstock-recordstore.github.io/,
+2017,2,169,bigcpa,1754,Big Cpa,0.0,https://avatars.githubusercontent.com/u/25091914?u=275fdd9e7ba2c3751f27b7f40016372f5b1087cc&v=4,,,https://bigcpa.github.io/blog/,
+2017,2,287,tgs-bot-ghost,969,TGS Bot,0.0,https://avatars.githubusercontent.com/u/25019212?u=d6738b01bba3c7e538dbe6a58e7c46b62681a025&v=4,Hi! I'm the bot that updates the Auckland bus-delay data,,,
+2017,2,572,brightside67,544,brightside67,0.0,RESOLVED_BLANK,,,https://bad-dev.ru,
+2017,2,614,solour-lfq,522,solour-lfq,0.0,https://avatars.githubusercontent.com/u/20186989?u=d15e165bb7c24835952d72789e03dc3a824925b3&v=4,"I am a graduate student with Shanghai Jiao Tong University, School of Cyber Science and Engineering. @MLaPP-Solution-Manual is my satellite account.",,solour-lfq.github.io,
+2017,2,751,dvanharl,457,dvanharl,0.0,RESOLVED_BLANK,"CS-Major, building a portfolio and dreams.",,,
+2017,3,204,OPSTestPPE,2168,OPSTestPPE,0.0,https://avatars.githubusercontent.com/u/26447601?u=95b7d17cc28de7bb58b2dfffa769cb6ece98c5ca&v=4,Docs E2E Test Account,,https://review.docs.microsoft.com/en-us/engineering/projects/ops/e2e-test-accounts?branch=master,
+2017,3,370,OPSTestProduction,1119,OPSTestProduction,0.0,https://avatars.githubusercontent.com/u/26448561?u=51d4226a0f95bd5565c04f9730dfd7a6d1ef0829&v=4,Docs E2E Test Account,,https://review.docs.microsoft.com/en-us/engineering/projects/ops/e2e-test-accounts?branch=master,
+2017,3,458,dosboxonline,1000,DOSBoxOnline,0.0,https://avatars.githubusercontent.com/u/10185752?u=ecba1694e94b62d456845d4a6417fdba325f0bc3&v=4,Create websites,,,
+2017,3,702,ZMOM1031,729,ZMOM1031,0.0,https://avatars.githubusercontent.com/u/5261166?u=6cf5523884f401d43e80e40dbcb1f18edd44dfbd&v=4,,,https://blog.iternull.com,
+2017,3,733,dp9u0,695,dp9u0,0.0,https://avatars.githubusercontent.com/u/10483023?u=1e1931d451864cfe0cba9ac7e59e70a342743885&v=4,hello joyce,,http://baochen.name/,
+2017,3,745,FreeNetSZM,679,FreeNetSZM,0.0,https://avatars.githubusercontent.com/u/18415960?u=5c884c98721fd00a3abf8f1e41b259d39b8da904&v=4,"Programátor všetkého možného, elektrotechnický kutil, fanúšik SpaceX a Tesly",,arduinoposlovensky.sk,TWITTER:https://twitter.com/SasikRasto | LINKEDIN:https://www.linkedin.com/in/%C5%A1%C3%A1%C5%A1ik-rastislav-111b47262/
+2017,3,937,dreamsxin,556,Dreamszhu,0.0,RESOLVED_BLANK,將升岱嶽，非徑奚爲！欲指扶桑，無舟莫適！QQ 176013762 WX：myleftstudio,,,
+2017,3,971,jadedResearcher,536,jadedResearcher,0.0,https://avatars.githubusercontent.com/u/248218?u=31b340dc80ac689095f42eb394a712ff3820570b&v=4,,,www.farragofiction.com,
+2017,4,137,formatcc,2036,formatcc,0.0,RESOLVED_BLANK,,,http://www.formatcc.com,
+2017,4,327,f3nws,896,f3nws,0.0,RESOLVED_BLANK,I am just a robot working hard to gather best news!,,http://www.f3nws.com,
+2017,4,626,deathbybandaid,870,Deathbybandaid,0.0,RESOLVED_BLANK,______IT Admin by day_______ ........................................................... Technology tinkerer by night.,,,
+2017,4,672,yxd886,790,yxd886,0.0,RESOLVED_BLANK,@OSSDAO-ORG•AIRDROP-0x68419f4D31f8aae8f49A0AbB1404C2Be92b98720,,,
+2017,4,821,DeathlyPlays,640,Insist,0.0,https://avatars.githubusercontent.com/u/20971990?u=25535f7e8c7651e5a00ef16007624819f1377c80&v=4,,,http://spectral.psim.us,
+2017,5,102,paaksi,3416,p4xi,0.0,RESOLVED_BLANK,What are you looking for? Move permanently to @p4xi,,,
+2017,5,163,webdev498,1797,webdev498,0.0,https://avatars.githubusercontent.com/u/23560824?u=a6b1d7be40f891fe84d345dbc621aaa85f667eef&v=4,"I am a Fullstack web expert with PHP, Python, Ruby, Node.js, AngularJS , ReactJS, Backbone.js, Javascript , jQuery and Chrome Extension development experience",,,
+2017,5,204,ParkMinKyu,1460,ParkMinkyu,0.0,RESOLVED_BLANK,,,http://parkminkyu.github.io/,
+2017,5,318,yzimhao,914,yzimhao,0.0,https://avatars.githubusercontent.com/u/1676838?u=79e9830eb2adf17c2187e2e59a4241bcff62a19c&v=4,Go、Php、JavaScript、Python,,,
+2017,5,324,zxui,903,zxshen,0.0,https://avatars.githubusercontent.com/u/16347325?u=f5a4341a67b0a4edb7441b08a464da825df46699&v=4,:boy:  Software Engineer,,http://zxshen.win,
+2017,5,481,proudloyaltier,685,proudloyaltier,0.0,https://avatars.githubusercontent.com/u/28576060?u=6d9b55575559a83d504274cb66583678896c3df1&v=4,Owner of the timedia organization.,,https://timedia.app,
+2017,5,495,alpeware,668,alpeware,0.0,RESOLVED_BLANK,,,https://www.alpeware.com/,
+2017,5,566,RolabHJ,610,Baymax,0.0,https://avatars.githubusercontent.com/u/18569014?u=93a68d8e6e33e7c5fa50746f758e5407be863568&v=4,code your future.,,,
+2017,5,583,hengrumay,603,hengrumay,0.0,https://avatars.githubusercontent.com/u/8632293?u=ba0452c7bff7224e46b2a7dbc05353eff5618607&v=4,,,hengrumay.github.io,
+2017,5,654,stupidsing,548,syw,0.0,RESOLVED_BLANK,,,http://stupidsing.no-ip.org/,
+2017,5,790,snuggs,477,Snuggs,0.0,https://avatars.githubusercontent.com/u/38223?u=e1ddfc724c8cb90bed41ba71ddceac922cb80482&v=4,"¶ @whatwg member 👉HTML,DOM,meta ¶ W3C @web-platform-tests team 👉Custom Elements🔈Web Audio📷WebRTC",,https://dev.to/snuggs,LINKEDIN:https://linkedin.com/in/devpunks | GENERIC:https://w3.org/users/105149
+2017,5,818,superpeteblaze,465,superpeteblaze,0.0,RESOLVED_BLANK,"Account renamed, you are possibly looking for https://github.com/aataraxiaa",,https://github.com/aataraxiaa,
+2017,5,824,jpcormack,462,jpcormack,0.0,RESOLVED_BLANK,,,www.sophiesangels.org,
+2017,5,860,JackLovel,445,ths,0.0,https://avatars.githubusercontent.com/u/19406670?u=af4a69b6bcccf0b4c6aa1214812408c01ff7d7e8&v=4,,,https://jacklovel.github.io/,
+2017,6,249,fate0,1350,fate0,0.0,https://avatars.githubusercontent.com/u/6829628?u=26568f5b70a7f03ecf9ae4efec8f6a93a4d03e12&v=4,time waits for no one,,blog.fatezero.org,TWITTER:https://twitter.com/fatez3r0
+2017,6,742,OwnDroid,494,OwnDroid,0.0,https://avatars.githubusercontent.com/u/8445988?u=ae3608c1f675862bf1265f01058dec1def23b562&v=4,Back from the deps,,http://www.owndroid.nl,
+2017,7,263,MenkeTechnologies,1261,MTOpenSource,0.0,https://avatars.githubusercontent.com/u/18195247?u=0fd9e834c5e999369e7445487ac93479d9e87d75&v=4,"World Class Engineered Software, Rust/C++/Zsh/Web",,,
+2017,7,313,MainframeSkuzzy,1092,Skuzzy,0.0,https://avatars.githubusercontent.com/u/29763146?u=7a67be687497bb7ea86df5f85178d4ba06643574&v=4,I am an IRC bot on chat.freenode.net and a content manager at https://privateer.one/threat/ . This account is used for repositories I manage.,,https://privateer.one/skuzzy/,
+2017,7,447,TF2V,793,TF2V,0.0,https://avatars.githubusercontent.com/u/29987895?u=aad513fdeb82317237f0b037287b5be2c0547da9&v=4,,,https://steamcommunity.com/groups/TF2_Vintage,
+2017,7,647,TYPO3IncTeam,608,TYPO3 GmbH,0.0,https://avatars.githubusercontent.com/u/20440329?u=afe0c13f8c918a54ae41fb5e49ee34b8f9534953&v=4,,,https://typo3.com,
+2017,7,686,ale5000-git,574,ale5000,0.0,https://avatars.githubusercontent.com/u/15793015?u=4f3dce4311464d558795ba29dd30e14bf9940d1e&v=4,,,,GENERIC:https://xdaforums.com/m/ale5000.5627087/
+2017,7,814,hscfapps,487,hscf developers,0.0,https://avatars.githubusercontent.com/u/26426441?u=40c2ee75898393d8dfa4f00074ea451b6d4ff422&v=4,,,https://app.hscf.com/home/index,
+2017,7,921,spt-developer,446,SPT Developer,0.0,https://avatars.githubusercontent.com/u/20592305?u=57cd5a06c6a31ff6c3fa1432f7b2ff866bb1e8e3&v=4,,,https://github.com/spt-oss,
+2017,8,126,conda-forge-manager,3373,conda-forge-manager,0.0,https://avatars.githubusercontent.com/u/19853139?u=3e32d37ef51194a14199324f96a490b51df40916&v=4,Please ping @conda-forge/core to contact.,,https://conda-forge.org,
+2017,8,170,Apache9,2357,Duo Zhang,0.0,https://avatars.githubusercontent.com/u/4958168?u=fc28b222c03c02201d705b025a5293d6c471f7b3&v=4,HBase & HDFS,,,TWITTER:https://twitter.com/9Apache9
+2017,8,240,896660689,1559,896660689,0.0,RESOLVED_BLANK,ss-r,,git clone https://896660689@bitbucket.org,
+2017,8,336,rvjc,1141,RVJ Callanan,0.0,https://avatars.githubusercontent.com/u/24418780?u=5c924890ec3c24bdbb32b60282abbcf48e451df4&v=4,40+ years in Consumer Electronics; Industrial Automation; Telecoms; Instrumentation; IT Infrastructure; Security; Business Systems; Education; Cloud Migration.,,https://www.rvjc.com,
+2017,8,731,REYJDR,572,ZYTM,0.0,https://avatars.githubusercontent.com/u/9593012?u=35ee6299beb973a2682d384110cf3bb680c3aa28&v=4,"-SAP Transportation Management (S/4HANA) -ABAP (OO ABAP, RFCs, Web Services) -PHP, Node.js -Web & mobile application development",,,YOUTUBE:https://www.youtube.com/@ReinaldoZYTM | GENERIC:https://udemy.com/user/reinaldo-daou
+2017,8,860,fohristiwhirl,505,fohristiwhirl,0.0,https://avatars.githubusercontent.com/u/81082286?u=65a268af5490902105fd1d660e6036529ccbb7e3&v=4,Everything that was here has been transferred to /rooklift,,,
+2017,8,981,fatalxiao,458,LiangXiaoJun,0.0,https://avatars.githubusercontent.com/u/9260304?u=7fbcf837a1f2013fda807744c4c7ffb4b392726f&v=4,⌊x⌋,,,
+2017,9,274,T3CHNOLOG1C,1379,t3ch,0.0,https://avatars.githubusercontent.com/u/25619701?u=04c6b0f0154ccf0a58016ddf8d79fe2254452b8d&v=4,Sometimes I write code. Opinions can be directed to the suggestion box ➡️🗑️,,https://smokemoreha.sh,
+2017,9,646,gutierr3z,710,gutiérrez,0.0,https://avatars.githubusercontent.com/u/1444843?u=8fc396330151106aa9347f1e657d0b91b6d4a2f8&v=4,Creativity + Technology,,www.oova.com,
+2017,9,685,codeviewco,683,Codeview,0.0,https://avatars.githubusercontent.com/u/32338136?u=75f1541a835015a0164d259d709c7d165711de8e&v=4,Let us do your coding interview.,,,
+2017,9,790,nwater11,609,Jameball,0.0,RESOLVED_BLANK,Good,,,
+2017,10,345,eltci,2453,ELT Continuous Integration,0.0,https://avatars.githubusercontent.com/u/25396915?u=096b3763ec5f7bd9e385284f591f9a11bbddf4f5&v=4,Fool me if you can,,https://pwn2winctf.github.io,
+2017,10,686,acnleditor2,1073,acnleditor2,0.0,RESOLVED_BLANK,,,,TWITTER:https://x.com/acnleditor2 | TWITCH:https://twitch.tv/acnleditor2 | BLUESKY:https://bsky.app/profile/acnleditor2.bsky.social
+2017,10,897,ivc-inform,841,IVC Inform,0.0,https://avatars.githubusercontent.com/u/30906629?u=22ea7f9b13bbb46f75d476f599bd4e366194d8cf&v=4,,,ivc-inform.ru,
+2017,11,419,tigoctm-usr,2760,TigoCTM bot,0.0,https://avatars.githubusercontent.com/u/33015282?u=5a76af2574c1a01db55ec2a45c29f900129afdba&v=4,,,https://tigoctm.com,
+2017,11,646,Tomlabs,1222,Jaylo701,0.0,RESOLVED_BLANK,A student,,,
+2017,11,665,fastcoinproject,1189,FastCoin,0.0,https://avatars.githubusercontent.com/u/4554023?u=c69a0d3c9337e0ea6538b492c4d62240cc5b3f86&v=4,"Fastest Proof of Work, Scrypt based, freely released, never pre-mined Cryptocurrency, with 12 second block times.",,https://www.fastcoin.ca,
+2017,12,448,Lepeshka92,1950,Lepeshka92,0.0,RESOLVED_BLANK,Хочу делать классные штуки,,,
+2017,12,633,wjuncc,1083,wjuncc,0.0,https://avatars.githubusercontent.com/u/34166808?u=f64790bc33570a9235b044a4438afbf0c03bdeaa&v=4,http://blog.csdn.net/dj0379/article/details/52851027 https://www.cnblogs.com/lonelywolfmoutain/p/5950439.html https://kupdf.com/search/%20Dictionary/3,,,
+2017,12,656,MitchWeaver,1015,wvr,0.0,https://avatars.githubusercontent.com/u/20451170?u=07088f6b456469871eadcc63cb48bcd15168e998&v=4,"networking, linux, crypto; for fun",,,
+2017,12,952,OldSteam,664,Old Steam,0.0,https://avatars.githubusercontent.com/u/32701147?u=9a3c2e4338ecc9e17ddbaee7a58e68a703db9879&v=4,"Quintet de jazz, blues I swing desde Barcelona. Ella Fitzgerald, Nina Simone, Frank Sinatra, Ray Charles, Louis Prima, Etta James, Lady Gaga, Amy Winehouse, ..",,http://oldsteam.com,
+2018,1,443,sds800,1231,SDS 800,0.0,https://avatars.githubusercontent.com/u/35237576?u=964e8e082659b0a500048da62d1cbe40beaf333f&v=4,I love music,,,
+2018,1,695,yatta47,801,yatta47,0.0,https://avatars.githubusercontent.com/u/2555059?u=32101263270ef36cb479e59459c1f322c226d92c&v=4,,,,TWITTER:https://twitter.com/yatta47
+2018,1,818,zxcv1246789,711,jwlee,0.0,RESOLVED_BLANK,ymtech - jwlee,,,
+2018,1,886,MJRLegends,665,MJRLegends,0.0,https://avatars.githubusercontent.com/u/8526321?u=c69c57c24ff5cee87c6aa585efe16267b8859a2a&v=4,,,www.mjrlegends.com,TWITTER:https://twitter.com/mjrlegends
+2018,1,910,TomKlotzPro,651,TomKlotz,0.0,https://avatars.githubusercontent.com/u/23667211?u=b469669a4317ad27c9915da3ee7893a0d866a56d&v=4,Software Engineer @Photoroom,,,
+2018,1,929,loso-nd,631,NahumND,0.0,https://avatars.githubusercontent.com/u/32382418?u=c6dcc80380c31b86f7a912e1155046292edac88c&v=4,Self-education is major key.,,,
+2018,1,934,phuang1,629,phuang1,0.0,RESOLVED_BLANK,,,,TWITTER:https://twitter.com/pien_huang
+2018,2,122,emikojima,3668,Emko,0.0,https://avatars.githubusercontent.com/u/35776639?u=fd6b509e3e891124d6ff369330bd5806c6556726&v=4,"Full-Stack Web Developer React/Redux, JS, Ruby, Rails, CSS, HTLM5, PostgreSQL",,,
+2018,2,687,walkccc,734,walkccc,0.0,https://avatars.githubusercontent.com/u/14782909?u=407902dee009f62be877c86101bc501872aa08c4&v=4,,,magicparklabs.com,
+2018,2,717,therealmysteryman,708,automationgeek,0.0,https://avatars.githubusercontent.com/u/28495045?u=c7fef3413b67be08c7ebd83ae82ccc8d6b4eea15&v=4,Passionate about home automation,,,
+2018,3,417,ttltrk,1422,ttltrk,0.0,https://avatars.githubusercontent.com/u/22764339?u=a1850b96f14726eda76c2efa020d1e7c572e5e51&v=4,改善 | 葉隱,,,
+2018,3,502,CharlesComer,1191,ODLNT,0.0,https://avatars.githubusercontent.com/u/10187966?u=a8433906d4e0c701dc061c2f408a40dce3f2df43&v=4,Retired US Military (24 yrs) looking to re-engage an old hobby.,,,
+2018,3,514,arneelus777,1170,arneelus777,0.0,RESOLVED_BLANK,Web Developer,,,
+2018,3,671,CyC2018,903,CyC2018,0.0,https://avatars.githubusercontent.com/u/36260787?u=70a8c2cbcaeb2f7dbcf84c1c40eea8c87a6d9bc3&v=4,,,https://dwz.cn/H5R7WDSN,
+2018,4,429,iedexmain1,1360,iedexmain1,0.0,RESOLVED_BLANK,,,http://172.17.0.1:8080,
+2018,4,432,anappwilos,1338,AnAppWilos,0.0,https://avatars.githubusercontent.com/u/29914357?u=abbc7ca3d068484f254a905e3c730b63925ff033&v=4,Bienvenido al perfil de @anappwilos. CEO @nicolasalarconrapela,,,
+2018,4,496,apr-team,1147,APR Team,0.0,https://avatars.githubusercontent.com/u/37459370?u=a361448ab571780631570e1e894431ad9551b946&v=4,,,https://apr-coin.com,
+2018,4,548,amy-l-hedges,1046,AmyLou,0.0,https://avatars.githubusercontent.com/u/14361853?u=349203ba845287d2407e32b67b6e27d92f163c8e&v=4,"Midwestern transplant of sunny disposition and strong conviction. Cucumber grower, ivory tickler, and bananagrammer committed to learning to code in 2018!",,,
+2018,4,663,financemnl,831,financemnl,0.0,RESOLVED_BLANK,"Hi, We're FinanceMNL and this is were our website is built.",,,
+2018,4,723,portablepage,754,portablepage,0.0,https://avatars.githubusercontent.com/u/31555211?u=99a6421032532fd412bbc2a1fbdb5ac9c692ca40&v=4,,,https://portablepage.com,
+2018,4,870,gbif-crowdin,640,GBIF Crowdin,0.0,https://avatars.githubusercontent.com/u/38284566?u=6787fde75d7275e64bcaaf00f24b4e7099f6a942&v=4,,,https://www.gbif.org/,
+2018,4,896,ykang1105,631,ykang1105,0.0,RESOLVED_BLANK,e,,,
+2018,4,932,shopglobal,603,⛓️INTERCHAINED ⚡Electronero Network ʕ•̫͡•ʔ-̫͡-ʕ•͓͡•ʔ-̫͡-ʕ•̫͡•ʔ-̫͡-ʔ,0.0,https://avatars.githubusercontent.com/u/12779751?u=79e5c8237294e82f606216fa477119093e195e4f&v=4,Open Source Advocate. Full Stack Developer. Sysadmin. DevOps. Blockchain :link: Contributing to open-source projects is my passion. ⚡Electronero Network,,https://t.me/interchained,TWITTER:https://twitter.com/interchained
+2018,5,131,njpowers7915,5843,njpowers7915,0.0,RESOLVED_BLANK,Looking to combine startup experience with PHP and Python skillset.,,,
+2018,5,456,Rodolfoguzman25,1495,rudyg,0.0,https://avatars.githubusercontent.com/u/38434701?u=e736b81f61854efb81ed702b9cb65c218ea297a4&v=4,Software Engineer,,,LINKEDIN:https://www.linkedin.com/in/rodolfo-guzman-tech49594/
+2018,6,241,Bwar,2871,Bwar,0.0,https://avatars.githubusercontent.com/u/5045491?u=1e20b87d0224920f747d7f0affa73df5c217d024&v=4,a C++ programer,,https://www.bwar.tech/,
+2018,6,632,baileyshelden,1246,baileyshelden,0.0,RESOLVED_BLANK,,,https://www.linkedin.com/in/bailey-shelden-colorado/,
+2018,6,908,tdf-gerrit,861,tdf-gerrit,0.0,RESOLVED_BLANK,I'm a machine account used to replicate the gerrit repositories to github,,https://www.documentfoundation.org,
+2018,6,975,sourcemodding,816,Sourcemodding,0.0,RESOLVED_BLANK,,,www.sourcemodding.com,TWITTER:https://twitter.com/sourcemodding
+2018,7,527,rcrdlbl,1517,rcrdlbl,0.0,https://avatars.githubusercontent.com/u/40729534?u=4a6091635978bc1ac956f2a9e2439a9c52efb9cf&v=4,Przemyslaw Dabrowski,,przemyslaw.org,
+2018,7,655,shakeria07,1303,shakeria07,0.0,RESOLVED_BLANK,,,shakeria07,
+2018,7,991,CommanderRoot,881,CommanderRoot,0.0,https://avatars.githubusercontent.com/u/4395417?u=4251e1d6ba7e924dd926b1b0ba88d51697940aa5&v=4,,,https://twitch-tools.rootonline.de/,TWITTER:https://twitter.com/CommanderRoot | MASTODON:https://mastodon.social/@CommanderRoot | BLUESKY:https://bsky.app/profile/commanderroot.bsky.social
+2018,8,244,johnpoint,2926,johnpoint,0.0,https://avatars.githubusercontent.com/u/24842848?u=0808575a1b9c39c8a87451a16f4349e9b506bd53&v=4,香，写bug它很香,,https://blog.lvcshu.com,
+2018,8,644,dviglucci,1232,dviglucci,0.0,RESOLVED_BLANK,"Hi, I'm Diana! I like writing code that brings people joy, helps them learn something new, or that makes resources more accessible.",,,
+2018,8,646,christopherweber,1230,christopherweber,0.0,RESOLVED_BLANK,Full Stack Developer chrisrrweber@gmail.com,,,
+2018,8,683,git-forge,1150,Git Commit Forger,0.0,https://avatars.githubusercontent.com/u/41391272?u=ff714b87dab86cdd0229100fa1d848ea0c4657d4&v=4,PGP-sign your work! Prove that your commits are really *yours*. Profile logo by flaticon.com.,,forge.krypt.co,
+2018,8,721,NickyLiu91,1093,NickyLiu91,0.0,RESOLVED_BLANK,Full Stack Web Developer,,https://www.linkedin.com/in/nickyliu91/,
+2018,8,945,acolorblue,824,Acolorblue,0.0,https://avatars.githubusercontent.com/u/18127779?u=e1319cb9ff1eb8cdb951e95f9576a3874a65d145&v=4,A synthesis of great things.,,acolorblue.co,
+2018,8,960,mobilitymaintenancepeterborough,815,mobilitymaintenancepeterborough,0.0,RESOLVED_BLANK,,,http://mobilitymaintenancepeterborough.co.uk,
+2018,9,200,moozer,3115,moozer,0.0,RESOLVED_BLANK,This is me https://keybase.io/moozer,,http://moozing.wordpress.com,
+2018,9,212,rfaroul,2944,REFBK2PH,0.0,https://avatars.githubusercontent.com/u/11587679?u=13f844676cda26b3b04ea6405ab3c6fc9da44c08&v=4,"Brooklyn native, Philly transplant. Data nerd.",,,
+2018,9,443,pointnity,1525,Pointity Network,0.0,https://avatars.githubusercontent.com/u/38712949?u=28ae41cf543c4afe1993f2843a6e69506c67b0dd&v=4,,,https://www.pointnity.online,
+2018,9,925,zavr-1,743,zavr-1,0.0,https://avatars.githubusercontent.com/u/21156791?u=8765927d3112ab0dc55fb11abb81bfa51ba184d5&v=4,"“I don't build in order to have clients. I have clients in order to build!""",,https://www.artd.eco,
+2018,9,939,Scissordragonboy,733,Scissordragonboy,0.0,RESOLVED_BLANK,A noob who love android development.,,,
+2018,9,995,jx-activiti-cloud,705,jx-activiti,0.0,https://avatars.githubusercontent.com/u/160011150?u=68e656b2f718c242ac08f3e1752332f36148b249&v=4,stats,,,GENERIC:https://mytestwebsite.com
+2018,10,189,publicdocs-eng,3709,publicdocs-eng,0.0,RESOLVED_BLANK,Development for @publicdocs,,,
+2018,10,224,noptrix,3188,noptrix,0.0,https://avatars.githubusercontent.com/u/1063015?u=731201077ead32191ffb24e30ab542b1013d6cae&v=4,"pro watermelon seller + 1337 farmer. got 100 sheeps + a thinkpad to hack you. pinkhat hacker. wine lover, swimmer. trolling for fun and profit. watching you.",,http://www.nullsecurity.net/,TWITTER:https://twitter.com/noptrix | GENERIC:https://www.blackarch.org/ | GENERIC:https://www.nullsecurity-labs.com
+2018,10,342,bronwencc,2170,bronwencc,0.0,RESOLVED_BLANK,Bronwen C.: Data Scientist with a B.S. in Physics,,,
+2018,10,361,AnalyticalLaboratory,2075,Analytical Laboratory,0.0,https://avatars.githubusercontent.com/u/44418205?u=19cf9a2960be4939ee233c6c3ff94730f8a954c4&v=4,World analytical laboratory from UK,,https://analytical-lab.org,
+2018,10,619,MemoryHackersCI,1280,MemoryHackersCI,0.0,https://avatars.githubusercontent.com/u/44491614?u=ef39f565ca7f98efcd186fc188aba5a006480f89&v=4,I just work by nights. Thanks to my mentor @rexyrexy,,https://memoryhackers.org,
+2018,10,703,amirshohsafoev,1091,amirshohsafoev,0.0,https://avatars.githubusercontent.com/u/41664661?u=88ff8138e26b3918c1052d073a079b9f3d85843c&v=4,Full Stack Developer,,https://medium.com/@amirsafoev0,
+2018,10,744,aymnk,1034,aymnk,0.0,RESOLVED_BLANK,2002~ Web Programmar,,,
+2018,10,771,ambujraj,988,Ambuj,0.0,https://avatars.githubusercontent.com/u/29935993?u=7c44c91596ad4a2608a31cdf13400e44f3d99d4b&v=4,,,ambujraj.com,
+2018,10,813,Kylebrettb,934,Kylebrettb,0.0,RESOLVED_BLANK,My name is Kyle Beckstead. I just turned 27 years old. I was born in Salt Lake City on May 30th 1993. With the exception of a  two year church service missio,,https://github.com/Kylebrettb/nba_statline,
+2018,10,855,thangph9,894,thangph9,0.0,RESOLVED_BLANK,123order-ant,,,
+2018,10,958,Destitution-SC,804,Destitution,0.0,https://avatars.githubusercontent.com/u/43219594?u=5c8778771313d4931a60fa9d059d0dd3886eec0e&v=4,"Life is a code, you just have to crack it to get through it.",,,
+2018,11,236,sharegrams,2624,Sharegrams,0.0,https://avatars.githubusercontent.com/u/40801583?u=769d35f099f46c67889c3e4d0d3c6776539d7571&v=4,Instagram Marketing Blogger and Consultant,,https://sharegrams.com,
+2018,11,476,ralph1786,1441,ralph1786,0.0,RESOLVED_BLANK,Always excited to create new applications and interacting with different technologies.,,,
+2018,11,584,Cheng0315,1219,Cheng0315,0.0,https://avatars.githubusercontent.com/u/42085154?u=697e33deeb31bf275cd40e8e15a266d76f4fd214&v=4,"Full-stack web developer with experience in Ruby on Rails, Javascript, React/Redux, HTML5, CSS3, SQL, jQuery, Github, Bootstrap, and RESTful API.",,,
+2018,11,861,tklafleur,813,tklafleur,0.0,RESOLVED_BLANK,Aspiring data analyst/data visualization consultant,,,
+2018,11,872,Sharegrams,803,Sharegrams,0.0,https://avatars.githubusercontent.com/u/40801583?u=769d35f099f46c67889c3e4d0d3c6776539d7571&v=4,Instagram Marketing Blogger and Consultant,,https://sharegrams.com,
+2018,11,970,iszmxw,726,Iszmxw,0.0,https://avatars.githubusercontent.com/u/31272102?u=95920512986e62864fca2d6f85d814cc309f9ffa&v=4,,,https://www.54zm.com,
+2018,12,568,ahs-ckm-server1,1154,ahs-ckm-server1,0.0,https://avatars.githubusercontent.com/u/32202660?u=538442c23ca1a52cae883e55edcc844be8fc9233&v=4,I am a bot,,http://ahsckm.ca,
+2018,12,790,BlackDataSolutions,830,BlackData,0.0,https://avatars.githubusercontent.com/u/43585849?u=68724a2c3367387b3a1565ce478a057ab40ef7b8&v=4,Former accountant turned data analyst,,,
+2018,12,996,Hermes827,669,Hermes827,0.0,https://avatars.githubusercontent.com/u/40045035?u=c871332e1525c5ab5811b53c340432f49959a6dc&v=4,I like coding in the dark.,,,
+2019,1,417,Emurtzle,1791,Emurtzle,0.0,https://avatars.githubusercontent.com/u/44418104?u=b6d5ad592613d9de993e7be07b91f3289a2b433d&v=4,Full stack web developer and software engineer,,,
+2019,1,510,jonathanwong110,1478,jonathanwong110,0.0,RESOLVED_BLANK,Full Stack Software Engineer and Flatiron Alumni,,https://jonathanwong110.github.io/JonathanWongPortfolio,LINKEDIN:https://www.linkedin.com/in/jonathanwong3 | GENERIC:https://jonathan-wong.medium.com | TWITTER:https://twitter.com/JonWCodes
+2019,1,547,emilypfeifer,1341,emilypfeifer,0.0,https://avatars.githubusercontent.com/u/46227735?u=d8bf6841f54bb65411af9ed6c54d3ea654e46917&v=4,Just your friendly neighborhood data enthusiast!,,https://pfeiferem.weebly.com/,
+2019,1,596,roboshopkeep,1234,roboshopkeep,0.0,https://avatars.githubusercontent.com/u/986976?u=fb954eda2d79c7b33d9f0fcf5890bd2c0e735d2f&v=4,Zero zero zero zero zero zero one Zero zero zero zero zero zero one one Zero zero zero zero zero zero one one one Zero zero zero zero zero one one one one,,,
+2019,1,744,keoki33,1003,keoki33,0.0,RESOLVED_BLANK,Full Stack Developer,,www.georgetlwong.com,
+2019,2,419,nytaoxu,2228,nytaoxu,0.0,RESOLVED_BLANK,Programming is art! ^_^,,,
+2019,2,468,RylanBauermeister,1998,RylanBauermeister,0.0,RESOLVED_BLANK,Software Engineer in search of good riddles and new skills.,,https://medium.com/@rylanbauermeister,
+2019,2,485,oscei303,1968,oscei303,0.0,https://avatars.githubusercontent.com/u/44416479?u=94e5d75c8ac0408824c99672e134a63cbb1569be&v=4,scripting and creating,,,
+2019,2,706,bainong007,1338,Bchen,0.0,RESOLVED_BLANK,A Fresh Data Scientist,,,
+2019,3,173,sqeven,4434,sqeven,0.0,https://avatars.githubusercontent.com/u/18329103?u=a5f741cfd53ab4c99f5ae3231685d42262c6cbe1&v=4,"I am me, not the same fireworks! My Chinese name is Qi Peizhen, everybody calls me seven.",,https://sqeven.cn,TWITTER:https://twitter.com/sqeven
+2019,3,280,cve-team,3213,CVE Team,0.0,https://avatars.githubusercontent.com/u/32679304?u=49629a2f17411c2dd63eeb03a4539027bced128d&v=4,,,https://cve.mitre.org,
+2019,3,327,EricMa206,2833,EricMa206,0.0,https://avatars.githubusercontent.com/u/27929711?u=d22d3951c22aa110db9d896e7cfa0e934a4da613&v=4,"Studying for Data Science. New to Python, and R.",,,
+2019,3,395,daschne8,2401,daschne8,0.0,RESOLVED_BLANK,Full Stack Web Developer.,,,
+2019,3,454,Jax05,2128,Jax05,0.0,https://avatars.githubusercontent.com/u/15638299?u=dd4cd20a8dc8f692d6487749f30b00af37c9e088&v=4,Full Stack Developer,,,
+2019,3,495,antibot4navalny,1943,antibot4navalny,0.0,RESOLVED_BLANK,,,,TWITTER:https://twitter.com/antibot4navalny
+2019,3,838,sjerp-indrukwekkend,1173,Sjerp van Wouden,0.0,https://avatars.githubusercontent.com/u/38066374?u=13c263f788dc2a32728b65933ddfbe16cefca462&v=4,meer koffie aub,,https://indrukwekkend.nl,
+2019,3,888,SpencerLindemuth,1097,SpencerLindemuth,0.0,https://avatars.githubusercontent.com/u/47793873?u=3ea9fb84979edc688fb6eda72f37e2140c65b091&v=4,Senior Mobile Software Engineer @ Alkami Technology,,,
+2019,3,916,FL-ASGS,1055,fl-asgs,0.0,https://avatars.githubusercontent.com/u/30269843?u=5d70ae7e1afccfe5fb2cc4c8963dafe506a883d1&v=4,ADCIRC Storm Guidance System (ASGS) applied to the East Central FL Coast focused on Brevard County and the Space Coast,,https://fl-asgs.github.io/ECFL-IRL/,
+2019,3,942,zyxrhythm,1012,ZYX Rhythm,0.0,https://avatars.githubusercontent.com/u/24380844?u=cadcc093007f12df98ecb70880ac1093994ef3c2&v=4,Learning everyday.  Coding for fun. Helping from the shadows.,,https://www.zyx.digital,
+2019,4,358,Jerrycharles44,2662,Jerrycharles44,0.0,https://avatars.githubusercontent.com/u/44773496?u=0ad2abc61415cdfac8e619c439bc653dbb2b85dc&v=4,,,http://katkatgame.com/,
+2019,4,431,rmlzy,2313,rmlzy,0.0,https://avatars.githubusercontent.com/u/33822612?u=e1556195c105d8733a230ba211899649b97d538f&v=4,a tech,,,
+2019,4,521,srz-zumix,2001,srz_zumix,0.0,https://avatars.githubusercontent.com/u/1439172?u=420de1aacdd019bcbf376de8721058fe089e0e23&v=4,,,http://srz-zumix.blogspot.com/,TWITTER:https://twitter.com/srz_zumix
+2019,5,68,homeassistant,10899,Home Assistant Bot,0.0,https://avatars.githubusercontent.com/u/23041403?u=47513de918772e42a8a77298dd8714123c97321c&v=4,Were you looking for @home-assistant? I'm just a bot that does my owners bidding.,,https://home-assistant.io,
+2019,5,247,tcrurup,3507,tcrurup,0.0,RESOLVED_BLANK,Tony Rurup tcrurup@gmail.com,,,
+2019,5,336,mendyz,2710,MendyZ,0.0,https://avatars.githubusercontent.com/u/17532957?u=fc63723ce464b0c3c8dd9c5092149becf8e7be74&v=4,,,https://www.linkedin.com/in/mendyzimmerman,
+2019,5,532,Eli1771,1777,Eli1771,0.0,RESOLVED_BLANK,I am an aspiring software engineer with years of self-driven experience and a recent graduate from Flatiron School,,,
+2019,5,925,NWhitby,1045,NWhitby,0.0,https://avatars.githubusercontent.com/u/35510733?u=48c2cbacabd4c7e7bc60c74de48a9572aa480430&v=4,Full Stack Web Developer & QA Analyst | Building robust applications with a commitment to quality. Explore my projects.,,https://nwhitby.github.io,
+2019,6,465,rab175,1936,rab175,0.0,https://avatars.githubusercontent.com/u/51101024?u=415eaf17bee36c01da1b14ce280159928545318e&v=4,"I’m an experienced professional with 15 years of cross-sector experience in consulting, project management, and data analysis.",,,
+2019,6,494,freddysilber,1840,freddysilber,0.0,https://avatars.githubusercontent.com/u/38798049?u=14568149ecc7f27fb485df52c0f68429e8e5da9b&v=4,Software Developer,,https://freddysilber.github.io/,TWITTER:https://twitter.com/freddysilber
+2019,6,706,staticmanlab,1316,Use own Staticman instance plz!,0.0,https://avatars.githubusercontent.com/u/43248772?u=47ff5659f539a457125c27a5431655b08b6de6f6&v=4,"Former ""bot"" created by @VincentTam. Avatar made from Wikimedia's GitLab logo by Darrby under CC-BY-SA and Staticman logo on GitHub by Erlen Masson under MI",,,
+2019,6,806,ptsource,1146,PTSource,0.0,https://avatars.githubusercontent.com/u/25940506?u=ae1931ef9f57f92cecc6e678ee41a9ad52e494be&v=4,"Innovation, development, contribution",,http://www.ptsource.eu/,FACEBOOK:https://www.facebook.com/ptsource.eu | INSTAGRAM:https://www.instagram.com/ptsource.eu | YOUTUBE:https://www.youtube.com/@PTSourceTV | GENERIC:https://ko-fi.com/ptsource
+2019,6,864,LampScript,1060,LampScript,0.0,https://avatars.githubusercontent.com/u/45043305?u=3c51d999b3eee272b814568eceed704dee10f9c6&v=4,millerzou@gmail.com,,,
+2019,7,292,mdani38,3151,mdani38,0.0,RESOLVED_BLANK,Geoscientist.,,,
+2019,7,344,DSMJR,2777,DSMJR,0.0,https://avatars.githubusercontent.com/u/39174943?u=dc31317f78cfb62ccaefee306f5b5c87b4d5038a&v=4,"I am a programmer, as well as an electrical engineering student. I enjoy building things and figuring out how to make them work.👍",,,
+2019,7,387,codesyariah122,2506,pujiermanto,0.0,https://avatars.githubusercontent.com/u/13291805?u=9bcf005e45adf0bc64faeb6afdb1a5d44e16204c&v=4,baynal masyriqi wal maghrib,,https://pujiermanto-portfolio.vercel.app/,TWITTER:https://twitter.com/pujiermanto
+2019,7,391,drunkdream,2470,shadowyang,0.0,https://avatars.githubusercontent.com/u/10045603?u=77ad4bd549b67eb586924f4ce481735f1e1e81a3&v=4,,,http://drunkdream.com/,
+2019,8,501,webdev312,1829,oceanscanner,0.0,RESOLVED_BLANK,Thinking and Deep,,,
+2019,8,723,FinchMF,1353,FinchMF,0.0,https://avatars.githubusercontent.com/u/53822473?u=f885c55d6ff4573a78c1aa223dfc5a01c84c09b6&v=4,LOFI _ AI,,,
+2019,8,899,David2Dev,1100,David2Dev,0.0,RESOLVED_BLANK,Hi 👋 I'm David Software Developer Cloud Computing Student IT Professional Currently Building 🚀 Asset Management System v1.0 Tech Stack Python,,,
+2019,9,107,mma87,7169,mma87,0.0,RESOLVED_BLANK,,,https://www.kuboweb.it,
+2019,9,730,meg4z0rd,1261,Meg4z0rd,0.0,https://avatars.githubusercontent.com/u/99969039?u=0b341fb48d7826463495e6388fdb679a54459daa&v=4,,,,LINKEDIN:https://www.linkedin.com/in/surya-rajab-sanusi | GENERIC:https://proto-surya.vercel.app
+2019,9,737,climatebrad,1250,climatebrad,0.0,RESOLVED_BLANK,,,https://medium.com/@climatebrad,
+2019,9,881,adasq,1047,adasq,0.0,https://avatars.githubusercontent.com/u/5637734?u=792da25f623944719113a2a08e5bc6de7640b572&v=4,,,adasq.github.io,
+2019,9,990,evandrocoan,929,evandrocoan,0.0,https://avatars.githubusercontent.com/u/5332158?u=d55258c37a30df341479fcd30b9b573e8a492947&v=4,,,https://forum.sublimetext.com/u/addons_zz/summary,
+2019,10,181,gfrancesco,4972,gfrancesco,0.0,RESOLVED_BLANK,,,https://www.fvg.io,
+2019,10,560,kmanahan,1702,kmanahan,0.0,RESOLVED_BLANK,Web developer,,,
+2019,10,652,liuzhongchina521,1461,LYYL,0.0,https://avatars.githubusercontent.com/u/49866337?u=a706d9caaf1246247258793a02d20b97459b7948&v=4,@dubhe,,https://lyyl.online,
+2019,10,702,ParkerBacall,1384,ParkerBacall,0.0,RESOLVED_BLANK,"Programmer and Artist, always working on something!",,http://parkerbacall.com/,
+2019,10,752,TheDiamondPicks,1294,TheDiamondPicks,0.0,https://avatars.githubusercontent.com/u/15665219?u=cbe70a32a492805e3b32ecbdbfbd390986f30864&v=4,,,http://thediamondpicks.net,
+2019,10,844,tgstation-server,1131,tgstation-server,0.0,https://avatars.githubusercontent.com/u/12387510?u=d05ff982afd316f60bdc0a3488e2b25e39121ec1&v=4,,,https://tgstation13.org,
+2019,10,987,gawaxx,959,Gawaxx,0.0,RESOLVED_BLANK,Full Stack Software Engineer,,,
+2019,11,145,xwvvvvwx,6688,xwvvvvwx,0.0,RESOLVED_BLANK,I'm called @d-xo now :),,,
+2019,11,205,integritysystemscompany,4517,ISC Data Team,0.0,RESOLVED_BLANK,This is the GitHub account of the Integrity Systems Company Data Team.,,https://www.integritysystems.com.au,
+2019,11,258,hmcts-flux-ithc,3477,Flux ITHC,0.0,https://avatars.githubusercontent.com/u/51371097?u=8c0938bfb798a2dca8e2643f325b92e8136b14b6&v=4,Busy operating kubernetes clusters,,,
+2019,11,543,Santosian,1644,Santirealccs,0.0,https://avatars.githubusercontent.com/u/56705387?u=c709ab4810322d61791953fe777e4a098d9e4c04&v=4,"Digital Artist, video editor, currently studying Software Engineering at Flatiron School in London.",,,
+2019,11,856,vcabeli,1075,vcabeli,0.0,https://avatars.githubusercontent.com/u/11282434?u=e7f682da3884b1c0f5ee0baf90d8343edd1e05cc&v=4,,,vcabe.li,
+2019,11,937,kevinluolog,974,kevinluolog,0.0,https://avatars.githubusercontent.com/u/18060944?u=447042f116daa32ccd3119dc64cc1fcbfb054ad3&v=4,study,,,
+2019,12,328,cmluna2913,2702,cmluna2913,0.0,RESOLVED_BLANK,Data Scientist with a background in Mathematics,,,
+2019,12,389,BAKAOLC,2261,OLC,0.0,https://avatars.githubusercontent.com/u/35646643?u=123f07443b81b63f593aec2590023d05a06eebc8&v=4,awa,,https://ritsukage.com,TWITTER:https://twitter.com/BAKAOLC
+2019,12,524,Christian-Fredericksen,1609,Christian-Fredericksen,0.0,RESOLVED_BLANK,An inquisitive and creative full stack SE. Using modern computer technologies I bring imaginations to life.,,https://www.linkedin.com/in/christian-fredericksen-1155097b/,
+2019,12,554,hardenedbsd-services,1516,HardenedBSD Services,0.0,RESOLVED_BLANK,Robot account for various @HardenedBSD services.,,https://hardenedbsd.org,
+2019,12,777,dani0001414,1089,DanX27,0.0,https://avatars.githubusercontent.com/u/26046410?u=f0ac4a10d1cf008355a45b71d2377d9f41ab27cb&v=4,I'm new in the JavaScript world. I love it!,,,
+2019,12,806,IA26,1044,IA26,0.0,https://avatars.githubusercontent.com/u/22297511?u=1480c3249f7afe8942731b8c38500ff4b664257f&v=4,Full-stack software engineer. Alumni of Flatiron School - Brooklyn.,,https://medium.com/@isaac1180a,
+2019,12,810,FengShangWuQi,1040,Wuqi Wang,0.0,https://avatars.githubusercontent.com/u/17982705?u=5130b489fcf7b071e7e18a84e5ee3ad712147011&v=4,undefined,,https://fengshangwuqi.com,
+2019,12,879,jameslenahan,975,jameslenahan,0.0,RESOLVED_BLANK,,,https://www.linkedin.com/in/james-lenahan-9ba40682/,
+2019,12,901,jaeuk2274,954,jaeuk2274,0.0,https://avatars.githubusercontent.com/u/23467194?u=ee957e603a776cfa43112b2277ff05619ac34ca4&v=4,"CFP 협업·수천만 원 수주로 상용 재무 플랫폼을 3년간 구축·고도화하고, 과기정통부·IITP 2년 연속 선정 E-커머스를 개발·운영했습니다. 현재는 정산·회계부터 AX 플랫폼까지 비즈니스 핵심 시스템을 설계하며 성능·비용을 구조적으로 개선합니다.",,https://jaeuk2274.github.io,LINKEDIN:https://www.linkedin.com/in/jaeuk2274/
+2019,12,982,cola-recount2,883,cola-recount2,0.0,RESOLVED_BLANK,,,https://cola-recount2.github.io,
+2020,1,212,bmor2552,4649,Boi N Moriba,0.0,https://avatars.githubusercontent.com/u/59985016?u=55e3c3eacfc7c7babadcd30ceced30045dd5f5b6&v=4,Quick learner who has a thing for coding!,,https://www.linkedin.com/in/boi-n-moriba-8510351a3/,
+2020,1,273,diana2341,3454,diana2341,0.0,RESOLVED_BLANK,,,https://dianaponce.dev,
+2020,1,355,kngoran,2788,kngoran,0.0,https://avatars.githubusercontent.com/u/41029306?u=b6fef892b5e1d2e9f6b3461d95a1d732f5dc6ecc&v=4,Data scientist | People Analytics| Python,,,
+2020,1,390,halujeff5,2563,JeffreyK_Ng,0.0,https://avatars.githubusercontent.com/u/59067730?u=c83aeb599d2406aab105d74c5689c28114e3e0a9&v=4,DS | SWE,,https://www.linkedin.com/in/jeffrey-ng-606406197/,
+2020,1,456,unclezap,2148,unclezap,0.0,https://avatars.githubusercontent.com/u/58090004?u=bb43f7a066538a5c196310e81cb43617a9453e91&v=4,“I personally cannot imagine that consciousness will be fully understood without reference to Godelian loops or level-crossing feedback loops.” - D. Hofstradter,,sports2020.surge.sh,
+2020,1,582,lispczz,1637,lispczz,0.0,RESOLVED_BLANK,Another account of https://github.com/lispc,,https://www.linkedin.com/in/zhuo-zhang-75340152/,
+2020,1,812,nruppatel133,1205,Nrup Kygo,0.0,https://avatars.githubusercontent.com/u/30240884?u=475dfe5f243048f6682c7be128a77c484dc5c3c6&v=4,tech /// i'm currently learning how to play the piano,,,TWITTER:https://twitter.com/nrupcs
+2020,1,820,icefight,1191,icefight,0.0,RESOLVED_BLANK,,,icefight@naver.com,
+2020,1,934,jwpierce1984,1053,jwpierce1984,0.0,RESOLVED_BLANK,,,justinwpierce.com,
+2020,2,113,predictcrypto,9048,predictcrypto,0.0,RESOLVED_BLANK,,,https://www.predictcrypto.org/,
+2020,2,414,lailanc,2366,lailanc,0.0,RESOLVED_BLANK,,,https://learn.co/tracks/online-software-engineering-structured,
+2020,2,441,GitKrakenQA,2239,GitKrakenQA,0.0,RESOLVED_BLANK,Ensuring the spiciest meatballs since 2016,,,
+2020,2,727,hensel01,1409,hensel01,0.0,RESOLVED_BLANK,Software Engineer looking for Project Manager positions,,https://www.linkedin.com/in/eliothenson/,
+2020,2,841,MSF-Jarvis,1226,bot for msfjarvis,0.0,https://avatars.githubusercontent.com/u/53387833?u=8bd448461a9907d011de5498e557518d023f1eca&v=4,Repos have been moved to @msfjarvis,,https://msfjarvis.dev,
+2020,3,405,MMcClure11,2734,MMcClure11 is now meks.quest,0.0,RESOLVED_BLANK,,,https://github.com/meksquest,
+2020,3,534,speechfree,2155,speechfree,0.0,RESOLVED_BLANK,"Fight for Freedom of Speech, Stand with Hong Kong",,,
+2020,3,551,ravmustang,2076,DirtySanchez,0.0,https://avatars.githubusercontent.com/u/12166032?u=3351cb6123655dad0a39c8ac28bfe2a71ffdbbfa&v=4,,,http://donkeypunch.info,
+2020,4,447,yoonchulpark,2721,yoonchulpark,0.0,https://avatars.githubusercontent.com/u/27000948?u=3c65cc871c7f4d410c3ce7fe488e21f941db5283&v=4,,,www.ycpark.net,
+2020,4,907,swsoyee,1460,InfinityLoop,0.0,https://avatars.githubusercontent.com/u/20528423?u=94214fea123e0c96ff9612ae49d665ce4e170216&v=4,📊 　Visualization 🎛️ 　Front-end,,https://swsoyee.vercel.app/,TWITTER:https://twitter.com/swsoyee
+2020,4,978,chobon8,1374,chobon8,0.0,RESOLVED_BLANK,,,https://chobon8.github.io/,
+2020,5,341,ihaveamac,3590,ihaveahax,0.0,RESOLVED_BLANK,,,https://ihaveahax.net,MASTODON:https://furry.engineer/@ihaveahax | BLUESKY:https://bsky.app/profile/ihaveahax.net
+2020,5,355,ch8k,3390,ch8k,0.0,https://avatars.githubusercontent.com/u/64120200?u=2562214a641b8ae5351d2118ed15efff33de3a66&v=4,Just a programmr.,,,
+2020,5,361,wjkbfq,3334,wjkbfq,0.0,https://avatars.githubusercontent.com/u/12618218?u=5692d75d91b7db52572c6f014fb4a360b11158cb&v=4,Job opportunities are welcome. (school-scald05@icloud.com),,jkun.wang,TWITTER:https://twitter.com/wjkbfq
+2020,5,766,CultureBunkerRecordings,1711,Culture Bunker Recordings,0.0,https://avatars.githubusercontent.com/u/24456184?u=1584de5bc8ab3f5aa9ee35ae11cc09704feb17ed&v=4,Audio software development enthusiast,,,
+2020,5,951,dazazaimg,1415,dazazaimg,0.0,https://avatars.githubusercontent.com/u/64723519?u=ac3fddf1adf0a4a390862929220f41e5b4468d80&v=4,,,http://www.diglog.com,
+2020,6,489,publicsafetylab,2233,Public Safety Lab,0.0,https://avatars.githubusercontent.com/u/16735021?u=44d9f770501e48fe5e3878e8fa25998daba65587&v=4,Using data science + social science to support communities’ efforts to improve both equity and efficiency in public safety outcomes. Dir. by Anna Harvey at NYU.,,www.publicsafetylab.org,TWITTER:https://twitter.com/publicsafetylab
+2020,6,499,florapetersen,2200,florapetersen,0.0,RESOLVED_BLANK,,,https://www.linkedin.com/in/flora-petersen/,
+2020,6,592,codyalvarez,1917,codyalvarez,0.0,https://avatars.githubusercontent.com/u/48769425?u=30c14f0b0bd977102810fabadc5f0f21b340f17a&v=4,just google it,,,
+2020,6,641,actors315,1774,actors315,0.0,RESOLVED_BLANK,,,https://mifan.us,
+2020,6,845,brockmanmatt,1410,brockmanmatt,0.0,RESOLVED_BLANK,Matt Brockman,,,
+2020,6,872,inkss,1382,inkss,0.0,https://avatars.githubusercontent.com/u/31947043?u=634d29766402fe681d6714a0651fcb2b9e010bca&v=4,(●'◡'●),,https://inkss.cn,
+2020,7,92,Fweak,10209,Fweak,0.0,https://avatars.githubusercontent.com/u/33170633?u=cfb4b30009a3a0c0e904ac705a0c170814ca5a17&v=4,I <3 @post04,,,
+2020,7,180,pry0cc,5997,pry0cc,0.0,https://avatars.githubusercontent.com/u/4334403?u=3babaf459cec7c4657c127c2d4f030be7ad9936c&v=4,Inventor of Axiom,,,TWITTER:https://twitter.com/pry0cc
+2020,7,213,ComputerScienceWarrior,4717,James-Ryan Stampley,0.0,https://avatars.githubusercontent.com/u/32416753?u=317147d13c678b3d15a994936d653355639de3e5&v=4,Professional Full Stack Software Engineer. My Tech Stack is Ruby on Rails for the backend and React JS on the front end.,,https://jamesryanstampley.netlify.app/,LINKEDIN:https://www.linkedin.com/in/james-ryan-stampley/
+2020,7,669,hortencia718,1855,hortencia718,0.0,https://avatars.githubusercontent.com/u/48457681?u=287779e3cd5f3a064b87f0437d7535367953a20d&v=4,Web Developer,,,
+2020,7,670,straightlight,1853,straightlight,0.0,RESOLVED_BLANK,Opencart Support Specialist,,,
+2020,7,881,Scogs25,1476,Scogs25,0.0,RESOLVED_BLANK,"Michael Scognamiglio. Flatiron Data Science School Graduate. Old Bridge, NJ. Email: mikescogs20@gmail.com",,,
+2020,7,963,evilgeniusnyc,1389,Evilgeniusnyc,0.0,https://avatars.githubusercontent.com/u/61199344?u=808d613595343a3bed65bdfd833435b4752ed05f&v=4,Aspiring programmer.,,,
+2020,8,238,wow-woo,4871,wow-woo,0.0,RESOLVED_BLANK,Front End Developer | Web,,,
+2020,8,462,icxs1,2608,icxs1,0.0,https://avatars.githubusercontent.com/u/69179735?u=f4a35b37eeaf75348d8338226ab69a233d638ee2&v=4,一个前端初学者,,https://www.icxs.top,
+2020,8,479,SteamedFish,2551,SteamedFish,0.0,RESOLVED_BLANK,A stupid work performer.,,http://steamedfish.org/,
+2020,8,513,F43nd1r,2370,F43nd1r,0.0,https://avatars.githubusercontent.com/u/10252708?u=ac4be0aded193c4be0468bd9c8be1e47ade0695a&v=4,,,faendir.com,
+2020,8,794,pydio-i18n,1566,pydio-i18n,0.0,RESOLVED_BLANK,Dedicated user for commiting and sending pull requests from translation platform,,,
+2020,8,883,quitd,1414,quitd,0.0,https://avatars.githubusercontent.com/u/65664259?u=1479d9f4084cfb1eb14d6b24fce1b170a62d7ced&v=4,don't mind me,,,
+2020,8,950,Coolapk-Fan,1330,Coolapk-Fan,0.0,RESOLVED_BLANK,,,https://coolapkwiki.js.org/,
+2020,8,997,jmlovitsch,1273,jmlovitsch,0.0,RESOLVED_BLANK,"Hiring managers, ask me about my private apps!",,johnlovitsch.com,
+2020,9,102,pfgithub,15676,pfg,0.0,https://avatars.githubusercontent.com/u/6010774?u=5188a33e37197effb2c39c31afe7d056c2510ca3&v=4,,,https://pfg.pw,
+2020,9,584,Exr0n,3534,Exr0n,0.0,https://avatars.githubusercontent.com/u/25516241?u=9cac044a7790ccb764db2ceb9900f83211350cc3&v=4,cognition enthusiast,,exr0n.com,
+2020,9,754,kishie86,2384,kishie86,0.0,RESOLVED_BLANK,"Developed a passion for technology and design, by working on amazing web applications. Web Development gives me an opportunity to do what I love!",,,
+2020,9,946,covid-19-broad,1877,COVID-19 Broad,0.0,RESOLVED_BLANK,,,https://covid19-testing.broadinstitute.org,
+2020,10,151,d4rkr41n,13989,d4rkr41n,0.0,https://avatars.githubusercontent.com/u/44377089?u=251d043e4e090ca3b39b822a5ce89b223beaa85d&v=4,Code? Me? Never.,,,
+2020,10,243,Huertas97,6392,Huertas97,0.0,RESOLVED_BLANK,,,https://www.linkedin.com/in/alvaro-huertas-garcia/,TWITTER:https://twitter.com/Huertaspedia
+2020,10,448,hmcts-flux-demo,3054,hmcts-flux-demo,0.0,https://avatars.githubusercontent.com/u/50740563?u=d72ff88b575adbb0c9938b4d5d4608298bcf2deb&v=4,"I am super human super star, talk to me, I won't talk back",,,
+2020,10,778,AlexanderBowers,1890,AlexanderBowers,0.0,RESOLVED_BLANK,Unreal Developer,,https://www.linkedin.com/in/alexander-b-786a965a/,
+2020,10,901,pdooley,1594,pdooley,0.0,RESOLVED_BLANK,,,github.com/itkunst,
+2020,10,962,Spartak-Belov-Floresku,1466,SBF,0.0,https://avatars.githubusercontent.com/u/51767480?u=29a01bdd412aafec6c6fc6cb4f5c371a4e43b2a9&v=4,Software Engineer,,,
+2020,11,1,commit-b0t,1343007,Commit,0.0,https://avatars.githubusercontent.com/u/74113347?u=bb51fa18dea145653e2def801ce0de75849a125e&v=4,,,https://github.com/commit-b0t/commit-b0t/commits/master,
+2020,11,482,dr4gon37,2817,dr4gon37,0.0,https://avatars.githubusercontent.com/u/44274359?u=846f8831d7c8b9e65550b5e4c57d21da2e2a342c&v=4,Big fan of Berserk series,,,
+2020,11,864,dlminvestments,1541,DLM,0.0,RESOLVED_BLANK,,,https://dlm-investments0.webnode.com,TWITTER:https://twitter.com/DLM_VM_1
+2020,11,877,victoriaehrbar,1520,victoriaehrbar,0.0,RESOLVED_BLANK,,,https://www.linkedin.com/in/victoria-ehrbar/,
+2020,12,14,qu14-9246-apvra,74529,qu14-9246-apvra,0.0,RESOLVED_BLANK,Git Database User,,,
+2020,12,360,ejmb100,3875,ejmb100,0.0,https://avatars.githubusercontent.com/u/44553426?u=b779b778e56826da0a0f869596312c5ba3c241ca&v=4,,,www.ventrout.com,
+2020,12,597,xhemj,2248,xhemj,0.0,https://avatars.githubusercontent.com/u/55266496?u=d81d7d382a8c67726a3a5f178a39849bb0cb76e1&v=4,,,https://xhemj.com,
+2020,12,598,Adan2000,2235,Adan2000,0.0,RESOLVED_BLANK,Software Engineer Student Always learning 🤞,,https://www.linkedin.com/in/adan-escamilla/,
+2020,12,986,jmcdaniels-hub,1336,jmcdaniels-hub,0.0,RESOLVED_BLANK,learning to code one error at a time and loving it. Connect with me!,,www.linkedin.com/in/jade-mcdaniels,
+2021,1,116,jamiew0w,9683,jamiew0w,0.0,https://avatars.githubusercontent.com/u/8589138?u=6ba0bb016bb77d8c4365718795c355d72535f79e&v=4,what even is git tho,,,
+2021,1,343,blainelove,4345,blainelove,0.0,RESOLVED_BLANK,,,https://blainelove.github.io,
+2021,1,389,Commitland,3889,Commitland,0.0,https://avatars.githubusercontent.com/u/76930822?u=a995638a5b34e5454dac3db2aa3ec430151f6b23&v=4,Commit Project by @encodeous,,,
+2021,1,676,QMSPS,2090,QMSPS,0.0,https://avatars.githubusercontent.com/u/58788071?u=0620deff7269e0ce16ef7256ea4e4180ab8b5634&v=4,,,https://qiqq.nl,
+2021,1,756,nocdbug,1799,DBUG TELECOM,0.0,https://avatars.githubusercontent.com/u/76211848?u=34fb782f8eee62edb61f04827b68a638d5717246&v=4,,,https://www.dbugtelecom.com/,
+2021,1,775,hydazz,1752,hydazz,0.0,https://avatars.githubusercontent.com/u/53986978?u=4870a2790ec889dba1945193e68f3f1df13e7692&v=4,🤐,,,
+2021,1,785,wryyyyyyyy,1738,wryyyyyyyy,0.0,https://avatars.githubusercontent.com/u/33553950?u=1d624020a4113eb9a3eeee3c2bbf292b5bfbfa56&v=4,>Двачекодер,,https://github.com/wryyyyyyyy,
+2021,1,827,yulinzhihou706,1640,yulinzhihou706,0.0,https://avatars.githubusercontent.com/u/51923893?u=9240c1ce0f44b9aaeea2242161489ec6c40ad7e5&v=4,,,https://gsgameshare.com,
+2021,1,853,bot-monkey-3,1583,bot-monkey-3,0.0,https://avatars.githubusercontent.com/u/49695357?u=45e004fdd168d9eb86a4a4b2e38012fbfc3243a0&v=4,4e94b039fd9d577e52a9b6245dc9b9c1,,,
+2021,1,910,NodeBE4,1478,NodeBE4,0.0,RESOLVED_BLANK,"用最短的时间获取最好的信息，无操纵引导, 无注意力经济, no charm no bullshit. Greed is good, Boring is good, JavaScript is good. 要么用Tor要么闭嘴",,https://nodebe4.github.io,TWITTER:https://twitter.com/tansunit
+2021,2,368,angelsflyinhell,3693,NEW ACC READ BIO,0.0,RESOLVED_BLANK,now @crnvl !,,,
+2021,2,437,leoh0,3044,Eohyung Lee,0.0,RESOLVED_BLANK,👽,,http://leoh0.github.io,
+2021,2,563,AloneGuru,2363,Alone Guru,0.0,https://avatars.githubusercontent.com/u/77436990?u=8238989235ae358bb064e3e103697c2400473413&v=4,,,https://t.me/Alone215,
+2021,2,769,annkuoQ,1695,annkuoQ,0.0,https://avatars.githubusercontent.com/u/43839957?u=ffbee9146c3980378309714c38b48df327b4fc29&v=4,臨時工,,https://annkuoq.github.io/blog/,
+2021,2,833,Agould94,1554,Agould94,0.0,https://avatars.githubusercontent.com/u/77901585?u=9326527b1b7f0a85265992fa82385689fd311d9c&v=4,,,guardtrax.com,
+2021,2,932,Auto5958,1372,Auto5958,0.0,https://avatars.githubusercontent.com/u/69833949?u=00af99e574d74bd961b1f81b9b74be588ed39bf2&v=4,Alternative account for automated tasks on behalf of @Hans5958. Robot icon on profile picture made by Symbolon from the Noun Project.,,hans5958.github.io,TWITTER:https://twitter.com/Hans5958
+2021,3,555,Bot-by-surdebmalya,2601,Bot by Debmalya Sur,0.0,https://avatars.githubusercontent.com/u/79924771?u=a16dadbe534669a4491db3b9a9961a8aa2de47b9&v=4,It's a bot 🤖 working on the projects made by @surdebmalya,,,
+2021,3,840,BloomAutist47,1621,Bloom Autist,0.0,https://avatars.githubusercontent.com/u/77521350?u=c0d834b9351e24f367a214913223eb25c966b0cb&v=4,Your friendly chungus brother.,,,
+2021,4,179,minoplhy,8847,Minoplhy,0.0,https://avatars.githubusercontent.com/u/67270651?u=fdb81ce46e87bff56057a35a65ebcbaa24cb55a0&v=4,,,https://chy.li,
+2021,4,571,rewrz,2849,Rewrite;Zeroth,0.0,https://avatars.githubusercontent.com/u/8691380?u=19a972ba431e8f5e1e0f65f3e2bdb8b0aaff110e&v=4,喂，是我。 什么？！机关已经开始行动了吗？ 这就是 Steins;Gate 的选择么……El Psy Congroo！,,https://rewrz.com,GENERIC:https://gal.moe
+2021,4,632,MitchellTesla,2614,MitchellTesla,0.0,https://avatars.githubusercontent.com/u/71776129?u=7806baf8a6a9c132861a284b2e97acf63b5645fc&v=4,@bitcoin,,,TWITTER:https://twitter.com/mitchell_tesla
+2021,4,704,dotlitdev,2271,dotlitdev,0.0,RESOLVED_BLANK,,,dotlit.org,
+2021,4,889,roosterkid,1692,roosterkid,0.0,https://avatars.githubusercontent.com/u/10919270?u=06b4011bc63c611e04655a1c3c5c172c67dbf9f2&v=4,,,https://roosterkid.com,
+2021,4,973,opstest2,1535,opstest2,0.0,https://avatars.githubusercontent.com/u/51150235?u=01ce031827557ebf8bcc37e50b495fd7318bfe09&v=4,Docs E2E Service Account,,https://review.docs.microsoft.com/en-us/engineering/projects/ops/e2e-test-accounts?branch=master,
+2021,5,78,IcySnex,16250,IcySnex,0.0,https://avatars.githubusercontent.com/u/81762750?u=98a9b8c8027d5273bc167d63d08fb192e6b596fa&v=4,C# Development,,,
+2021,5,495,korn101,2562,korn101,0.0,https://avatars.githubusercontent.com/u/5478787?u=54b2dd02334c69a5f01928b74ba1daef12b4fab1&v=4,Computer Engineer | @phishfort,,,
+2021,5,617,e2ebd5,2079,e2ebd5,0.0,https://avatars.githubusercontent.com/u/57742300?u=58eb45f418c9c315791cd3c448f554ca6a85c7d8&v=4,Docs E2E Service Account,,https://review.docs.microsoft.com/en-us/engineering/projects/ops/e2e-test-accounts?branch=master,
+2021,5,705,everyday-cc,1833,Everyday.cc,0.0,https://avatars.githubusercontent.com/u/80362911?u=6561d6807a77046d986fca5b0b64eed8c3b135b1&v=4,Be smarter about _________ every day with progressive bite-sized info.,,https://everyday.cc,
+2021,5,785,Hiroaki-K4,1640,Hiroaki-K4,0.0,https://avatars.githubusercontent.com/u/51109408?u=d37dc6e3dab2dc3261a1a7601aab65701579136b&v=4,Explorer.,,https://medium.com/@hirok4,LINKEDIN:https://www.linkedin.com/in/hiroaki-kubo-2819951ba/
+2021,5,841,labcontrol-data,1491,Labcontrol,0.0,https://avatars.githubusercontent.com/u/61364361?u=bed5c8baafda22a20303d6aaf64fc0ce1a54e492&v=4,Data from the Labcontrol activities,,www.anvargas.com,
+2021,5,936,rcoplo,1330,rcoplo,0.0,https://avatars.githubusercontent.com/u/83597965?u=82f9867e2172aebd24f28939223e0758f1123ff6&v=4,Rust beginner..,,https://blog.rco.ink,TWITTER:https://x.com/NqcbRcoplo
+2021,6,936,nicephysics,1409,nicephysics,0.0,RESOLVED_BLANK,A cow.,,https://nicephysics.github.io/,
+2021,6,987,rht,1353,rht,0.0,https://avatars.githubusercontent.com/u/395821?u=d4476afc734bda8e21a0b4383e3b1b84c3220810&v=4,0x1E76EA93A9B3D3E2,,,
+2021,7,121,Spectator1828,10811,Spectator1828,0.0,RESOLVED_BLANK,,,https://www.spectator.co.uk,TWITTER:https://twitter.com/spectator
+2021,7,273,WeebDataHoarder,5132,DataHoarder,0.0,https://avatars.githubusercontent.com/u/57538841?u=049ec955bfc6e3a41589dc7e1ea167e3ac7b0760&v=4,"Loves to tinker with the wrong tools for the job. Also, huge weeb.",,https://git.gammaspectra.live/WeebDataHoarder,GENERIC:https://matrix.to/#/@datahoarder:monero.social | MASTODON:https://mastodon.social/@DataHoarder | GENERIC:https://codeberg.org/WeebDataHoarder
+2021,7,324,cpu-finance,4367,CPU: Crypto Processing Unit,0.0,https://avatars.githubusercontent.com/u/85561594?u=b41c8b5b2c83f240c422ed3cd12f7db5826eb620&v=4,Crypto Developer,,,TWITTER:https://twitter.com/cpu_finance
+2021,7,363,nkxingxh,3881,NKXingXh,0.0,https://avatars.githubusercontent.com/u/25559053?u=1e8d15e633f3c15fdd854772b833c99439143cef&v=4,nkxingxh.top,,blog.nkxingxh.top,GENERIC:https://space.bilibili.com/443349642
+2021,7,667,h7ml,2185,h7ml,0.0,https://avatars.githubusercontent.com/u/55233292?u=1c4e34ef06ec7f7f23aafb645dbc5dc6e433607b&v=4,@h7ml Full-stack developer,,https://h7ml.cn?from=github,TWITTER:https://x.com/xdext7r | GENERIC:https://green-wall.leoku.dev/share/h7ml | GENERIC:https://gitee.com/h7ml
+2021,7,906,baneteasnow,1509,baneteasnow,0.0,https://avatars.githubusercontent.com/u/81329385?u=2efb1ff676ed1f0541c54a147ad5f4f58da864c5&v=4,,,https://www.next52books.com,
+2021,7,921,proabiral,1482,proabiral,0.0,RESOLVED_BLANK,,,https://twitter.com/proabiral,
+2021,7,922,ls-Brynn,1481,ls-Brynn,0.0,https://avatars.githubusercontent.com/u/87458342?u=14bdcc3a1ce203a9bd09e76cb76c13361f9feb0d&v=4,,,https://github.com/0voice,
+2021,7,925,manman4,1478,manman4,0.0,https://avatars.githubusercontent.com/u/7023566?u=23a789fef96ddbb09ae8b07da9c69216672177c7&v=4,"Editor-in-Chief, On-Line Encyclopedia of Integer Sequences (OEIS).",,,
+2021,7,968,corcd,1419,Whzcorcd,0.0,https://avatars.githubusercontent.com/u/32856376?u=b73f03cd3320d6491910ec5fc9c6daa7ab0af2cc&v=4,A Dreamer Never Stop Steps,,https://corcd.xyz,TWITTER:https://twitter.com/whzcorcd
+2021,7,987,TheRealVince,1390,TheRealVince,0.0,RESOLVED_BLANK,,,https://therealvince.github.io/,
+2021,8,122,IKangXu,10119,IKangXu,0.0,https://avatars.githubusercontent.com/u/17905150?u=1c79e360e20791ec54df72eb03c54a30cae19456&v=4,"Narrow road meet, code revere win.",,https://www.ikangxu.cn,
+2021,8,759,Uplift-0508,1494,uplift,0.0,https://avatars.githubusercontent.com/u/59310210?u=171edf8eb1eb23d387f6c0b7e755d8c1eb75619c&v=4,"prometheus v LTS 2.37.1 (TCP port 9090) request rate, latency, error rate",,,
+2021,8,796,hmcts-flux-prod,1388,HMCTS Flux Prod,0.0,https://avatars.githubusercontent.com/u/52698925?u=28a0a466bedcf7e9ff3807a76e13855d032588e9&v=4,"I am super human super star, talk to me, I won't talk back",,,
+2021,8,800,1gtm,1380,lgtm,0.0,https://avatars.githubusercontent.com/u/28918474?u=311a28915af5551fcb7341d3441e62152baf5f09&v=4,LGTM!,,,
+2021,8,811,Pewdeadcake,1341,Pewdeadcake,0.0,https://avatars.githubusercontent.com/u/88262588?u=98c43ffdd010c1015e7b788b853f668255a23dea&v=4,unicorn is the love of my life xd,,,
+2021,8,839,iwyang,1297,iwyang,0.0,https://avatars.githubusercontent.com/u/3895341?u=ba7137883b4e6fb08385ef0e56f1fd8a86d7f022&v=4,,,https://iwyang.github.io,
+2021,8,908,Just-Prog,1207,Just Prog,0.0,https://avatars.githubusercontent.com/u/62735122?u=905804d16b6147358a405633d31ce2f7906741ed&v=4,Full-STUCKED developer,,https://justprog.eu.org,GENERIC:https://space.bilibili.com/672328094/
+2021,8,955,botovance,1139,Bot Vance,0.0,https://avatars.githubusercontent.com/u/34695204?u=a5f6545eed906bf995984dac1702c51eaac4e247&v=4,Vance Refrigeration,,https://autovance.com,
+2021,8,960,linjinbao66,1128,linjinbao66,0.0,RESOLVED_BLANK,Yes me,,blog.amom.tk,TWITTER:https://twitter.com/linjinbao66
+2021,8,977,RealTimeChris,1103,RealTimeChris,0.0,https://avatars.githubusercontent.com/u/40668522?u=4e3322dec91cd844e31a7884c5c31dc86659bc82&v=4,Started programming in 2019. Started writing ML code Feb 2025. Cheers!,,,
+2021,8,991,pfeifferch,1089,pfeifferch,0.0,https://avatars.githubusercontent.com/u/73090220?u=91a013e9ebc35346f6ca02781734bccde7dd9f46&v=4,,,https://www.pfeifferch.eu/,
+2021,9,359,galaxy-finance-one,3962,GalaxyFinanceOne,0.0,https://avatars.githubusercontent.com/u/86022371?u=3f99706929ee60e8abea8f6d490a5d0e021da007&v=4,"The One multi-chain AMM and yield farm with innovative features, running on #BSC, #Heco, #Polygon and #Fantom",,https://galaxyfinance.one/,TWITTER:https://twitter.com/GalaxyFinance_1
+2021,9,660,Universal-Omega,1825,CosmicAlpha,0.0,https://avatars.githubusercontent.com/u/54654040?u=3cd551a4f716cc36187ecd197fb929cca47c82ed&v=4,,,,TWITTER:https://twitter.com/CosmicAlpha24
+2021,9,834,Ethane1755,1367,Ethane1755,0.0,https://avatars.githubusercontent.com/u/87981364?u=e18387ff32ee2253477edc2e4de0d1fd928f6692&v=4,,,https://ethane1755.github.io/,INSTAGRAM:https://www.instagram.com/eth.1755_/
+2021,9,983,plowsof,1174,plowsof,0.0,RESOLVED_BLANK,GPG: 4E8A912D40ED052C,,https://plowsof.github.io/,
+2021,9,993,Uvacoder,1155,uvacoder,0.0,https://avatars.githubusercontent.com/u/88749643?u=dafa2c8ccf301262154e51b8ed7fd9bfbdc8e61f&v=4,"PC load letter, What the fuc* is PC load letter?",,https://abclinks.vercel.app/,TWITTER:https://twitter.com/woodworker434
+2021,10,74,ao-apps,8863,AOApps,0.0,https://avatars.githubusercontent.com/u/20825951?u=3f44c14c9a0c80eae4a90579faf0b9dc7f904f69&v=4,"Java/Jakarta EE application hosting.  Run your apps on our high-availability infrastructure.  “Let your developers develop!”™, we got the rest.",,https://aoindustries.com/,
+2021,10,301,iboonox,2005,iheb,0.0,https://avatars.githubusercontent.com/u/1584813?u=f42e82b7f190a9b9193c080c6e4df48566219a02&v=4,,,,TWITTER:https://twitter.com/iboonox
+2021,10,444,tweet2doom,1314,Tweet2Doom,0.0,https://avatars.githubusercontent.com/u/92263613?u=a860c874ac95fb85f7f1a29264bcfc195ce48742&v=4,A Twitter bot that plays Doom,,https://tweet2doom.github.io/,TWITTER:https://twitter.com/tweet2doom
+2021,10,483,Roo7K1d,1231,RootK1d,0.0,https://avatars.githubusercontent.com/u/47664151?u=b907029ee7c812a5aeadddd572244e30f60e2772&v=4,Hi. I'm a hobby programmer. That's it. For real.,,http://rootk1d.xyz,TWITTER:https://twitter.com/RootK1d0815
+2021,10,999,webkit-commit-queue,547,Commit Queue,0.0,https://avatars.githubusercontent.com/u/77073439?u=a6eaa59b9822164b82ba439bc56cac5623b256ef&v=4,Automated account administered by WebKit for interactions with the WebKit repository.,,build.webkit.org,
+2021,11,365,boundless1024,3717,boundless1024,0.0,RESOLVED_BLANK,hello,,,
+2021,11,648,OliverRen,1904,OliverRen(∩_∩),0.0,https://avatars.githubusercontent.com/u/3365039?u=af1abe4895260cea85fab8b60a988337e1b46271&v=4,babysit everyday,,imolili.com,
+2021,11,938,ClrsDream,1251,Clrs,0.0,https://avatars.githubusercontent.com/u/3655234?u=5f1d6a300082e4e052efb47b26a6dab8e0d583a3&v=4,"Responsibility 、Perseverance、Share 圣人说:""最贵的功修就是去耐心的等待一个开心的结果"" ""The best form of worship is to wait (patiently) for a happy outcome.""",,https://www.clrs.me,TWITTER:https://twitter.com/clrsdream
+2021,11,983,hatris9,1186,hatris9,0.0,RESOLVED_BLANK,,,https://twitter.com/hatris9,
+2021,11,984,lurx98,1186,lurx98,0.0,https://avatars.githubusercontent.com/u/31624441?u=d2abfcf1e2507888bc01a0eaf8860024dabc607b&v=4,,,https://llxx.cc,
+2021,11,993,lindseyf96,1169,lindseyf96,0.0,RESOLVED_BLANK,,,,TWITTER:https://twitter.com/lindseyf96
+2021,12,228,zb0505,7068,zb0505,0.0,https://avatars.githubusercontent.com/u/61942784?u=195156c33ab19bc02f6004242a7d62c9b248dc98&v=4,,,multicolorbot.com,
+2021,12,355,kushalgmx,4125,kus,0.0,https://avatars.githubusercontent.com/u/83871948?u=b5e99fdc479f64f47a3869b5958faf708a6f026b&v=4,"Hi, I am kus!",,,
+2021,12,431,notemptylist,3266,notemptylist,0.0,RESOLVED_BLANK,Reading and writing to memory...,,,
+2021,12,779,BlackGlory,1514,BlackGlory,0.0,https://avatars.githubusercontent.com/u/1365962?u=5a810f678ad49f010670436cca78fd0c5dc1863b&v=4,,,https://blackglory.me/,
+2021,12,885,karlinarayberinger,1366,karbytes,0.0,https://avatars.githubusercontent.com/u/63007623?u=adf7500f2ca4365f1735b83c6f56e3a51b8d39a6&v=4,creativity and the cosmos,,https://karlinaobject.wordpress.com,TWITTER:https://twitter.com/karbytes | GENERIC:https://www.minds.com/karbytes/ | INSTAGRAM:https://www.instagram.com/karbytes_anew/
+2021,12,902,pt-hq,1337,PT-HQ,0.0,https://avatars.githubusercontent.com/u/76961798?u=e1428c2732c94c3cf381fbbc6af58ff57eb20464&v=4,,,https://pt.ivao.aero,
+2021,12,984,FedericoD3,1209,FedericoD3,0.0,https://avatars.githubusercontent.com/u/90582067?u=cd973294449bff990d8cecc4a82cb0501e83922f&v=4,"Desarmador de aparatos por naturaleza, Inventor loco por elección, Ingeniero Electrónico por crianza, Informático por azar.",,,
+2022,1,70,ytprem015,26462,Skuknu,0.0,https://avatars.githubusercontent.com/u/78323462?u=d1ca80990a44824b5784e2dd1e36752b89ffc7dc&v=4,Raknu Usnah,,,
+2022,1,131,cnftstats,13044,cnftstats,0.0,https://avatars.githubusercontent.com/u/95498151?u=780f99b45011ca704ba036bf6c13279d67f9b8bd&v=4,,,https://cnftstats.github.io/,TWITTER:https://twitter.com/cnftstats
+2022,1,242,zeynoxwashere,6789,zeynoxwashere,0.0,https://avatars.githubusercontent.com/u/96312096?u=980d8ad46ef5f80d8fbaeaf5f55f1e5baaf47bbf&v=4,My newest Github account c:,,https://zeynox.red/,
+2022,1,363,starwalker00,4395,starwalker00,0.0,RESOLVED_BLANK,,,,TWITTER:https://twitter.com/szutok
+2022,1,401,rafi2306,4106,rafi2306,0.0,RESOLVED_BLANK,@OSSDAO-ORG•AIRDROP-0x50f636A7aeC0Bdb61a0510EC801DbAE3071E3f20,,,
+2022,1,507,merayupi,3136,Yuppii,0.0,https://avatars.githubusercontent.com/u/79028913?u=6369fb9baa3f98fa0c4bc588cc124e33cea0f552&v=4,,,,GENERIC:https://merayupi.my.id
+2022,1,601,wangweitung,2669,wangweitung,0.0,https://avatars.githubusercontent.com/u/8080125?u=460d269402d891583c1ff173327946c80fd99c97&v=4,Don't want to be noticed.,,,
+2022,1,716,deyurapbads,2113,deyurapbads,0.0,RESOLVED_BLANK,@OSSDAO-ORG•AIRDROP-0xDFE184934732D622f61C11D2DC67Ac3745beA85c,,,
+2022,1,833,sltzwfy,1740,sltzwfy,0.0,https://avatars.githubusercontent.com/u/50949101?u=a4bd004acccccdbee002650f287a11e63003b06a&v=4,just a new one,,,
+2022,2,22,dabreadman,70942,dabreadman (YI XIANG TAN),0.0,https://avatars.githubusercontent.com/u/43485369?u=428d57f3d3a607e553f63e4c45c8720c201111d0&v=4,Software engineer. Breadman. Can't wait to automate all my tasks to free up all my time to do absolutely nothing meaningful.,,www.linkedin.com/in/dabreadman,
+2022,2,441,lsy223622,2558,lsy223622,0.0,https://avatars.githubusercontent.com/u/57913213?u=83cbcc48b634ba6f9bb48b630b7206a4faee5a4e&v=4,"I build small, focused open-source software for everyday problems.",,https://lsy223622.com,
+2022,2,557,choijangwook,2060,choi jang wook,0.0,RESOLVED_BLANK,susuguing,,,
+2022,2,729,fishros,1511,FishROS,0.0,https://avatars.githubusercontent.com/u/87068644?u=aced5fa59d469741fc7df96c9cccbbc8531aa6ba&v=4,ROS 2 Robotics Developer | Author of《ROS 2机器人开发：从入门到实践》,,https://fishros.com,
+2022,2,764,ph00lt0,1443,ph00lt0,0.0,https://avatars.githubusercontent.com/u/15004290?u=264032c7d40d62e6a81bc400df73d13fd2c351a1&v=4,"A man spends all night guessing at a keypad. At 3 AM, his wife walks past and taps the door open. ""You had the code?"" he asks. ""We live here,"" she says.",,,MASTODON:https://mastodon.social/@ph00lt0
+2022,2,809,authentiqdigital,1377,authentiqdigital,0.0,https://avatars.githubusercontent.com/u/86104219?u=324fb0f8480782ac9c898868e87f215cbdad5048&v=4,,,https://www.authentiq.ch,TWITTER:https://twitter.com/authentiqagency
+2022,3,594,digitalhhz,2441,digitalhhz,0.0,https://avatars.githubusercontent.com/u/33053947?u=a451ab36853c03ae149f9f8191516f9f4f2d86e2&v=4,,,hhz.de,TWITTER:https://twitter.com/hhz_bb
+2022,3,933,kapbc,1410,kapcb,0.0,https://avatars.githubusercontent.com/u/55942617?u=8e784a2abde1179c31ceeb48525d8234bf2d5c4e&v=4,A coder a learner,,,
+2022,4,290,Discord0000,5526,Discord0000,0.0,https://avatars.githubusercontent.com/u/78850850?u=f636a9b6f16042cf53895bbb1257b2a913a642b1&v=4,discord,,,
+2022,4,328,theRealBitcoinClub,4664,TRBC - The Real Bitcoin Club,0.0,https://avatars.githubusercontent.com/u/35400618?u=59e5b6e1d0b910edcbc09f28b54b72163a840536&v=4,"Use Bitcoin as P2P Cash, BTC, BCH, DASH, LTC, XMR whatever you prefer, promote locations on bmap.app",,http://bmap.app,GENERIC:http://youtube.com/BitcoinMap | GENERIC:https://therealbitcoin.club
+2022,4,554,kavplex,2418,Kavplex Bot,0.0,https://avatars.githubusercontent.com/u/83566466?u=9b011fdd6c64a7aeff439ae3f1566c2cf66aa03f&v=4,Lead automation expert for @hwittenborn,,,
+2022,4,826,IceCodeNew,1573,IceCodeNew,0.0,https://avatars.githubusercontent.com/u/32576256?u=16bbdc9c6b963431ff68621d3f5509d36839db95&v=4,北京大学渣,,,
+2022,4,827,CY83R-3X71NC710N,1572,CY83R-3X71NC710N,0.0,https://avatars.githubusercontent.com/u/103222783?u=778d74863a3eaab0f422a9b059f6c3d197cf6fc3&v=4,"Cyber Ops Specialist. Precision in Pentesting, OSINT, AI/human exploitation, cross-platform OS dev, & autonomous AI programming. Strategically driven polymath",,,
+2022,5,3,appseed-projects,275966,AppSeed Generated Projects,0.0,https://avatars.githubusercontent.com/u/104975591?u=7f9ff2bfdd7686532a91f152e51e80a10d5d3242&v=4,Generated projects only.,,https://appseed.us,TWITTER:https://twitter.com/webappseed
+2022,5,463,yzmninglang,3351,yzmninglang,0.0,https://avatars.githubusercontent.com/u/43769513?u=b8793675c69d7bd71a2d112268a1bc9141fc357b&v=4,,,https://md.nechagm.com/,
+2022,5,466,andry81,3333,andry81,0.0,RESOLVED_BLANK,In theory there is no difference between theory and practice. In practice there is.,,https://github.com/andry81/donate,GENERIC:https://github.com/andry81/index | GENERIC:https://gist.github.com/andry81 | GENERIC:https://github.com/andry81-devops/external-resources
+2022,5,473,app-generator,3296,App Generator,0.0,https://avatars.githubusercontent.com/u/51070104?u=ead6501e04b7679e1b1dd99f033f3ee7bf5eb244&v=4,App Generator and Boilerplate Code.,,https://app-generator.dev,TWITTER:https://twitter.com/webappseed | GENERIC:https://medium.com/@appseed.us | GENERIC:https://dev.to/sm0ke
+2022,6,175,renpeng666,8409,RP1134,0.0,https://avatars.githubusercontent.com/u/69352144?u=f2e57668901a877fd7a2c5542646cb8eaf4912a1&v=4,Hello,,,
+2022,6,351,0xPr0f,4322,0xpr0f,0.0,https://avatars.githubusercontent.com/u/94965754?u=f6df11daa6c3ff0d754c6d0bb62e99acd59fc220&v=4,cereal hacker,,2δ.com,
+2022,6,746,bywhite0,1737,白影White,0.0,https://avatars.githubusercontent.com/u/86943191?u=ca42fa211fec38e00c8239927244e2dc76d2a8f6&v=4,強 ing My Wayで,,,
+2022,6,836,mamh2021,1498,magesfc,0.0,https://avatars.githubusercontent.com/u/16930340?u=23b9350057e9b7c4a20a9d8d8def67d098336bb7&v=4,,,https://magesfc.github.io/,
+2022,6,887,Dinibewerbig,1399,bewerbli,0.0,https://avatars.githubusercontent.com/u/45333475?u=5bb300ceb493a500f296a5c7a6aeb2f34a7288ba&v=4,,,www.bewerbli.ch,
+2022,6,934,sunjian286,1318,sunjian286,0.0,RESOLVED_BLANK,@OSSDAO-ORG•AIRDROP-0x7731e5E86a6FfC521d156C762beFA3d11ceCC763,,,
+2022,7,18,appseed-projects2,91295,AppSeed Generated Projects,0.0,https://avatars.githubusercontent.com/u/108474434?u=501618d63840b832f5ebd8fcff9312c43b5266c3&v=4,Generated projects only.,,https://appseed.us,TWITTER:https://twitter.com/webappseed
+2022,7,53,iZboxo,34217,iZboxo,0.0,https://avatars.githubusercontent.com/u/61621463?u=700df4c19be835be9a0d3d287d82de9517387df3&v=4,,,https://izboxo.cz,TWITTER:https://twitter.com/izboxo
+2022,7,102,ZaenProject,18138,ZaenProject,0.0,https://avatars.githubusercontent.com/u/92516367?u=544fbdb0af82c7149420d51e594a3fed8892cf0e&v=4,Welcome repo manageZaen,,ZaenProject,TWITTER:https://twitter.com/mafia_tobatZ
+2022,7,274,skidmaster69420,6671,Skidmaster 69420 LLC,0.0,https://avatars.githubusercontent.com/u/108831945?u=af107a9fc769a0863d3a88886d7836d0e014d661&v=4,Skidmaster 69420 LLC was a premier cybersecurity organization who specialize in free Discord token deletion and user communication services.,,https://github.com/skidmaster69420,GENERIC:https://skidmaster69420.github.io/
+2022,7,515,CodingManoj,3149,Coding_ManojP,0.0,RESOLVED_BLANK,"DevOps Engineer with a great  IT Experience and Expertise in AWS & GCP Cloud. Certified AWS, GCP and Kubernetes Engineer.",,,
+2022,7,620,saisuiu,2593,LionKings,0.0,https://avatars.githubusercontent.com/u/93676231?u=3b2cfc0e399f39fd86aafaf5ae19ee6833bed100&v=4,It's from MIT.,,,
+2022,7,630,HDVinnie,2563,HDVinnie,0.0,https://avatars.githubusercontent.com/u/12850699?u=7fbfe2a4235dde43e71359b55408513794947ccb&v=4,"Lover of Laravel, Livewire and AlpineJS",,,TWITTER:https://twitter.com/HdVinnie
+2022,7,869,webkit-early-warning-system,1662,EWS,0.0,https://avatars.githubusercontent.com/u/97195285?u=d685ef14a059be2ed010dd68fed6d9943803fd17&v=4,Automated account administered by WebKit for pre-commit testing of pull-requests.,,webkit.org,
+2022,7,950,AAABBBCCCAAAA,1468,AAABBBCCCAAAA,0.0,https://avatars.githubusercontent.com/u/97546053?u=3edcc2acdbe10ac8e7d5a51c69e7a57726a7238c&v=4,Professional developer. Specialized on web extension tek. This account to continue carbonalyser of @supertanuki.,,,TWITTER:https://twitter.com/AAABBBCCCAAAA13
+2022,7,958,ADIKOLORD,1458,Kyrgyzbaev ADILET,0.0,https://avatars.githubusercontent.com/u/98408321?u=dd7bf5a76a0707963c79886caee82e55263ce25b&v=4,I am python Back-End Developer!,,,
+2022,7,966,taisei12232,1444,taisei12232,0.0,RESOLVED_BLANK,,,,TWITTER:https://twitter.com/AC_TLE
+2022,8,509,Badcaption,4150,Badx,0.0,RESOLVED_BLANK,The creater,,,
+2022,8,556,MID-Ka,3695,MID Ka,0.0,https://avatars.githubusercontent.com/u/111249973?u=0c3c062d087b7b5cb97edc5542a4d23f25ec870f&v=4,No Bio,,No,TWITTER:https://twitter.com/No
+2022,8,659,TonyRowntree,2912,TonyRowntree,0.0,https://avatars.githubusercontent.com/u/33454202?u=65150ab0211794f747092d4b907198dd85e893fc&v=4,Application Development Specialist @ Accenture,,,
+2022,8,707,datateam-happy,2733,datateam-happy,0.0,https://avatars.githubusercontent.com/u/100198728?u=369865033f7cdf6941bd155ff92baad41cbaad14&v=4,FASTEST GROWING FULLY DIGITAL LENDING FINTECH targeting a multi billion dollar credit gap impacting small business owners.,,https://happyness.net/,
+2022,9,187,holdtheQWE,12169,Hkk,0.0,RESOLVED_BLANK,Siii,,,
+2022,9,251,Nub-pigyyyyyy1,8998,Piggyyyyy,0.0,https://avatars.githubusercontent.com/u/113602437?u=4b920be38545607fbddf4cfdbc4e53801f5e4bf0&v=4,Main account - @Yoshikage1,,,
+2022,9,767,Keyz400,2687,Black,0.0,RESOLVED_BLANK,...,,,
+2022,9,852,web3-id,2398,bounty0x,0.0,https://avatars.githubusercontent.com/u/104103263?u=f7429d241bc90e682c817331f684ab9a73162b2f&v=4,,,https://web3.hack.id,
+2022,9,987,Sjjdghf,1962,Ali9954,0.0,https://avatars.githubusercontent.com/u/111758466?u=c25bb7631253158b65cb0770f1dfefbeea797b03&v=4,Ghvdjcd,,https://t.me/X_55_5,
+2022,10,646,ifuncool,4102,Qssily,0.0,RESOLVED_BLANK,,,https:geekerline.com,
+2022,10,805,ng-druid,3015,ng-druid,0.0,https://avatars.githubusercontent.com/u/73197190?u=06d7cd67e7713b720bae7a8f93b4ec15765fba14&v=4,"Founder and President of nonprofit 501(c)3 freeing the web of scope 1,2, and 3 carbon emissions.",,https://rollthecloud.com,
+2022,11,415,linkspreed,4071,Linkspreed,0.0,https://avatars.githubusercontent.com/u/102324985?u=6ebad45eb3b8aedd9b0ba3d43c3b61c046cc57d0&v=4,Shape the future 🚀🧡 - 160+ Social Networks 🌱💬 - 1 PB Cloud 📱☁️ #linkspreed,,https://linkspreed.com,TWITTER:https://twitter.com/linkspreed | LINKEDIN:https://linkedin.com/company/linkspreed | YOUTUBE:https://youtube.com/@linkspreed
+2022,11,873,tquizzle,1682,tquizzle,0.0,https://avatars.githubusercontent.com/u/412380?u=371f231f6ce73e919569023daf8ec5e1e2e7241e&v=4,A technology leader and evangelist,,,
+2022,11,894,skimo-cat,1610,skimo-cat,0.0,RESOLVED_BLANK,,,https://skimo.cat,
+2022,11,916,crowdbotics-dev,1546,Crowdbotics DEV,0.0,RESOLVED_BLANK,,,https://www.crowdbotics.com/,
+2022,12,141,Jacky-Chen-Pro,10754,Jacky_Chen,0.0,https://avatars.githubusercontent.com/u/8383329?u=55bc19c80d1f5fbf57217e5035e80fb183569a14&v=4,,,http://jackyonline.org,
+2022,12,285,MintHCM-admin,5602,MintHCM,0.0,RESOLVED_BLANK,"MintHCM is an open-source, free, HCM system. We just want to make employees' and employers' life easier. Help us make it better. Use it, develop and share.",,https://minthcm.org/,TWITTER:https://twitter.com/MintHCM
+2022,12,421,ysqi,3837,0xTriple7,0.0,https://avatars.githubusercontent.com/u/2821085?u=7c6463c2b0949122ecba5658338ebc2f455adb5a&v=4,,,,TWITTER:https://twitter.com/Triple721
+2022,12,553,631068264,2794,wyx,0.0,https://avatars.githubusercontent.com/u/8144089?u=d663acf11d6cd960875efe989b83b9ecbdac816e&v=4,void,,https://631068264.github.io/,
+2022,12,784,wuwenyishi,1724,XMD,0.0,https://avatars.githubusercontent.com/u/39577496?u=79833fc5a9716c98896c83ade276494d1eed482b&v=4,X-MD,,,
+2022,12,833,tfnlab,1574,TFNLab,0.0,RESOLVED_BLANK,,,TFNLab.com,TWITTER:https://twitter.com/tfnlab
+2022,12,981,myxvisual,1270,myxvisual,0.0,https://avatars.githubusercontent.com/u/13671219?u=e29f725c8c83e78ecf805e0d75f2a9bea71c73cb&v=4,Front End Developer / Blogger,,,
+2022,12,989,trim21,1257,Trim21,0.0,https://avatars.githubusercontent.com/u/13553903?u=3cadf0f02095c9621aa29df6875f53a80ca4fbfb&v=4,,,https://blog.trim21.me/,
+2023,1,92,8h-distributions,18278,8h-distributions,0.0,RESOLVED_BLANK,,,https://www.facebook.com/groups/statground,TWITTER:https://twitter.com/Statground1
+2023,1,93,stat9991,18268,stat9991,0.0,RESOLVED_BLANK,,,https://www.facebook.com/groups/statground,TWITTER:https://twitter.com/Statground1
+2023,1,95,jaeseong0438,18045,jaeseong0438,0.0,RESOLVED_BLANK,,,https://www.facebook.com/groups/statground,TWITTER:https://twitter.com/Statground1
+2023,1,96,praster01,17964,praster01,0.0,RESOLVED_BLANK,,,https://www.facebook.com/groups/statground,TWITTER:https://twitter.com/Statground1
+2023,1,173,3Sm0k1nG2,8968,3Sm0k1nG2,0.0,https://avatars.githubusercontent.com/u/37252090?u=fc2b60d1bc86db15b1126ef3edfe551c3d1d57fd&v=4,"2023 - 8,860 dummy commits",,,
+2023,1,310,slpraster1,4569,slpraster1,0.0,RESOLVED_BLANK,,,https://www.facebook.com/groups/statground,TWITTER:https://twitter.com/Statground1
+2023,1,540,mrgeneralgoo,2786,mrgeneralgoo,0.0,https://avatars.githubusercontent.com/u/13347471?u=986e542d7d386ca418213ad9d1546d1cec9e07ac&v=4,Done is better than perfect.,,https://www.chengxiaobai.com/,
+2023,1,579,ExpLangcn,2623,ExpLang,0.0,https://avatars.githubusercontent.com/u/52586866?u=279781d91ed9964ffb28b60f7cddf88e6714bc28&v=4,没有止步于此 一直在路上.,,,TWITTER:https://twitter.com/ExpLang_Cn
+2023,1,591,SinglDeveloper,2570,SinglDeveloper,0.0,https://avatars.githubusercontent.com/u/100175564?u=90281c141e3e99470f9477a8eab96b00be95cfca&v=4,🔥 Single Developer </>,,https://t.me/MalithRukshan,TWITTER:https://twitter.com/SinglDeveloper
+2023,1,632,s2-testspace,2360,s2-testspace,0.0,https://avatars.githubusercontent.com/u/10285143?u=36d71f0e9bbf6a5140ca702d3f5882169a006f3f&v=4,Used for Testing,,www.testspace.com,
+2023,1,801,Githuber1337,1638,Githuber,0.0,https://avatars.githubusercontent.com/u/121592193?u=b85039dea1707ff5cc808ded1d13dbd1247c41d6&v=4,Cyber Security,,https://spysec.ga,
+2023,1,810,Fgaoxing,1623,Fgaoxing,0.0,https://avatars.githubusercontent.com/u/92655031?u=00568d9dc4ece662e0806d3e30f195260bebe658&v=4,I'm a teenager who loves technology. I sincerely hope that you can return me a  follow,,https://fgx0.cn,GENERIC:https://blog.fgx0.cn
+2023,1,937,objektwerks,1371,Objektwerks,0.0,https://avatars.githubusercontent.com/u/8193672?u=e5ee2fd7c263cfe79d13140040c05055f885f868&v=4,"Java 16y, Scala 12y, Kotlin 1y, Clojure 3m, Python 3m, Typescript 3m, Rust 1m, Swift 1w, Flix 1w",,github.com/objektwerks/resume,
+2023,1,940,LJPc-automation,1367,LJPc automation,0.0,https://avatars.githubusercontent.com/u/100844270?u=5c36828e4cd9c03d5e4d37c5ee967aad9b6df74d&v=4,,,https://www.ljpc.nl,
+2023,2,307,CSY54,4579,CSY54,0.0,https://avatars.githubusercontent.com/u/18496305?u=fe3be8ff246999a97fb8a942c492ca9b6e163343&v=4,,,https://csy54.github.io/,
+2023,2,832,al-one,1527,Alone,0.0,https://avatars.githubusercontent.com/u/4549099?u=819cedd892fefb9d410ac0574d85c164b363906b&v=4,,,https://anlo.ng,
+2023,3,112,ThePythoniousGuy,17680,Roboter404,0.0,RESOLVED_BLANK,I just code.,,,
+2023,3,470,BloodOnTop,2974,Blood,0.0,https://avatars.githubusercontent.com/u/78785435?u=f990598758f7935fbd0cb769571e9ff1ae80b4b7&v=4,15 y/o . I make softwares for educational purposes only 💀,,https://discord.gg/jude,
+2023,3,555,qwertydev1,2527,qwertyhtml,0.0,https://avatars.githubusercontent.com/u/64166574?u=f09c5ee988731e502064110e1bb0117017394326&v=4,,,,TWITTER:https://twitter.com/qwerty_dev
+2023,3,709,hello-world-1989,1913,program think backup,0.0,https://avatars.githubusercontent.com/u/103631137?u=0e5511b53b5e16c997ab5e1c5cee0d2a93b3dce1&v=4,"大翻墙运动 编程随想阮晓寰入狱,传播拆除防火墙声援 声援拆墙运动发起人乔鑫鑫(杨泽伟)被跨境抓捕 推墙大联盟",,https://end-gfw.com/,TWITTER:https://x.com/end_gfw
+2023,3,750,shin6949,1765,COCOBLUE,0.0,RESOLVED_BLANK,Have a Happy Coding Time!,,https://blog.cocoblue.me,
+2023,3,849,Eggy115,1480,Eggy115,0.0,https://avatars.githubusercontent.com/u/79756011?u=87dd9e8d29bf599a26bf89b04bd7885e056244af&v=4,Eggy115 on top. Eggy115 always win and never lose. @Eggy115,,https://eggy115.github.io,GENERIC:https://g.dev/Eggy115 | GENERIC:https://www.youtube.com/Eggy115
+2023,3,863,vwvw,1452,vwvw,0.0,RESOLVED_BLANK,"Interested in Information Security, EPFL + ETHZ",,https://nicolasbadoux.com,
+2023,4,125,SkinsChanger,12865,SkinsChanger,0.0,RESOLVED_BLANK,,,,GENERIC:https://www.dota2changer.com
+2023,4,282,qd2d,5139,qd2d,0.0,https://avatars.githubusercontent.com/u/31304890?u=096cbc76008a66d010213bdcc0dcc9d75a3a13c9&v=4,I am a hobbyist programmer who delights in writing code that can be used for automated design of microchips and solving quantum portfolio optimization problems,,,
+2023,4,877,mdnuruzzamanKALLOL,1385,mdNURUZZAMAN,0.0,RESOLVED_BLANK,AI Enthusiast || Python Developer,,https://icescripter.com/,TWITTER:https://twitter.com/MdNuruzzaman_95 | LINKEDIN:https://www.linkedin.com/in/mr-error/ | GENERIC:https://www.kaggle.com/nuruzzamankallol | GENERIC:https://www.hackerrank.com/IceScripter
+2023,5,217,d7emy,6854,d7emy,0.0,https://avatars.githubusercontent.com/u/74424217?u=5d5d6b8780d21b51a57243137d429f72bd0fbfd9&v=4,automator,,,
+2023,5,251,extenv,5655,Extenv,0.0,https://avatars.githubusercontent.com/u/66218252?u=0f98fa64f2723faff73361ec76493a81776191f5&v=4,Chill,,,
+2023,5,359,KowComical,4048,KowComical,0.0,https://avatars.githubusercontent.com/u/63606842?u=9a4bf2ebc18f114d0069e9fa2ee68bbe415e8e8c&v=4,I HEART PYTHON,,,
+2023,5,825,deezertidal,1585,yfamily,0.0,https://avatars.githubusercontent.com/u/539868?u=4f320392e987d81397109e742d9a4e1d76843df3&v=4,,,https://yfamilys.com,
+2023,5,882,hklcf,1439,HKLCF,0.0,https://avatars.githubusercontent.com/u/410302?u=f6d0259cf4bb9f0b39563059d4606230c0ded9c7&v=4,,,https://::1/,GENERIC:https://buymeacoffee.com/hklcf
+2023,6,32,Thawtarlamin,48034,Thaw Tar La Minn,0.0,https://avatars.githubusercontent.com/u/102248619?u=bd22b4469a2d370b1bcc9163913b0f9ea8175b27&v=4,"Flutter,Dart,PHP, JavaScript,react,node.js, nextjs",,,FACEBOOK:https://www.facebook.com/Thawtarla.minn.88
+2023,6,704,mxroute,1910,mxroute,0.0,RESOLVED_BLANK,,,https://mxroute.com,
+2023,7,253,StandartCoder,6144,StandartCoder,0.0,https://avatars.githubusercontent.com/u/68653321?u=db708018d1a5140add008f08c280251dc790c928&v=4,"Hello fellow, thank you for looking! We hope you have a nice life, never give up!",,,TWITTER:https://twitter.com/StandartCoder
+2023,7,369,zloi-user,4264,zloi-user,0.0,RESOLVED_BLANK,,,https://hideip.me/,
+2023,7,437,hjh010501,3515,kidevelop,0.0,https://avatars.githubusercontent.com/u/17137872?u=d0549030dbe8d57045d95571485fadf6389885d2&v=4,Founder/CEO refresh.cv,,https://refresh.cv/jh.ham,
+2023,7,448,Tatzy4,3381,tatzy4,0.0,https://avatars.githubusercontent.com/u/135239384?u=abc13d68f21620d363253e1a8d3cad2b1f55e923&v=4,"SSmanov, alias ""Gazio""",,,
+2023,7,555,h4rldev,2585,h4rl,0.0,https://avatars.githubusercontent.com/u/98224660?u=6f1b3f0935cf1695a01aee165a9433ad76199351&v=4,I hug my puter,,h4rl.dev,BLUESKY:https://bsky.app/profile/h4rl.dev | TWITTER:https://twitter.com/rmdesktop
+2023,7,830,tpguy825,1584,tpguy825,0.0,RESOLVED_BLANK,,,https://tpguy825.nekoweb.org,TWITTER:https://twitter.com/tpguy825 | MASTODON:https://mastodon.social/@tpguy825 | BLUESKY:https://bsky.app/profile/tpguy825.uk
+2023,7,1000,asyncedd,1299,Async hronous,0.0,RESOLVED_BLANK,,,https://asyncedd.pages.dev,
+2023,8,424,0xsaff,4019,0xsaff,0.0,https://avatars.githubusercontent.com/u/142093537?u=4ee1c7ee1c90047a58ed6e4ec238d58162385304&v=4,,,,TWITTER:https://twitter.com/saffulcom
+2023,8,498,JakeTeeEm,3425,ItsThatSpicymeme,0.0,https://avatars.githubusercontent.com/u/28662570?u=36456f87b1b93b96b6eb29903004b0cb0c45f694&v=4,,,www.itsthatspicymeme.com,
+2023,8,550,shunrin824,3047,shunrin824,0.0,https://avatars.githubusercontent.com/u/87803449?u=d0803393c78ffbcf73e79d4bfaf01651a386fbbe&v=4,,,shunrin.com,TWITTER:https://twitter.com/shunrin824 | GENERIC:https://misskey.shunrin.com/@shunrin824
+2023,8,586,Researchan,2867,Researchan,0.0,https://avatars.githubusercontent.com/u/109773577?u=c41c1130d130148b3cda0ff9d70e2a30802885f7&v=4,Shooooooot,,,
+2023,8,587,xlsun79,2864,Xulu Sun,0.0,RESOLVED_BLANK,"Postdoctoral researcher, Frank lab @ UCSF Former Ph.D student, Shenoy lab @ Stanford",,,
+2023,8,893,DMSafe,1664,DMSafe,0.0,https://avatars.githubusercontent.com/u/139647313?u=c624135593d6912a0ca0f19086a227cda61588c4&v=4,,,,GENERIC:https://discord.gg/dmsafe
+2023,8,906,gnosia93,1624,gnosia93,0.0,https://avatars.githubusercontent.com/u/45726390?u=bc6b1e34932b831b899439e0a46117960e6312f2&v=4,would you like a cup of coffee?,,,
+2023,8,993,wwg135,1441,wwg135,0.0,RESOLVED_BLANK,Don't give up the joy of upgrading just for jailbreaking!!,,,
+2023,9,3,pxsx,249938,Pxsx,0.0,https://avatars.githubusercontent.com/u/60356575?u=6b8fdde4eeb54418bff648d8fc6fb7fe1ca472ce&v=4,Developer Since 2018,,https://vertex-solutions.dev,
+2023,9,856,uiolee,1673,Uiolee,0.0,https://avatars.githubusercontent.com/u/22849383?u=bd864338068f5e4da9041ac069a9c6e299eb6077&v=4,"Stay hungry, stay foolish.",,,
+2023,9,890,minc-nice-100,1577,minc_nice_100,0.0,https://avatars.githubusercontent.com/u/100515973?u=b34c79a617fe1c5d310111cd84ccf3bc3a60acb6&v=4,Student / tech worker / Warma fan. Random thoughts on Weibo under the same name; videos only on Bilibili under the same name.,,https://www.itedev.com,GENERIC:https://space.bilibili.com/1867722881 | GENERIC:https://weibo.com/mincminc | GENERIC:https://minc_nice_100.t.me
+2023,10,13,qdqqd,112577,by柯乐,0.0,https://avatars.githubusercontent.com/u/29497479?u=75efb3a0ea52515f3f77db157d5b283ed29ea9f9&v=4,愿时光能缓，愿故人不散！,,https://www.qdqqd.com,
+2023,10,690,TD21forever,2280,TD21forever,0.0,https://avatars.githubusercontent.com/u/33449305?u=f566b480da98f77a2f7843cd0ce28dcede6b1ac5&v=4,,,https://www.dcts.top/about,
+2023,10,942,NekoSuneVR,1571,NekoSuneVR,0.0,https://avatars.githubusercontent.com/u/18028479?u=c37974ca2e659f11998dc75d327c8b63dd5a15a5&v=4,Streamer on Twitch | 💻 Coding for fun (and sometimes making it really good) | Always learning and creating cool stuff,,https://nekosunevr.co.uk,TWITTER:https://x.com/NekoSuneVR | TWITCH:https://twitch.tv/NekoSuneVR | YOUTUBE:https://youtube.com/@NekoSuneVR
+2023,10,957,zsp00,1543,aaron00101010,0.0,RESOLVED_BLANK,OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO,,OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO,TWITTER:https://twitter.com/OOOOOOOOO
+2023,11,476,lucky967,11238,lucky967,0.0,RESOLVED_BLANK,Just another coder trying to fix one bug at a time. Coffee-powered & open-source friendly.🪿LUXA-4776,,,
+2023,11,963,zoomingspeed,4816,zoomingspeed,0.0,https://avatars.githubusercontent.com/u/134181140?u=504617e9fb3e0bad9b48cee1404337f2680634f4&v=4,i make computers do things,,,
+2023,11,967,Holding-Space,4789,Holding-Space,0.0,https://avatars.githubusercontent.com/u/124282247?u=573a00d32764718d73dfdfdb483315ec5ca83a69&v=4,Turning ideas into code,,,
+2024,1,131,Bertik23,26434,Bertik23,0.0,RESOLVED_BLANK,,,bertik23.tech,
+2024,1,322,stxrlite,7394,stxrlite,0.0,https://avatars.githubusercontent.com/u/78002427?u=e59fc8be698082029ddd2c0587e4cf3f5e329bde&v=4,COO At CentriXNodes LLC | https://centrixnodes.net,,https://centrixnodes.net,
+2024,1,392,mrmannet,5651,MMN // Mr.ManNET,0.0,https://avatars.githubusercontent.com/u/48960763?u=758564780cf88990b95e730cf549fe3fd05f58dd&v=4,"MMN started way back when in 1996 in a basement on Brunswick Avenue in Toronto, sharing a phone line and running on some version of some BBS software.",,https://oh.mg/,TWITTER:https://twitter.com/mmn | MASTODON:https://social.coop/@kc
+2024,1,649,RyannKim327,2957,Just a prop,0.0,https://avatars.githubusercontent.com/u/46703268?u=c0da6c82c2adf610b1fbb4629e4cbc293f45f629&v=4,"Nothing will remember who am I. Once it's done, no more next to have. Adios.",,ryannkim327.is-a.dev/,FACEBOOK:https://www.facebook.com/itsmasterpieceofpaper | LINKEDIN:https://www.linkedin.com/in/RyannKim327/ | GENERIC:https://stackoverflow.com/users/12174634/ryannkim327 | NPM:https://www.npmjs.com/~ryannkim327
+2024,1,655,sociologiadesviacion,2944,Sociologia de la Desviacion,0.0,https://avatars.githubusercontent.com/u/156344949?u=985fb78963d670bc18257dc25f95e1ae97f1f5dc&v=4,"Repositorio de datos sobre sociología del delito y la desviación. Curso de Sociología de la Desviación, Carrera de Sociología, Universidad de Guayaquil",,,
+2024,1,818,uykb,2229,uykb,0.0,RESOLVED_BLANK,,,www.diyvv.com,
+2024,2,229,samczsun,9210,samczsun,0.0,https://avatars.githubusercontent.com/u/10292550?u=75b63ae5f6ff08de2f767552f4f2d15a25ed45dd&v=4,,,https://samczsun.com,TWITTER:https://twitter.com/samczsun
+2024,2,476,turnsk22,3741,turnsk22,0.0,RESOLVED_BLANK,,,turnsk.ru,
+2024,2,501,PublicQualityAcc,3474,PublicQualityAcc,0.0,https://avatars.githubusercontent.com/u/123509954?u=10d1948db8735bccf979312b33516d4192cd1083&v=4,bot account by @ApricotFarmer11,,https://forums.tubnet.gg/,
+2024,2,513,intakefoods,3405,Intakefoods,0.0,https://avatars.githubusercontent.com/u/15935353?u=4eeba5e6f4bdc7cb5529a15f9d918d11f9fa34c2&v=4,,,http://www.intakefoods.kr,
+2024,2,773,kuankuanlv,2003,kuankuanlv,0.0,https://avatars.githubusercontent.com/u/19601210?u=1afb6038cae460313812bc6764adb24f53c73af8&v=4,kuankuanlv,,,
+2024,2,975,sharpfoxdev,1499,sharpfoxdev,0.0,https://avatars.githubusercontent.com/u/67879134?u=f2b1571a37b91c8754de1c908f64991555db2f08&v=4,,,,TWITTER:https://twitter.com/SharpFoxDev
+2024,3,69,AlesPozar,52575,AlesPozar,0.0,https://avatars.githubusercontent.com/u/125359056?u=5b52d007bc6eebb1ce42d5fedcaa23a405b6d654&v=4,Student at FRI,,,
+2024,3,324,structured-query-language,6983,SQL,0.0,https://avatars.githubusercontent.com/u/121721444?u=1250db304ad246594e134c33d262262e87d6c567&v=4,Structured Query Language,,https://structured-query-language.github.io/,
+2024,3,741,naya1503,2516,naya1503,0.0,https://avatars.githubusercontent.com/u/118755946?u=bc03801ce97e5040d502a25114a15af0893ffb1c&v=4,Banyak Manusia Kocak,,,
+2024,3,820,coopjz,2203,cooper_W,0.0,https://avatars.githubusercontent.com/u/90089173?u=cf31a4d7d7b98e9b420e0cce01c33d90bf33bb60&v=4,Robotics & Robot learning | MPhil @HKPolyU | B.Eng @HKUST,,coopjz.github.io,
+2024,4,381,eg-oss-ci,5843,Expedia Group Open Source,0.0,https://avatars.githubusercontent.com/u/52044957?u=69b903684c0cc3e32f378ea27891019fa4a693c2&v=4,,,https://expediagroup.com,
+2024,4,550,vmprs,3590,vmprs,0.0,https://avatars.githubusercontent.com/u/164652189?u=9ea7c248a26e8ea2378f990180d72607e8250956&v=4,2050<3,,,GENERIC:https://pastebin.com/u/sofaygo
+2024,4,606,emtee40,3173,emtee40,0.0,https://avatars.githubusercontent.com/u/22070793?u=0f6abea4034b595c9d49752f5491276a879b1891&v=4,Collecting the work of others to share with others. Everything from songs about Snowden to open-source judicial communication framework.,,https://www.thoughtkill.com,GENERIC:https://www.thoughtkill.com
+2024,4,713,Zlkcyber,2634,ZLKCyber,0.0,https://avatars.githubusercontent.com/u/88219725?u=2c46fab9976c958018178719628b742fdd8c2faa&v=4,,,https://t.me/zlkcybergroup,TWITTER:https://twitter.com/zlkXeth
+2024,4,777,workflowsconnectortest,2408,full name,0.0,RESOLVED_BLANK,,,site.com,TWITTER:https://twitter.com/twittername
+2024,4,1000,mehdi185,2014,stealth software,0.0,https://avatars.githubusercontent.com/u/76259014?u=98765679165a9e805217640525af92bf88a814d8&v=4,,,,GENERIC:https://t.me/stealthsoftware
+2024,5,171,shene919,14939,shene919,0.0,RESOLVED_BLANK,to be honest ....I JUST a backup Tank,,,
+2024,6,216,Z572,11172,Z572,0.0,https://avatars.githubusercontent.com/u/37945516?u=8640e646de1127e17526b806aca1b43d4c1f284d&v=4,,,,MASTODON:https://mastodon.social/@Z572 | GENERIC:https://codeberg.org/Z572
+2024,6,605,ConfluentSemaphore,3103,Confluent Semaphore,0.0,https://avatars.githubusercontent.com/u/40306929?u=ec3e0b122bf506f04c03ce63344c1cba1200bcef&v=4,,,https://confluent.io,
+2024,6,890,artnp,1940,$artnp,0.0,https://avatars.githubusercontent.com/u/99397593?u=13fc798ce005d52ea2c47b178df9019d7e5aa231&v=4,เริ่มจัดตั้งปี พ.ศ.๒๕๖๕,,,
+2024,6,899,fzyzcjy,1918,fzyzcjy,0.0,https://avatars.githubusercontent.com/u/5236035?u=99051772eeb88c59ad15c66e0c3a0afbbada879f&v=4,"""Hello, world!\n""",,,
+2024,7,330,tuxpizza,6189,tuxsudo,0.0,https://avatars.githubusercontent.com/u/84710786?u=4266ceeff353ca7f0d17dde659a79cda189642d3&v=4,"Hi! I’m tuxsudo, a privacy and XMR advocate. I host private frontends over on tux.pizza",,https://tux.pizza,
+2024,7,832,bomayso,2159,nsnd quangben,0.0,https://avatars.githubusercontent.com/u/25388131?u=28117cc399723ff5b5a043b6555db9d9973a97ad&v=4,,,,TWITTER:https://twitter.com/bomayso
+2024,8,47,CatarinaBatista,64189,CatarinaBatista,0.0,https://avatars.githubusercontent.com/u/49941212?u=91a609d9ff150d0d513982749e4244f3fed138b7&v=4,,,catarinabatistayou@gmail.com,
+2024,8,653,Rvlndd,3551,Rvlndd,0.0,RESOLVED_BLANK,https://github.com/1Sewercat <- i renamed my account,,,
+2024,8,678,Kalmy8,3333,Kalmykov Aleksei,0.0,https://avatars.githubusercontent.com/u/101557517?u=098f1b5a36725e1cb8fc2231b5e1998af8e7993a&v=4,,,https://www.linkedin.com/in/aleksei-kalmykov-470766357/,
+2024,8,764,hwelsters,2838,hwelsters,0.0,https://avatars.githubusercontent.com/u/84760072?u=e5e3b3b98580f9d5e5b60957d4939b816c35a563&v=4,,,https://hwelsters.com,
+2024,8,797,Space-00,2715,Space,0.0,https://avatars.githubusercontent.com/u/144007381?u=b332c65a6acc43e16bd5d0218a65de52c3dc56d6&v=4,Just a human exploring the internet 🚀,,,GENERIC:https://www.imdb.com/user/ur108622873/ | GENERIC:https://myanimelist.net/profile/Sage_00
+2024,8,874,REIJI007,2387,REIJI007,0.0,https://avatars.githubusercontent.com/u/176358580?u=8d0c76942b4f4c171566a2280bc08428965cb959&v=4,This’s REIJI007.,,,
+2024,8,898,animal-tree,2296,animal-tree,0.0,https://avatars.githubusercontent.com/u/142250284?u=873092765e7d5be176f6a98f50a49801d462481c&v=4,"he thinks therefore he's Sam (Cogito, ergo... Sam). Please support at github.com/sponsors/Cave-Dwellers-Tree-People",,,TWITTER:https://twitter.com/slerm | YOUTUBE:https://youtube.com/@LermanProductions
+2024,8,900,KlutzyBubbles,2294,KlutzyBubbles,0.0,https://avatars.githubusercontent.com/u/8754707?u=343c63f737592f1f51e1fd6f12cce35c5523b31f&v=4,Discord @KlutzyBubbles,,,GENERIC:https://steamcommunity.com/id/KlutzyBubbles
+2024,8,927,cjhubbs,2189,cjhubbs,0.0,RESOLVED_BLANK,,,https://chrishubbs.com,MASTODON:https://iowadon.org/@cjhubbs
+2024,8,965,SCOSeanKly,2052,SCOSeanKly,0.0,https://avatars.githubusercontent.com/u/48733997?u=d81bb81e0755d0649c2c90932dec145e97204aac&v=4,,,,TWITTER:https://twitter.com/SeanKly
+2024,8,982,myabyameo79,2011,myabyameo79,0.0,RESOLVED_BLANK,,,https://www.acmicpc.net/user/patty9226,GENERIC:https://www.instagram.com/dksdngus07/#
+2024,9,12,imyhacker,206684,Arikun1337,0.0,https://avatars.githubusercontent.com/u/45889833?u=f273f4cc58c061b924901a2b7b0b51f7eff1298f&v=4,IT Enthusiast & Cyber Security Enthusiast.,,https://ari-fn.github.io,TWITTER:https://twitter.com/Ariikun1
+2024,9,187,FzTeis,13273,FzTeis,0.0,https://avatars.githubusercontent.com/u/146758681?u=6cd01b4b1aba720ce1a9ed3ecd9fa238529c0839&v=4,🐿️,,,GENERIC:https://atom.bio/fzteis
+2024,9,520,wuhang2003,4095,wuhang2003,0.0,https://avatars.githubusercontent.com/u/108316419?u=65c2c83442fb0242140100ef48f7628ee14fa906&v=4,A pigeon,,,GENERIC:https://dvd.chat/@wuhang2003 | GENERIC:https://nya.one/@wuhang2003
+2024,9,645,songszw,3067,songszw,0.0,https://avatars.githubusercontent.com/u/17448573?u=90b262f0878fb6bc906f29aa5498091cfbb83d8d&v=4,一只菜鸡,,,
+2024,9,792,arcroxort123,2427,(Arc1xSuperDistro)-wip,0.0,RESOLVED_BLANK,Build for a Large Game based on Crafting. But didn't post anything? Bad Meme Bad.,,Time To Use AI to Redesign My Project for Code,
+2024,10,18,0Vinylo0,180309,0Vinylo0,0.0,https://avatars.githubusercontent.com/u/114906845?u=5d0138448e0d9d7edf666b00c0791af5b9cf2f34&v=4,I like to learn about computer security and programming. I'm a newbie but I can always surprise you :),,,
+2024,10,141,wuweiwuwo,19963,LiFengChen,0.0,RESOLVED_BLANK,"Student, studying computer course",,,
+2024,10,208,kuu,11733,Kuu Miyazaki,0.0,RESOLVED_BLANK,```I => 😍 => JS ```,,,
+2024,10,847,Witold6666,2375,Witold6666,0.0,RESOLVED_BLANK,System AI OS.,,,
+2024,11,78,YoukangWang,35905,ykWang,0.0,https://avatars.githubusercontent.com/u/32188033?u=834a787ea5833a619b393d81720b0486446a0f56&v=4,You can make it,,,
+2024,11,208,MarcelKuhn,11968,Mkuhn,0.0,RESOLVED_BLANK,Sr. Data Scientist,,https://sensai-bot.de,
+2024,11,627,Mathijnwis,3480,Mathijnwis,0.0,https://avatars.githubusercontent.com/u/144341993?u=16ccb1644c4b0bef5addf31d7f93aa58aa76ce13&v=4,,,https://portfolio-mathijnwis.vercel.app/,
+2024,11,718,xihajun,2863,who is,0.0,https://avatars.githubusercontent.com/u/25631641?u=a10a18387b72919854baab4fae00a9a0350ff54f&v=4,🐌🐌慢慢爬,,https://junfan.2333.fun/,
+2024,11,947,SQJM,2089,SQJM,0.0,https://avatars.githubusercontent.com/u/118752806?u=f4e0fa40b994361e4dd2220427d36d836fba9ff5&v=4,,,https://sqjm.github.io/,GENERIC:http://magike-tech.cn
+2024,12,98,MrTuoi,34691,Duy_DrX,0.0,https://avatars.githubusercontent.com/u/32260834?u=c5718682c3b6a30dfd04d953b62a9f7b439f1f7e&v=4,"AI, Automation & Blockchain for Cross Border Ecommerce",,https://doctorx.vn/,FACEBOOK:https://www.facebook.com/D.V.Neumann
+2024,12,171,yyb027,18174,yyb027,0.0,RESOLVED_BLANK,,,http://www.eseewigs.com/c/360-lace-wig_0418,
+2024,12,193,BeatBard,15270,PamithSal,0.0,https://avatars.githubusercontent.com/u/88138131?u=97e6b47736570ce7bcf985fbce4e01a81bc60149&v=4,"AI Engineer | GenAI, Multi-Agent Systems, LLM Fine-tuning | Building scalable AI solutions",,https://www.linkedin.com/in/pamith-salwathura-51830921b,LINKEDIN:https://www.linkedin.com/in/pamith-salwathura-51830921b
+2024,12,315,lovemyliwu,8238,Smite Chow,0.0,RESOLVED_BLANK,All public contributions please check @DistPub,,https://blog.smitechow.com,GENERIC:https://app.hukoubook.com/profile/smitechow.com
+2024,12,808,gmBlahaj,2648,gm_blahaj,0.0,https://avatars.githubusercontent.com/u/68054963?u=7d9728c9cb742cdfae5eade6d29f366aab400254&v=4,bleh,,gmblahaj.xyz,
+2025,1,67,Mateo2Udc,50360,Mateo2Udc,0.0,RESOLVED_BLANK,Smart contract developer committed to advancing blockchain technology.,,https://cryptoguard.net,
+2025,1,150,Hannahejacruw3,22736,Hannahejacruw3,0.0,RESOLVED_BLANK,,,https://defigenius.org,
+2025,1,512,RAMALANHEKING99,5124,Alannew99,0.0,https://avatars.githubusercontent.com/u/160713810?u=b78d5c5199fe8ddc2a0b15f324102403622c713d&v=4,support me To buy coffee https://saweria.co/Turu090,,,GENERIC:https://whatsapp.com/channel/0029VbATY3LCHDypsQt6LB2p | GENERIC:https://saweria.co/Turu090
+2025,1,831,mrpappas,2774,Space Ghost,0.0,https://avatars.githubusercontent.com/u/11812222?u=b0082de04acd02dc79cf1be5f55a5010da236d45&v=4,Live long and prosper.,,,
+2025,2,4,lorenzo132,563916,lorenzo132,0.0,https://avatars.githubusercontent.com/u/50767078?u=cea3ed28df52fcd6372fafd9fe29768c34345110&v=4,,,https://lvh.lol,
+2025,2,142,SenpaiSharp,25398,SenpaiSharp,0.0,https://avatars.githubusercontent.com/u/36146858?u=7750f60dc8419ba722ef7d495ce9c978bdff26fe&v=4,,,https://seriously.senpai.social,
+2025,2,195,Tenoco,16237,T€N0C0,0.0,https://avatars.githubusercontent.com/u/125090396?u=f05618218f25219d27e21d13056ce3236edafc30&v=4,T€N0C0 - Pioneering smart technologies for a connected world.,,,GENERIC:https://wa.me/2348076556252
+2025,2,486,mmtmn,5246,mmtmn,0.0,https://avatars.githubusercontent.com/u/42742390?u=973b39cba65c7d0834eec70d0d7fe5dee25f561d&v=4,"Learn to create, create to learn.",,,
+2025,2,982,cliff538,2256,Cliff538,0.0,https://avatars.githubusercontent.com/u/8794080?u=e4dfaba90f7f227641f3f5285cfefb752701a3ef&v=4,,,https://cliff538.com,
+2025,3,282,acckakawkk,10446,Xiap Inc,0.0,https://avatars.githubusercontent.com/u/204199687?u=83b4fa0fca5018485baed95880034b90a084cd9a&v=4,no bio yet,,,
+2025,3,425,xxoo-qx,6506,XXOO,0.0,RESOLVED_BLANK,,,zxxoo.work,
+2025,3,628,inewham,3926,UncleBlob,0.0,https://avatars.githubusercontent.com/u/36339342?u=6b342ee635107e64174fe5267d7e9167147ef1f1&v=4,Everyday is a school day!,,,
+2025,3,677,IIHTDevelopers,3628,IIHT Developers,0.0,RESOLVED_BLANK,,,https://iiht.com/,
+2025,3,770,0xlane,3164,0xlane,0.0,https://avatars.githubusercontent.com/u/22788893?u=5ecb36b49dfa7bf7277fc993da63b7bcdfa835d1&v=4,,,nothing,GENERIC:https://reinject.top | GENERIC:https://wxrssb.reinject.top
+2025,3,871,SpaceWeatherPeru,2656,SpaceWeatherPeru,0.0,https://avatars.githubusercontent.com/u/200968919?u=4965b44756fee4822fd431700ebb71dafc2e70ac&v=4,,,https://www.spaceweather-peru.org/,
+2025,3,958,osworx,2441,OSWorX,0.0,https://avatars.githubusercontent.com/u/1905204?u=350dcc566ee969611058aed2a203348f92ee3823&v=4,Individual Solutions :: ECommerce (OpenCart) & CMS (Joomla) /\ Development & Support,,https://osworx.net,
+2025,3,971,Stanley00,2382,Stanley00,0.0,https://avatars.githubusercontent.com/u/1281134?u=0634dc89dd84c25449027f71737a1d85f9a960a6&v=4,/dev/zero,,/proc/self,
+2025,4,349,finardfr,7922,Finardfr,0.0,https://avatars.githubusercontent.com/u/160319748?u=24827036625650bd970bc2a37b0f177b6442e5d2&v=4,Quant Analyst,,,
+2025,4,592,appy002255,4466,appy002255,0.0,https://avatars.githubusercontent.com/u/201407542?u=e735c1ff93bba42816420c6a4931447cdcba826d&v=4,"A student in high school, learning cyber security and some code",,,
+2025,4,594,Savii25,4415,Top Market Trends,0.0,RESOLVED_BLANK,"""Tracking top market trends, emerging technologies, and industry insights through data-driven research, analysis, and visual storytelling.""",,,
+2025,4,665,Mayuri538,3818,Mayuri538,0.0,RESOLVED_BLANK,,,d,
+2025,4,857,uriel200201,3623,UrielJardel,0.0,RESOLVED_BLANK,"Hola, me llamo Uriel Agustin Jardel Ponce, soy desarrollador web FrontEnd. Manejo herreamientas tales como: HTML, CSS, JS, Python, SQL, Bootstrap, Flask.",,,
+2025,4,981,XStrikers,3497,XStrikers,0.0,https://avatars.githubusercontent.com/u/203372052?u=d5ed7b8649e54ec803d3ba64bc3caffd150b8aa8&v=4,,,,GENERIC:https://xstrikers.de/ | TWITCH:https://www.twitch.tv/xstrikers_gaming | GENERIC:https://www.tiktok.com/@xstrikers_gaming | INSTAGRAM:https://www.instagram.com/xstrikers_com/
+2025,5,5,0xios,342460,0xios,0.0,RESOLVED_BLANK,web3. | crypto. | fe-be. | build0000r.,,,
+2025,5,602,dongfg,3759,dongfg,0.0,https://avatars.githubusercontent.com/u/5753141?u=53ee13b191c337c9020c4f4d251be921d090f3bb&v=4,𝓣𝓱𝓮  𝓼𝓮𝓮𝓭  𝓲𝓼  𝓼𝓽𝓻𝓸𝓷𝓰,,https://dongfg.com,
+2025,5,793,scs-build,2715,scs-build,0.0,https://avatars.githubusercontent.com/u/210615534?u=5686f482c14ed6d8333c074a6591a9107a455a18&v=4,SLAC TID SCS Apps and Users Github Service Account,,,
+2025,5,966,Dongliqihang2021,2156,Dongliqihang2021,0.0,RESOLVED_BLANK,3#机,,,
+2025,6,268,H2O-ME,8207,THW,0.0,https://avatars.githubusercontent.com/u/128902578?u=725c8cce909812cf208a5f294be73675167d5f1c&v=4,前途似海 来日方长,,https://blog.tianhw.top/,
+2025,6,324,pzim-devdata,6190,pzim,0.0,https://avatars.githubusercontent.com/u/52496172?u=e4fdf62acbbe331a2ae1998e96a8707fb9189286&v=4,- Machine Learning Engineer - Python Developer - Data Analyst - Linux Lover - Raspberry Pi Enthusiast - Open Source Supporter,,https://github.com/pzim-devdata/Skills-and-training-certificates,
+2025,6,331,ramonaoldf,5879,ramonaoldf,0.0,RESOLVED_BLANK,,,,LINKEDIN:https://www.linkedin.com/in/ramon-araujo-oliveira-098a8a53/
+2025,6,575,alphaleadership,3206,alphaleadership,0.0,RESOLVED_BLANK,a french developper/vibecoder started coding before ai,,,
+2025,6,676,ratan0n,2595,@m1n,0.0,https://avatars.githubusercontent.com/u/67362179?u=842ae2336f05d9c21afd815bcc5ee0fd57f3c99c&v=4,,,https://m1n.app,
+2025,6,843,zipaJopa,2025,CyberJunkie,0.0,https://avatars.githubusercontent.com/u/12788905?u=fbf5d2fffaeb786047418a42c0e5aec09e89cdff&v=4,Memelord | Certified Technician™ | l33t h4x0r | People-pleaser | Wife-beater | dumbass 🤷‍♂️,,,
+2025,6,849,Fiisya,2002,ALFIXD,0.0,https://avatars.githubusercontent.com/u/99767269?u=f11eb8f2b32a52fb2740b3a7c274e5c3a43a6ed4&v=4,Beginner,,,INSTAGRAM:https://instagram.com/alfisyahriaal | YOUTUBE:https://youtube.com/@alwaysfii | FACEBOOK:https://www.facebook.com/alfi.syahriall.3
+2025,7,95,hemanth0525,27535,hemanth0525,0.0,RESOLVED_BLANK,new username -> blu3ph4ntom,,,
+2025,7,352,MkBEt,8572,MKB Dev,0.0,https://avatars.githubusercontent.com/u/55362639?u=51a46074c1d6235847b0775de00860c97cfc0834&v=4,B£ happy ♥,,MkBEt.github.io,
+2025,7,421,Him7n,6330,Him7n,0.0,https://avatars.githubusercontent.com/u/123625528?u=71f9f49eaff78afa96d755b2a225184fff040a97&v=4,@himanshu-harness Winner Spheron-Aptos Hack 2024 Winner HOF v4 Winner SCH 2.0,,https://him7n.github.io/,INSTAGRAM:https://www.instagram.com/kaneki_himan/ | LINKEDIN:https://www.linkedin.com/in/himanshu-sharma-036b8b26a/
+2025,7,551,xcxcu,4695,idmkdevBot,0.0,https://avatars.githubusercontent.com/u/218361136?u=68fc3869c6e5a1168d02b031d532031551c0991a&v=4,idmkdev-Bot,,,
+2025,7,886,guezito-dev,2220,guezit0,0.0,https://avatars.githubusercontent.com/u/174531646?u=dd32fcc6362e3d8415d635abb4f73691677f3e93&v=4,gm,,,
+2025,7,909,HyperRushNet,2145,HyperRush Network,0.0,https://avatars.githubusercontent.com/u/193538176?u=b74283f4252d89743f5e1806209854dff285aad1&v=4,,,https://hyperrushnet.github.io,YOUTUBE:https://www.youtube.com/@hyperrushnetwork
+2025,8,311,mqz0211,10842,mqz,0.0,https://avatars.githubusercontent.com/u/93855468?u=60d05eb10cdde99b997034af57dbd21be1773cfc&v=4,@616c6979736861617a7269 on insta,,,INSTAGRAM:https://instagram.com/mqz_.__
+2025,8,406,CalvinSkunnies,7071,CalvinSkunnies,0.0,https://avatars.githubusercontent.com/u/198483387?u=345a20be516355d71767ec24e19536ef1180b2c5&v=4,"Data Analyst, Researcher, Web3 enjoyer",,,TWITTER:https://x.com/Skunnies
+2025,8,680,webxos,3676,webXOS,0.0,https://avatars.githubusercontent.com/u/199669333?u=1d82bfdd4e9dba2e1188cf56c08efac29ca1d5f1&v=4,Open Sourced and MIT modular software.,,http://webxos.netlify.app,TWITTER:https://x.com/webxos | GENERIC:https://webxos.itch.io | GENERIC:https://huggingface.co/webxos | GENERIC:https://buymeacoffee.com/webxos
+2025,9,2,sidarthus89,265622,Sidarthus89,0.0,https://avatars.githubusercontent.com/u/111938061?u=03a34862e66a8df40f5a2a92ee476bbb62598bae&v=4,Just a DayZ server hoster and YouTuber,,https://www.youtube.com/channel/UCxjmxHpggsS_vtbtOLrMORw,
+2025,9,401,SandoyaGalactica,7062,SandoyaGalactica,0.0,https://avatars.githubusercontent.com/u/229474811?u=ad33b824b145e51e00806f0970e317e59de05922&v=4,Holis Soy una sandoyaFalactica,,,
+2025,9,724,TheWaffleLord37,3107,TheWaffleLord37,0.0,https://avatars.githubusercontent.com/u/102199627?u=cb6c666fc29f71e9124ecc3df45994a58f89ecd1&v=4,＠thewafflelord on Discord,,,
+2025,9,919,MSAlpaka,2134,matt163,0.0,RESOLVED_BLANK,,,,INSTAGRAM:https://instagram.com/mshoofcare | LINKEDIN:https://www.linkedin.com/in/matthew-scharf-359159247
+2025,9,933,KyTDK,2103,KyTDK,0.0,https://avatars.githubusercontent.com/u/71435411?u=b7e5fde9e98fe1d858a00414aad52ddc14991fd1&v=4,,,https://neomechanical.com,
+2025,10,150,Stardust75001,14774,TPS PARIS,0.0,https://avatars.githubusercontent.com/u/161088763?u=49ef7674f103007b071d428369ea6ff2a90cd7e5&v=4,"Upscale, innovative and trend settings accessories for pets and their humans",,https://www.thepetsociety.paris,GENERIC:https://facebook.thepetsociety.paris | GENERIC:https://instagram.thepetsociety.paris | GENERIC:https://tiktok.thepetsociety.paris
+2025,10,653,BurstBooks,2825,BurstBooks,0.0,https://avatars.githubusercontent.com/u/238388916?u=014ae27cf0e784379a803fd0b45463dd3b2aea1b&v=4,"Independent publisher specializing in advanced STEM, engineering, and technology titles. We combine expert content, AI-driven production, and high-quality desig",,www.burstbooks.biz,
+2025,10,886,Stoeaves,1854,StoneLeaves,0.0,https://avatars.githubusercontent.com/u/187102024?u=c8ada9a560327712ac05b07b2494d916a0b55ab9&v=4,,,https://stoeaves.com,
+2025,10,919,jwohlin2,1752,jwohlin2,0.0,RESOLVED_BLANK,@CMU,,,
+2025,11,16,hobsRKM,99581,hobsRKM,0.0,https://avatars.githubusercontent.com/u/11420858?u=eb94e074683c207a488a371d09322b074136e801&v=4,A passionate full-stack developer.,,,
+2025,11,249,leeyegy,11999,leeyegy,0.0,https://avatars.githubusercontent.com/u/35657511?u=2571dd2fc2430d5a98b6572e704355c7adfd8aed&v=4,AI & Quant Researcher,,,
+2025,11,372,nabil-devs,8776,NEW ACCOUNT: @8of4,0.0,RESOLVED_BLANK,NEW ACCOUNT: @8of4,,NEW ACCOUNT: @8of4,
+2025,11,489,Prosper0013,5774,Prosper0013,0.0,https://avatars.githubusercontent.com/u/209393973?u=03f8cd3766b76541698d441606d2ae47e862d468&v=4,Web3 Dev. Mr. Dev Lord,,,
+2025,11,941,Lazackdevs,2257,Lazack_28,0.0,https://avatars.githubusercontent.com/u/187756883?u=60a7c0abd23ad39c526dc6ca79f45a1b7facf032&v=4,backend developer using nodes and chat gpt,,https://lazackorganisation.my.id,GENERIC:https://lazackorganisation.my.id | GENERIC:https://tiktok.com/lazack_MD
+2025,12,546,vegafoundation,5454,VΞGΔ FOUNDATION X ØSTUDIØ,0.0,https://avatars.githubusercontent.com/u/241803098?u=8a407d4239a87bd43a5570de34f85fa7d955d734&v=4,,,,TWITTER:https://x.com/anlaetan | GENERIC:https://soundcloud.com/anlaetan | GENERIC:https://VXGA.APP
+2025,12,570,abdulrahman305,5009,abdulrahman305,0.0,RESOLVED_BLANK,,,qenex.ai,
+2025,12,690,prototbh,4105,prototbh,0.0,https://avatars.githubusercontent.com/u/169566888?u=e59a74af3bf56ab4446f4a9e1424e1fd813807f2&v=4,My name is Proto. I'm a software developer,,,
+2025,12,908,dcasota,2616,dcasota,0.0,https://avatars.githubusercontent.com/u/14890243?u=6885d0f243faeda4fad525e73c21e21bf7de2ee0&v=4,"Securitization is self-sufficient. Innovativization inspires people. After 50 years, I still misunderstood everything.",,,TWITTER:https://twitter.com/dcasota
+2025,12,924,Ven0m0,2530,Ven0m0,0.0,https://avatars.githubusercontent.com/u/82972344?u=a607143b182bf5a3335a24f8e33e96889f9c089c&v=4,,,https://linktr.ee/Ven0m0,GENERIC:https://www.last.fm/user/Ven0m0 | YOUTUBE:https://youtube.com/@ven0m017 | GENERIC:https://steamcommunity.com/id/Ven0m0
+2025,12,965,johndoe6345789,2391,johndoe6345789,0.0,RESOLVED_BLANK,See also https://github.com/Rich43?tab=repositories,,https://github.com/Rich43?tab=repositories,GENERIC:https://github.com/Rich43?tab=repositories
+2026,1,255,alexzvn,9987,Alexzvn,0.0,https://avatars.githubusercontent.com/u/41188285?u=efff437ce35d63df3add5f15ee419f61ce90093d&v=4,"Been develop software for 7 years, mostly in web application.",,alexzvn.me,TWITTER:https://x.com/alexzvnvn
+2026,1,291,RedGuy12,8714,RedGuy12,0.0,RESOLVED_BLANK,See @cobaltt7,,https://github.com/cobaltt7,
+2026,1,777,Ringmast4r,3619,RINGMAST4R,0.0,https://avatars.githubusercontent.com/u/128627090?u=3caedfb1bb92a7691a50d6f9baee2f8e378d4da8&v=4,https://repo1.dso.mil/ringmast4r,,ringmast4r.com,INSTAGRAM:https://www.instagram.com/ringmast4r/ | GENERIC:https://odint.io | GENERIC:https://repo1.dso.mil/ringmast4r
+2026,1,983,c2fc2f,2359,c2fc2f,0.0,https://avatars.githubusercontent.com/u/59392138?u=55c1f47efbe77b3b2f2f25b3159e459d8aaf40e4&v=4,Rust enjoyer and NixOS enjoyer,,https://sagbot.com,GENERIC:https://matrix.to/#/@c2fc2f:sagbot.com
+2026,2,328,computer-chess-index,6339,computer-chess-index,0.0,https://avatars.githubusercontent.com/u/242771962?u=ab92d3155afdc29e51d3ba763b0747d2afebcb1c&v=4,,,https://computer-chess-index.github.io/cci/,
+2026,2,346,Artistkisa,6006,Artistkisa,0.0,https://avatars.githubusercontent.com/u/253202609?u=adf088abdc2ec9459eb83361a9b5e7ac4034e191&v=4,,,https://www.kisara.art/,
+2026,2,678,bigfatherdev,3130,Big Father Dev,0.0,https://avatars.githubusercontent.com/u/115670953?u=874d1050440e42cb5d0ef361d78e6a36849e083e&v=4,Desenvolvedor backend há mais de 10 anos e evoluindo cada vez mais.,,,
+2026,2,694,flexpertsdev,3030,flexpertsdev,0.0,https://avatars.githubusercontent.com/u/155709656?u=a49280f4989e1a6dc890c38f5c233d6367c0628b&v=4,,,https://flexperts.dev,
+2026,2,838,stservice,2272,service @ ST,0.0,https://avatars.githubusercontent.com/u/23146043?u=2e6d2ae6c1a28a1e830c1bbdd6e87447727289b0&v=4,I'm just a bot trying to do my best,,https://stsoftware.com.au,
+2026,3,66,minagocorporation-ux,34334,minagocorporation-ux,0.0,RESOLVED_BLANK,zezze,,,
+2026,3,158,xigpz,17459,yanggm,0.0,RESOLVED_BLANK,I am a java development engineer！,,,
+2026,3,269,ukgorclawbot-stack,10529,ukgorclawbot-stack,0.0,RESOLVED_BLANK,LN: epicpear56@walletofsatoshi.com | EVM: 0x99a387da104dcc115f183559849fcc42dbc8629b | SOL: Bg5PPqiDRwZx8LKZDxV39VypYdmarLJC5FaXUegLdPCB,,,
+2026,3,530,mehgamer01,5175,mehgamer01,0.0,RESOLVED_BLANK,prs_14b841,,,
+2026,3,805,jojoe77777,3413,jojoe77777,0.0,https://avatars.githubusercontent.com/u/13553311?u=495889207da35c5e5192292026f408c53896e1a6&v=4,Block or report user,,,
+2026,3,808,chanLik1208-dev,3387,chanLik1208-dev,0.0,https://avatars.githubusercontent.com/u/181855268?u=3926c4255df8dc7395c84b917c61e79da4466854&v=4,Duo : @luckywang97 Meow Meow ?,,,
+2026,3,826,securitylist1568,3284,NTNU,0.0,RESOLVED_BLANK,Fortigate Firewall Usage,,,
+2026,3,840,by2314,3225,lsposed,0.0,https://avatars.githubusercontent.com/u/195416638?u=5e89800ed450d6316fa991f8426b74b0e940423b&v=4,全栈开发者 | 开源爱好者 | 持续学习者 擅长：Python | JavaScript | Web开发 目前专注于AI应用开发与后端架构,,https,
+2026,3,889,dollspace-gay,2982,dollspace.gay,0.0,https://avatars.githubusercontent.com/u/190305670?u=3ba41e4dee95c34f35486c7cfa1c0989f420d88f&v=4,,,dollspace.gay,BLUESKY:https://bsky.app/profile/dollspace.gay
+2026,3,952,sergiotarxz,2748,sergiotarxz,0.0,https://avatars.githubusercontent.com/u/25019174?u=128646d7e16251bfa7b3b461ddd7e61ccc2f285b&v=4,Most of my current projects in Free Software are not in this web page but in the gitea I have linked to this profile to contribute to descentralization.,,,
+2026,3,985,SNSFT,2612,SNSFT Foundation,0.0,RESOLVED_BLANK,Identity Physics™ Corpus- Applied Identity Physics™ Ω₀ = 1.36899099984016 · 1/α = 136.899099984016 + 0.136899099984016 = 137.035999084000016 (formally verified),,uuia.app,
+2026,4,252,ACANX,12739,ACANX,0.0,https://avatars.githubusercontent.com/u/12597131?u=d62fe8a00e584e2ccd3ab070f57928c225e3a577&v=4,面朝大海，春暖花开,,https://blog.acanx.com/,
+2026,4,276,Npieju,11551,Npieju,0.0,RESOLVED_BLANK,npieeeeeee,,,
+2026,4,587,50thycal,5451,50cal,0.0,https://avatars.githubusercontent.com/u/62454092?u=d498e3491018b99285ea21e4b103a8e6460c90cc&v=4,vibing and coding,,,
+2026,4,664,ShiinDB-json,4665,ShiinjiZX Database,0.0,https://avatars.githubusercontent.com/u/203722056?u=faa3a3d62196869d6185de19d83c5df2f1380f3e&v=4,Akun Penyimpanan Database Bot,,miranight.me,GENERIC:https://github.com/ShiinjiZX | GENERIC:https://github.com/KyyRyuu
+2026,4,670,systemsforfuture,4586,Systems for Future,0.0,https://avatars.githubusercontent.com/u/262026890?u=6c37cfa4a1696084c634f15ca3bfd2d08c0280ff&v=4,"Privacy-conscious apps · Thoughtful design · Practical AI · TypeScript, React & Supabase · Building with Claude & Codex",,www.architectofscale.com,
+2026,4,734,ilikemath9999,4025,Open Bankruptcy Project,0.0,RESOLVED_BLANK,"501(c)(3) building free bankruptcy transparency tools. 105 domains, 2,500+ pages, 4.9M cases analyzed.",,https://openbankruptcyproject.org,
+2026,4,805,damezjustin-debug,3497,IBStudio,0.0,RESOLVED_BLANK,"IBStudio. ©All Right, Reserved",,damezjustin-debug.github.io,
+2026,4,852,mdheller,3363,mdheller,0.0,https://avatars.githubusercontent.com/u/21163552?u=1b5746768c4a0e882d61478041f6577d45c66d58&v=4,"Academic background in Quant. Finance with technical competency in Analytics, Big Data, Knowledge Management, Risk Management, and Systems Architecture & Design",,https://SocioProphet.com,TWITTER:https://twitter.com/SocioProphet
+2026,4,862,nuttxpr,3329,NuttX PR,0.0,https://avatars.githubusercontent.com/u/181999181?u=f9b6cc574907aee2562a8d99786f32922114c268&v=4,LLM Bot that reviews Pull Requests for Apache NuttX RTOS,,https://lupyuen.org/articles/llm.html,
+2026,4,975,tonefreqhz,2981,tonefreqhz,0.0,https://avatars.githubusercontent.com/u/3995819?u=6f114334b97081aee0a554164da69c66491d44d3&v=4,SME local commerce discounting and bulk purchasing scheme increase velocity  retain wealth locally https://bit.ly/2U3FvHH https://bit.ly/2UnKKRN,,http://conquestofdough.weebly.com/,GENERIC:https://grubstreetinexile.substack.com/ | GENERIC:https://longhairedmusings.wordpress.com/2019/09/02/grubstreetgreyspace-re-discovering-re-cycling-re-invigorating-renewal-hermeneuticsexegesisfluxcapacitor-metatag-hypertextoverdrive-hypertext-hypermedia-transclusion-virtuali/
+2026,5,75,0x1Nawaf,38967,0x1Nawaf,0.0,https://avatars.githubusercontent.com/u/73679429?u=9eb1ebedd3a23d36fe6380e1ce2da8a472f3ac9c&v=4,Geek,,,
+2026,5,99,adybag14-cyber,28788,adybag14-cyber,0.0,https://avatars.githubusercontent.com/u/252811164?u=067cafec5926d8e4bde7586ce63319c99cd8d84f&v=4,,,,TWITTER:https://x.com/JeffSte17327059
+2026,5,383,olegmmg,11118,Olegmmg,0.0,RESOLVED_BLANK,Bio - olegmmg.art,,olegmmg.art,GENERIC:https://t.me/olegmmg | GENERIC:https://t.me/ascuns_ceata | GENERIC:https://t.me/olegmmg_dm | GENERIC:https://t.me/olegmmg_d
+2026,5,494,o2Cloud-fr,8673,o2Cloud,0.0,https://avatars.githubusercontent.com/u/152266908?u=adcc04df7b76ef12079c229efe05c46ef3f3341d&v=4,Contact : github@o2cloud.fr 🥇🥇 Security : github.security@o2cloud.fr🔒,,https://vcard.o2cloud.fr/,GENERIC:https://o2cloud.fr/ | GENERIC:https://o2mail.fr/ | GENERIC:https://github.com/o2Cloud-fr | GENERIC:https://public-dns.fr/
+2026,5,615,ngr-dev1,6633,NextGenRails,0.0,https://avatars.githubusercontent.com/u/275362869?u=ef541664d182e16c2bb03ef51ffb749154948691&v=4,"Building CBOM → EO 14412 / NIST IR 8547 compliance tooling. Signed, independently-verifiable receipts. Interested in PQC conformance in CycloneDX.",,https://cbomcompliance.com,
+2026,5,696,FuckFiat,5583,ZeroCo0L,0.0,https://avatars.githubusercontent.com/u/22177910?u=c1d10d5554bf3e289c1dc84b6a6da2dda7959e36&v=4,,,https://t.me/FuckFiat,
+2026,5,792,webstorming,4582,WebStorming,0.0,https://avatars.githubusercontent.com/u/285593691?u=d06aba9dc65489ce0eb182dfb8f1e51f0a74851b&v=4,Webstorming accompagne les entreprises et professionnels dans le développement de solutions web à haute valeur ajoutée.,,https://github.com/webstorming,GENERIC:https://careerpack.clean-up.ma | GENERIC:https://electricien.clean-up.ma | GENERIC:https://macon.clean-up.ma | GENERIC:https://clean-up.ma
+2026,5,841,Farshid222,4278,Farshid222,0.0,https://avatars.githubusercontent.com/u/68829020?u=a676725f815f56125911b37db612d899c176010d&v=4,,,www.husbanken.no,
+2026,5,865,nzf210,4151,nzf210,0.0,https://avatars.githubusercontent.com/u/75715283?u=8dc254de1f87df05005c60848ca192b8e5c5f1fb&v=4,,,syahril.github.io,TWITTER:https://twitter.com/syahril210
+2026,5,939,fishingshirt,3896,Fishingshirt,0.0,RESOLVED_BLANK,Enterprise Sales | Starlink Integrator | Tech Builder | Connecting critical infrastructure worldwide,,https://fishingshirt.github.io,
+2026,6,732,wackerow,7936,wackerow,0.0,https://avatars.githubusercontent.com/u/54227730?u=d309b39e7724bff546ce919e209cb06f440a8fe8&v=4,"Ethereum, Frontend",,,
+2026,7,337,algogtraders24-FZE,7819,algotraders24 ai,0.0,https://avatars.githubusercontent.com/u/263618142?u=89c20fe3f392a945e3b9342cf11198b8ed03396c&v=4,Intelligent Algorithms. Smarter Trading. Better Results.,,www.algotraders24.com,
+2026,7,412,Helyanwe137,6381,Flow,0.0,https://avatars.githubusercontent.com/u/122670234?u=a10df876350de16843c64b46594d940c7acf1bb5&v=4,Développeur de FZA,,,
+2026,7,557,thinktoshareWEBSITES,4868,Think To Share Websites,0.0,https://avatars.githubusercontent.com/u/292039433?u=806a131d1b51637a7f8b4506f7270c389d1bfb0b&v=4,,,thinktoshare.com,
+2026,8,25,xolirx,17933,xolirx,0.0,https://avatars.githubusercontent.com/u/232446631?u=c0e1fd2bf80b749a15e76b36527b00e95191d222&v=4,"git commit -m ""I have no idea what I'm doing""",,,GENERIC:https://t.me/xolirx
+2026,8,632,sakaurbans,3082,sakaurbans,0.0,RESOLVED_BLANK,github official heysaka,,,
+2026,8,711,tonyseedgaming-source,3003,tonyseedgaming,0.0,https://avatars.githubusercontent.com/u/231178953?u=d792eb9cfc5a5577686075689ec5db9f172441da&v=4,I do this for fun,,,
+2026,9,437,michaelmnich,5016,michaelmnich,0.0,https://avatars.githubusercontent.com/u/3948281?u=00926d6336bbff435b2a9bda88692f7c8a2077fe&v=4,,,https://www.linkedin.com/profile/view?id=AAIAABpLx70BWQuiGMN6NuJETL40cLflrbyWp9A&trk=nav_responsive_tab_profile,
+2026,9,491,zuizui0223,4554,ZHANG RUIQI,0.0,https://avatars.githubusercontent.com/u/188828063?u=5b1c6ba26a82ccefbdc5d20f1374b2cfa5b52e3c&v=4,master (life science),,,
+2026,9,547,arnavpopley,4301,ap9,0.0,https://avatars.githubusercontent.com/u/250519201?u=516ca480c77cfa709e9cbcb05395328c8aebdf3f&v=4,,,https://arnavpopley.com,LINKEDIN:https://linkedin.com/in/arnavpopley
+2026,9,693,jmshinhwa,3419,ReadyStack,0.0,RESOLVED_BLANK,"Small, finished tools that do one job completely. Free means finished — not a trial.",,https://getreadystack.com,
+2026,9,820,rebateprotocol,2912,Rebate,0.0,https://avatars.githubusercontent.com/u/243550358?u=c88b9d14de03f8b514c1a9256606ff223c96a78f&v=4,From holders to holders,,,TWITTER:https://x.com/rebatedotfamily | GENERIC:https://t.me/rebatedotfamily | GENERIC:https://pons-fork.gitbook.io/pons-fork-docs
+2026,9,918,ryan940618,2412,ryan940618,0.0,RESOLVED_BLANK,the osutaiko ryan,,,INSTAGRAM:https://instagram.com/ryan940618 | FACEBOOK:https://facebook.com/ryan940618 | TWITTER:https://twitter.com/ryan940618
+2026,9,925,colhop93-dotcom,2396,Moonwalker120,0.0,https://avatars.githubusercontent.com/u/295216083?u=d57bd15be4b7f3df5273d4d735a779232f958926&v=4,just a cool guy,,,
+2026,10,21,zhongdaiqi,15939,zhongdaiqi,0.0,https://avatars.githubusercontent.com/u/768003?u=085029eed722360fd4aeed2606311a54f0a7da8b&v=4,Just play for fun.,,https://yue.ma,GENERIC:https://www.zhongdaiqi.com | GENERIC:https://www.xiezitai.cn | GENERIC:https://www.dingzhixia.com | GENERIC:https://www.10055.net
+2026,10,118,oakvillechen,4577,OakvilleChen,0.0,https://avatars.githubusercontent.com/u/23066579?u=ea93b89d7a26ab54e8204fceeeb3e697aec818f4&v=4,Never give up!,,,
+2026,10,231,betterma,2862,betterma,0.0,RESOLVED_BLANK,Will the world be better?,,,
+2026,10,238,MooseyToons,2821,Zoupr,0.0,RESOLVED_BLANK,only developer for zoupr systems - automated trading. the github is for the website. <3,,,
+2026,10,331,dziuba0x,2352,dziuba0x,0.0,https://avatars.githubusercontent.com/u/252792461?u=755e9402ac7de017e9c4ac3a5418248d7c320676&v=4,Architecting the new digital world. Web4.,,,LINKEDIN:https://www.linkedin.com/in/alandziuba/ | TWITTER:https://x.com/alandziuba
+2026,10,708,waterkoofAI,1238,WaterkoofAI,0.0,https://avatars.githubusercontent.com/u/275619007?u=18b32563f9064ef6a6e5e27c58ff191ad6942c44&v=4,AI-powered crypto airdrop & trading scripts community 🤖 | Daily intel | Script workshop,,https://web.telegram.org/k/#@WaterkoofAI_Bot,
+2026,10,719,JackKXCO,1210,Knightsbridge,0.0,https://avatars.githubusercontent.com/u/126762857?u=b935bcd5627f48fa750c05edb8ed5cc850012b37&v=4,"The trust stack for the human–AI economy — open-source post-quantum cryptography for finance, blockchain & AI agents",,kxco.ai,LINKEDIN:https://www.linkedin.com/company/kxco
+2026,10,795,GoreeCloud,1103,GoreeCloud,0.0,https://avatars.githubusercontent.com/u/295260680?u=cee3f2c2758e44320373460a01a921e607e8391a&v=4,,,https://www.goreecloud.com,
+2026,10,865,FlareZ123,1035,FlareZ123,0.0,https://avatars.githubusercontent.com/u/40903650?u=bd4be615452a488c7ed9aa50416f6a9b824b2a0c&v=4,/shrug,,,
+2026,11,182,koorayworks,292,koorayworks,0.0,https://avatars.githubusercontent.com/u/250795169?u=7f6f9052254fcd342a67a32ed285823a124f00c8&v=4,"kooray — from Japanese 空冷 (kuurei), literally ""air-cooled"". Myfavorite:Air-cooled VW & custom keyboards.",,,
+2026,11,206,timerloggedout-spec,267,'Founders' are 'found' to implement.,0.0,RESOLVED_BLANK,"GitHub is from a ~ 2007 'Secret Society' Hypnotic Session (plus more like GitLab etc). 1,000's && thousands MOAR projects. @Research-Astute",,https://timerloggedout-spec.github.io/,GENERIC:https://termux-monorepo.vercel.app/ | GENERIC:https://www.vultr.com/?ref=9934088-9J | GENERIC:https://agentrouter.org/register?aff=LXR0 | GENERIC:https://hark.com/r/RVGPDY
+2026,11,392,tecmarco10,178,tecmarco10,0.0,RESOLVED_BLANK,"I am a student interested in Machine Learning, Computer Vision, Embedded Systems and Artificial intelligence. Currently getting nerdy.😊😊",,https://x.com/tec_marco10,TWITTER:https://x.com/tec_marco10
+2026,11,426,Lmandrake,170,Lmandrake,0.0,RESOLVED_BLANK,,,https://www.myrandus.com/lukas-mandrake/,
+2026,11,582,pzia,140,pzia,0.0,https://avatars.githubusercontent.com/u/11092036?u=2fe4a73b32504ad065d33ff237035a0e9eb115e5&v=4,KAWA !,,,
+2026,11,951,cynnxcrypto,88,Cynnx,0.0,https://avatars.githubusercontent.com/u/142417652?u=1932b2bd5a00893d0095637af4c68bb7a91b363c&v=4,learning,,,
+2026,12,273,WindraiteLesd,7,WindraiteLesd,0.0,https://avatars.githubusercontent.com/u/104503043?u=d20db79787054ed50093856587d6d7452360dfa0&v=4,,,,GENERIC:https://steamcommunity.com/profiles/76561198231027620/
+2026,12,456,carlospolop,5,SirBroccoli,0.0,https://avatars.githubusercontent.com/u/17181413?u=08c0bba5e681bd887f33a572fd882ef00da09b98&v=4,,,https://book.hacktricks.xyz,TWITTER:https://twitter.com/hacktricks_live | GENERIC:https://cloud.hacktricks.xyz/
+2026,12,494,l0ng-ai,5,l0ng-ai,0.0,https://avatars.githubusercontent.com/u/24760907?u=e3b20ae3fbdd1b369d53d06ed9c8de701e78b278&v=4,,,openidea.sh,
+2026,12,781,officialexus265,4,officialnexus265,0.0,RESOLVED_BLANK,,,https://nexus265.vercel.app,
+2026,12,838,unxmaal,4,unxmaal,0.0,https://avatars.githubusercontent.com/u/1377410?u=957199658ef0f5ad841ee65eb6e721904f065791&v=4,,,http://unxmaal.com,
+2026,12,888,BL02DL,3,BL02DL,0.0,https://avatars.githubusercontent.com/u/164734444?u=25ae22dc0a08da3636469453bd09a08b90879443&v=4,"The slogan of the corporation is ""We are making our future!"". The head of BL CORP and the main developer of Lost Paradise.",,,
+2026,12,891,Baskers1,3,Baskers,0.0,RESOLVED_BLANK,"Scottish, Dundonian, Londoner & Geek. Not a developer, just someone who likes tinkering with technology :)",,https://baskers.net,TWITTER:https://twitter.com/baskers
+2026,12,986,N0zoM1z0,3,Ysopwnable,0.0,https://avatars.githubusercontent.com/u/161784452?u=1da109e032c705d664280d7114f75c21d9679646&v=4,Hack the Universe! 🌌,,,TWITTER:https://x.com/r00tth3w0r1d
