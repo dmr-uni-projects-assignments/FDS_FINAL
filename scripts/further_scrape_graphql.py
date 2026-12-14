@@ -236,8 +236,8 @@ def fetch_batch_graphql(
             return {u: empty_profile() for u in usernames}, remaining_quota
 
         # graphql can return 200 with errors and still include partial data
-        if isinstance(body, dict) and body.get("errors"):
-            print(f"\ngraphql errors: {body['errors']}")
+        # if isinstance(body, dict) and body.get("errors"):
+        #     print(f"\ngraphql errors: {body['errors']}")
 
         data = body.get("data") if isinstance(body, dict) else None
         results: dict[str, dict[str, str]] = {}
