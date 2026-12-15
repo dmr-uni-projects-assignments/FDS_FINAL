@@ -1,0 +1,166 @@
+import os
+import random
+import sys
+import warnings
+import numpy as np
+import pandas as pd
+from sklearn.metrics import mean_absolute_error, root_mean_squared_error
+import torch
+import torch.nn as nn
+from torch.utils.data import DataLoader, TensorDataset
+
+warnings.filterwarnings("ignore")
+
+LOOKBACK = 12
+HIDDEN_SIZE = 16
+EPOCHS = 120
+BATCH_SIZE = 16
+LR = 1e-3
+
+
+def set_seed(seed: int = 42) -> None:
+    random.seed(seed)
+    np.random.seed(seed)
+    torch.manual_seed(seed)
+    if torch.cuda.is_available():
+        torch.cuda.manual_seed_all(seed)
+
+
+def build_sequences(
+    months: np.ndarray,
+    values: np.ndarray,
+    y_mean: float,
+    y_std: float,
+    predicate,
+    lookback: int = LOOKBACK,
+) -> tuple[np.ndarray, np.ndarray]:
+    xs: list[np.ndarray] = []
+    ys: list[float] = []
+
+    for i in range(len(months)):
+        if not predicate(months[i]):
+            continue
+        start = max(0, i - lookback)
+        if start == i:
+            continue
+
+        hist_m = months[start:i]
+        hist_y = (values[start:i] - y_mean) / y_std
+
+        # actual elapsed month distance to target x-coordinate
+        dt = (months[i] - hist_m) / 12.0
+        sin_p = np.sin(2.0 * np.pi * hist_m / 12.0)
+        cos_p = np.cos(2.0 * np.pi * hist_m / 12.0)
+
+        seq = np.column_stack([hist_y, dt, sin_p, cos_p])
+        if len(seq) < lookback:
+            pad_len = lookback - len(seq)
+            pad = np.zeros((pad_len, seq.shape[1]), dtype=np.float32)
+            seq = np.vstack([pad, seq])
+
+        xs.append(seq.astype(np.float32))
+        ys.append(float((values[i] - y_mean) / y_std))
+
+    if not xs:
+        return np.empty((0, lookback, 4), dtype=np.float32), np.empty((0,), dtype=np.float32)
+    return np.stack(xs), np.array(ys, dtype=np.float32)
+
+
+class GenderLSTM(nn.Module):
+    def __init__(self, input_size: int = 4, hidden_size: int = HIDDEN_SIZE) -> None:
+        super().__init__()
+        self.lstm = nn.LSTM(
+            input_size=input_size,
+            hidden_size=hidden_size,
+            num_layers=1,
+            batch_first=True,
+        )
+        self.dropout = nn.Dropout(0.2)
+        self.fc = nn.Linear(hidden_size, 1)
+
+    def forward(self, x: torch.Tensor) -> torch.Tensor:
+        out, _ = self.lstm(x)
+        last_step = out[:, -1, :]
+        return self.fc(self.dropout(last_step)).squeeze(-1)
+
+
+def main() -> None:
+    if len(sys.argv) < 4:
+        print("Usage: python train_lstm.py <data.csv> <month_col> <target_col>")
+        sys.exit(1)
+
+    csv_path = sys.argv[1]
+    month_col = sys.argv[2]
+    target_col = sys.argv[3]
+
+    df = pd.read_csv(csv_path)
+    if month_col not in df.columns or target_col not in df.columns:
+        print(f"missing columns: {month_col} or {target_col}")
+        sys.exit(1)
+
+    df[month_col] = pd.to_numeric(df[month_col], errors="coerce")
+    df[target_col] = pd.to_numeric(df[target_col], errors="coerce")
+    df = df.dropna(subset=[month_col, target_col]).sort_values(month_col).reset_index(drop=True)
+
+    months = df[month_col].to_numpy(dtype=np.float64)
+    values = df[target_col].to_numpy(dtype=np.float64)
+
+    train_mask = months < 120.0
+    test_mask = months >= 120.0
+    if not np.any(train_mask) or not np.any(test_mask):
+        print(f"split produced empty set (train={np.sum(train_mask)}, test={np.sum(test_mask)})")
+        sys.exit(1)
+
+    # fit normalization strictly on training target values
+    train_vals = values[train_mask]
+    y_mean = float(np.mean(train_vals))
+    y_std = float(np.std(train_vals))
+    if y_std < 1e-8:
+        y_std = 1.0
+
+    x_train, y_train = build_sequences(months, values, y_mean, y_std, lambda m: m < 120.0)
+    x_test, y_test_scaled = build_sequences(months, values, y_mean, y_std, lambda m: m >= 120.0)
+    y_test = y_test_scaled * y_std + y_mean
+
+    if len(x_train) == 0 or len(x_test) == 0:
+        print("not enough sequence samples to train/evaluate")
+        sys.exit(1)
+
+    set_seed(42)
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+    ds = TensorDataset(torch.from_numpy(x_train), torch.from_numpy(y_train))
+    loader = DataLoader(ds, batch_size=BATCH_SIZE, shuffle=True)
+
+    model = GenderLSTM(input_size=x_train.shape[-1], hidden_size=HIDDEN_SIZE).to(device)
+    optimizer = torch.optim.Adam(model.parameters(), lr=LR, weight_decay=1e-4)
+    loss_fn = nn.MSELoss()
+
+    model.train()
+    for _ in range(EPOCHS):
+        for bx, by in loader:
+            bx = bx.to(device)
+            by = by.to(device)
+            optimizer.zero_grad()
+            pred = model(bx)
+            loss = loss_fn(pred, by)
+            loss.backward()
+            optimizer.step()
+
+    model.eval()
+    with torch.no_grad():
+        test_tensor = torch.from_numpy(x_test).to(device)
+        pred_scaled = model(test_tensor).cpu().numpy()
+        preds = pred_scaled * y_std + y_mean
+
+    mae = mean_absolute_error(y_test, preds)
+    rmse = root_mean_squared_error(y_test, preds)
+
+    print(
+        f"device={device} | target={target_col} | train seqs={len(x_train)} | test seqs={len(x_test)}"
+    )
+    print(f"LSTM -> MAE: {mae:.6f} | RMSE: {rmse:.6f}")
+
+
+if __name__ == "__main__":
+    main()

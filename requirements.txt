@@ -12,3 +12,7 @@ insightface
 deepface
 retina-face
 tf-keras
+scikit-learn
+statsmodels
+prophet
+xgboost
