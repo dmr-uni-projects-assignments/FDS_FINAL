@@ -1,0 +1,11 @@
+{
+  "model_type": "prophet",
+  "month_col": "month",
+  "target_col": "gender",
+  "base_date": "2015-01-01",
+  "days_per_month": 30.4375,
+  "split_threshold": 120.0,
+  "artifact": "prophet_model.json",
+  "mae": 0.08471403200750231,
+  "rmse": 0.1008445806963253
+}

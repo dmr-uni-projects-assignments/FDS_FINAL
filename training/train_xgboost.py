@@ -1,3 +1,5 @@
+import json
+import os
 import sys
 import warnings
 import numpy as np
@@ -52,13 +54,14 @@ def build_features(df: pd.DataFrame, month_col: str, target_col: str) -> pd.Data
 
 
 def main() -> None:
-    if len(sys.argv) < 4:
-        print("Usage: python train_xgboost.py <data.csv> <month_col> <target_col>")
+    if len(sys.argv) < 5:
+        print("Usage: python train_xgboost.py <data.csv> <month_col> <target_col> <config_dir>")
         sys.exit(1)
 
     csv_path = sys.argv[1]
     month_col = sys.argv[2]
     target_col = sys.argv[3]
+    config_dir = sys.argv[4]
 
     df = pd.read_csv(csv_path)
     if month_col not in df.columns or target_col not in df.columns:
@@ -96,8 +99,8 @@ def main() -> None:
     preds = model.predict(test_X)
     y_test = test_df["y"].to_numpy()
 
-    mae = mean_absolute_error(y_test, preds)
-    rmse = root_mean_squared_error(y_test, preds)
+    mae = float(mean_absolute_error(y_test, preds))
+    rmse = float(root_mean_squared_error(y_test, preds))
 
     print(
         f"target={target_col} | train rows={len(train_df)} "
@@ -105,6 +108,27 @@ def main() -> None:
         f"test rows={len(test_df)} (month {test_df['month_x'].min()}..{test_df['month_x'].max()})"
     )
     print(f"XGBoost -> MAE: {mae:.6f} | RMSE: {rmse:.6f}")
+
+    os.makedirs(config_dir, exist_ok=True)
+    model_path = os.path.join(config_dir, "xgb_model.json")
+    model.save_model(model_path)
+
+    cfg = {
+        "model_type": "xgboost",
+        "month_col": month_col,
+        "target_col": target_col,
+        "split_threshold": 120.0,
+        "feature_cols": FEATURE_COLS,
+        "history_m": [float(v) for v in df[month_col].tolist()],
+        "history_y": [float(v) for v in df[target_col].tolist()],
+        "artifact": "xgb_model.json",
+        "mae": mae,
+        "rmse": rmse,
+    }
+    cfg_path = os.path.join(config_dir, "config.json")
+    with open(cfg_path, "w", encoding="utf-8") as f:
+        json.dump(cfg, f, indent=2)
+    print(f"saved xgboost config -> {cfg_path}")
 
 
 if __name__ == "__main__":

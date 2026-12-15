@@ -1,8 +1,11 @@
+import json
+import os
 import sys
 import warnings
 import numpy as np
 import pandas as pd
 from prophet import Prophet
+from prophet.serialize import model_to_json
 from sklearn.metrics import mean_absolute_error, root_mean_squared_error
 
 warnings.filterwarnings("ignore")
@@ -17,13 +20,14 @@ def month_to_datetime(month_series: pd.Series) -> pd.Series:
 
 
 def main() -> None:
-    if len(sys.argv) < 4:
-        print("Usage: python train_prophet.py <data.csv> <month_col> <target_col>")
+    if len(sys.argv) < 5:
+        print("Usage: python train_prophet.py <data.csv> <month_col> <target_col> <config_dir>")
         sys.exit(1)
 
     csv_path = sys.argv[1]
     month_col = sys.argv[2]
     target_col = sys.argv[3]
+    config_dir = sys.argv[4]
 
     df = pd.read_csv(csv_path)
     if month_col not in df.columns or target_col not in df.columns:
@@ -63,8 +67,8 @@ def main() -> None:
     pred = forecast["yhat"].to_numpy()
     y_test = test_df[target_col].to_numpy()
 
-    mae = mean_absolute_error(y_test, pred)
-    rmse = root_mean_squared_error(y_test, pred)
+    mae = float(mean_absolute_error(y_test, pred))
+    rmse = float(root_mean_squared_error(y_test, pred))
 
     print(
         f"target={target_col} | train rows={len(train_df)} "
@@ -72,6 +76,27 @@ def main() -> None:
         f"test rows={len(test_df)} (month {test_df[month_col].min()}..{test_df[month_col].max()})"
     )
     print(f"Prophet -> MAE: {mae:.6f} | RMSE: {rmse:.6f}")
+
+    os.makedirs(config_dir, exist_ok=True)
+    model_path = os.path.join(config_dir, "prophet_model.json")
+    with open(model_path, "w", encoding="utf-8") as f:
+        f.write(model_to_json(model))
+
+    cfg = {
+        "model_type": "prophet",
+        "month_col": month_col,
+        "target_col": target_col,
+        "base_date": BASE_DATE.strftime("%Y-%m-%d"),
+        "days_per_month": DAYS_PER_MONTH,
+        "split_threshold": 120.0,
+        "artifact": "prophet_model.json",
+        "mae": mae,
+        "rmse": rmse,
+    }
+    cfg_path = os.path.join(config_dir, "config.json")
+    with open(cfg_path, "w", encoding="utf-8") as f:
+        json.dump(cfg, f, indent=2)
+    print(f"saved prophet config -> {cfg_path}")
 
 
 if __name__ == "__main__":

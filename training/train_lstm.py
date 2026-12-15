@@ -1,3 +1,4 @@
+import json
 import os
 import random
 import sys
@@ -85,13 +86,14 @@ class GenderLSTM(nn.Module):
 
 
 def main() -> None:
-    if len(sys.argv) < 4:
-        print("Usage: python train_lstm.py <data.csv> <month_col> <target_col>")
+    if len(sys.argv) < 5:
+        print("Usage: python train_lstm.py <data.csv> <month_col> <target_col> <config_dir>")
         sys.exit(1)
 
     csv_path = sys.argv[1]
     month_col = sys.argv[2]
     target_col = sys.argv[3]
+    config_dir = sys.argv[4]
 
     df = pd.read_csv(csv_path)
     if month_col not in df.columns or target_col not in df.columns:
@@ -153,13 +155,38 @@ def main() -> None:
         pred_scaled = model(test_tensor).cpu().numpy()
         preds = pred_scaled * y_std + y_mean
 
-    mae = mean_absolute_error(y_test, preds)
-    rmse = root_mean_squared_error(y_test, preds)
+    mae = float(mean_absolute_error(y_test, preds))
+    rmse = float(root_mean_squared_error(y_test, preds))
 
     print(
         f"device={device} | target={target_col} | train seqs={len(x_train)} | test seqs={len(x_test)}"
     )
     print(f"LSTM -> MAE: {mae:.6f} | RMSE: {rmse:.6f}")
+
+    os.makedirs(config_dir, exist_ok=True)
+    weights_path = os.path.join(config_dir, "lstm_weights.pt")
+    torch.save(model.state_dict(), weights_path)
+
+    cfg = {
+        "model_type": "lstm",
+        "month_col": month_col,
+        "target_col": target_col,
+        "split_threshold": 120.0,
+        "lookback": LOOKBACK,
+        "hidden_size": HIDDEN_SIZE,
+        "input_size": int(x_train.shape[-1]),
+        "y_mean": y_mean,
+        "y_std": y_std,
+        "history_m": [float(v) for v in months.tolist()],
+        "history_y": [float(v) for v in values.tolist()],
+        "artifact": "lstm_weights.pt",
+        "mae": mae,
+        "rmse": rmse,
+    }
+    cfg_path = os.path.join(config_dir, "config.json")
+    with open(cfg_path, "w", encoding="utf-8") as f:
+        json.dump(cfg, f, indent=2)
+    print(f"saved lstm config -> {cfg_path}")
 
 
 if __name__ == "__main__":
