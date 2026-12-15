@@ -1,0 +1,78 @@
+import sys
+import warnings
+import numpy as np
+import pandas as pd
+from prophet import Prophet
+from sklearn.metrics import mean_absolute_error, root_mean_squared_error
+
+warnings.filterwarnings("ignore")
+
+BASE_DATE = pd.Timestamp("2015-01-01")
+DAYS_PER_MONTH = 365.25 / 12.0
+
+
+def month_to_datetime(month_series: pd.Series) -> pd.Series:
+    # convert numeric month x-coordinate into continuous timestamps
+    return BASE_DATE + pd.to_timedelta(month_series.astype(float) * DAYS_PER_MONTH, unit="D")
+
+
+def main() -> None:
+    if len(sys.argv) < 4:
+        print("Usage: python train_prophet.py <data.csv> <month_col> <target_col>")
+        sys.exit(1)
+
+    csv_path = sys.argv[1]
+    month_col = sys.argv[2]
+    target_col = sys.argv[3]
+
+    df = pd.read_csv(csv_path)
+    if month_col not in df.columns or target_col not in df.columns:
+        print(f"missing columns: {month_col} or {target_col}")
+        sys.exit(1)
+
+    # treat month as numeric x-coordinate and sort chronologically
+    df[month_col] = pd.to_numeric(df[month_col], errors="coerce")
+    df[target_col] = pd.to_numeric(df[target_col], errors="coerce")
+    df = df.dropna(subset=[month_col, target_col]).sort_values(month_col).reset_index(drop=True)
+    df["ds"] = month_to_datetime(df[month_col])
+
+    train_df = df[df[month_col] < 120.0].copy()
+    test_df = df[df[month_col] >= 120.0].copy()
+
+    if train_df.empty or test_df.empty:
+        print(f"split produced empty set (train={len(train_df)}, test={len(test_df)})")
+        sys.exit(1)
+
+    p_train = pd.DataFrame({
+        "ds": train_df["ds"],
+        "y": train_df[target_col].astype(float),
+    })
+    p_test = pd.DataFrame({
+        "ds": test_df["ds"],
+    })
+
+    # weekly/daily off since data is monthly
+    model = Prophet(
+        yearly_seasonality=True,
+        weekly_seasonality=False,
+        daily_seasonality=False,
+    )
+    model.fit(p_train)
+
+    forecast = model.predict(p_test)
+    pred = forecast["yhat"].to_numpy()
+    y_test = test_df[target_col].to_numpy()
+
+    mae = mean_absolute_error(y_test, pred)
+    rmse = root_mean_squared_error(y_test, pred)
+
+    print(
+        f"target={target_col} | train rows={len(train_df)} "
+        f"(month {train_df[month_col].min()}..{train_df[month_col].max()}) | "
+        f"test rows={len(test_df)} (month {test_df[month_col].min()}..{test_df[month_col].max()})"
+    )
+    print(f"Prophet -> MAE: {mae:.6f} | RMSE: {rmse:.6f}")
+
+
+if __name__ == "__main__":
+    main()
