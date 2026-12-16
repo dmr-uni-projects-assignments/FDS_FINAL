@@ -1,0 +1,12 @@
+{
+  "model_type": "prophet",
+  "experiment_regime": "post_ai_month_gte_120",
+  "month_col": "month",
+  "target_col": "gender",
+  "base_date": "2015-01-01",
+  "days_per_month": 30.4375,
+  "exp_start_month": 120.0,
+  "artifact": "prophet_model.json",
+  "mae": 0.05182211730409111,
+  "rmse": 0.07250448848665289
+}
