@@ -1,12 +1,17 @@
 {
   "model_type": "prophet",
-  "experiment_regime": "post_ai_month_gte_120",
   "month_col": "month",
   "target_col": "gender",
   "base_date": "2015-01-01",
   "days_per_month": 30.4375,
-  "exp_start_month": 120.0,
+  "split_threshold": 120.0,
   "artifact": "prophet_model.json",
-  "mae": 0.05182211730409111,
-  "rmse": 0.07250448848665289
+  "mae": 0.08471403200750231,
+  "rmse": 0.1008445806963253,
+  "r": -0.14374477283006792,
+  "r2": -2.845836563164285,
+  "mape_pct": 31.287180902166757,
+  "dir_acc_pct": 39.130434782608695,
+  "max_err": 0.26780566203184564,
+  "bias": -0.08471403200750231
 }

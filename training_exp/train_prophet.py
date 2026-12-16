@@ -6,26 +6,67 @@ import numpy as np
 import pandas as pd
 from prophet import Prophet
 from prophet.serialize import model_to_json
-from sklearn.metrics import mean_absolute_error, root_mean_squared_error
+from sklearn.metrics import mean_absolute_error, r2_score, root_mean_squared_error
 
 warnings.filterwarnings("ignore")
 
 BASE_DATE = pd.Timestamp("2015-01-01")
 DAYS_PER_MONTH = 365.25 / 12.0
-EXP_START_MONTH = 120.0
-EXP_VAL_SPLIT = 138.0
 
 
 def month_to_datetime(month_series: pd.Series) -> pd.Series:
     return BASE_DATE + pd.to_timedelta(month_series.astype(float) * DAYS_PER_MONTH, unit="D")
 
 
+def compute_metrics(y_true: np.ndarray, y_pred: np.ndarray) -> dict[str, float]:
+    y_true = np.asarray(y_true, dtype=float)
+    y_pred = np.asarray(y_pred, dtype=float)
+    mae = float(mean_absolute_error(y_true, y_pred))
+    rmse = float(root_mean_squared_error(y_true, y_pred))
+    r2 = float(r2_score(y_true, y_pred)) if len(y_true) >= 2 else float("nan")
+
+    if len(y_true) >= 2 and np.std(y_true) > 1e-12 and np.std(y_pred) > 1e-12:
+        r = float(np.corrcoef(y_true, y_pred)[0, 1])
+    else:
+        r = 0.0
+
+    nonzero_mask = np.abs(y_true) > 1e-12
+    mape = (
+        float(np.mean(np.abs((y_true[nonzero_mask] - y_pred[nonzero_mask]) / y_true[nonzero_mask])) * 100.0)
+        if np.any(nonzero_mask)
+        else float("nan")
+    )
+
+    dir_acc = (
+        float(np.mean(np.sign(np.diff(y_true)) == np.sign(np.diff(y_pred))) * 100.0)
+        if len(y_true) >= 2
+        else float("nan")
+    )
+    max_err = float(np.max(np.abs(y_true - y_pred)))
+    bias = float(np.mean(y_pred - y_true))
+
+    return {
+        "mae": mae,
+        "rmse": rmse,
+        "r": r,
+        "r2": r2,
+        "mape_pct": mape,
+        "dir_acc_pct": dir_acc,
+        "max_err": max_err,
+        "bias": bias,
+    }
+
+
 def main() -> None:
     if len(sys.argv) < 5:
-        print("Usage: python train_exp_prophet.py <data.csv> <month_col> <target_col> <config_dir>")
+        print("Usage: python train_prophet.py <data.csv> <month_col> <target_col> <config_dir>")
         sys.exit(1)
 
-    csv_path, month_col, target_col, config_dir = sys.argv[1:5]
+    csv_path = sys.argv[1]
+    month_col = sys.argv[2]
+    target_col = sys.argv[3]
+    config_dir = sys.argv[4]
+
     df = pd.read_csv(csv_path)
     if month_col not in df.columns or target_col not in df.columns:
         print(f"missing columns: {month_col} or {target_col}")
@@ -33,67 +74,68 @@ def main() -> None:
 
     df[month_col] = pd.to_numeric(df[month_col], errors="coerce")
     df[target_col] = pd.to_numeric(df[target_col], errors="coerce")
-    exp_df = (
-        df[df[month_col] >= EXP_START_MONTH]
-        .dropna(subset=[month_col, target_col])
-        .sort_values(month_col)
-        .reset_index(drop=True)
-    )
+    df = df.dropna(subset=[month_col, target_col]).sort_values(month_col).reset_index(drop=True)
+    df["ds"] = month_to_datetime(df[month_col])
 
-    if len(exp_df) < 4:
-        print(f"not enough experimental rows (month >= {EXP_START_MONTH}): found {len(exp_df)}")
+    train_df = df[df[month_col] < 120.0].copy()
+    test_df = df[df[month_col] >= 120.0].copy()
+
+    if train_df.empty or test_df.empty:
+        print(f"split produced empty set (train={len(train_df)}, test={len(test_df)})")
         sys.exit(1)
 
-    exp_df["ds"] = month_to_datetime(exp_df[month_col])
+    p_train = pd.DataFrame({
+        "ds": train_df["ds"],
+        "y": train_df[target_col].astype(float),
+    })
+    p_test = pd.DataFrame({
+        "ds": test_df["ds"],
+    })
 
-    tr_sub = exp_df[exp_df[month_col] < EXP_VAL_SPLIT]
-    te_sub = exp_df[exp_df[month_col] >= EXP_VAL_SPLIT]
-
-    if len(tr_sub) >= 3 and len(te_sub) >= 1:
-        eval_model = Prophet(
-            yearly_seasonality=False,
-            weekly_seasonality=False,
-            daily_seasonality=False,
-            changepoint_prior_scale=0.1,
-        )
-        eval_model.fit(pd.DataFrame({"ds": tr_sub["ds"], "y": tr_sub[target_col].astype(float)}))
-        eval_pred = eval_model.predict(pd.DataFrame({"ds": te_sub["ds"]}))["yhat"].to_numpy()
-        y_te = te_sub[target_col].to_numpy(dtype=float)
-        mae = float(mean_absolute_error(y_te, eval_pred))
-        rmse = float(root_mean_squared_error(y_te, eval_pred))
-    else:
-        mae, rmse = 0.0, 0.0
-
-    full_model = Prophet(
-        yearly_seasonality=False,
+    model = Prophet(
+        yearly_seasonality=True,
         weekly_seasonality=False,
         daily_seasonality=False,
-        changepoint_prior_scale=0.1,
     )
-    full_model.fit(pd.DataFrame({"ds": exp_df["ds"], "y": exp_df[target_col].astype(float)}))
+    model.fit(p_train)
+
+    forecast = model.predict(p_test)
+    pred = forecast["yhat"].to_numpy()
+    y_test = test_df[target_col].to_numpy()
+
+    m = compute_metrics(y_test, pred)
+
+    print(
+        f"target={target_col} | train rows={len(train_df)} "
+        f"(month {train_df[month_col].min()}..{train_df[month_col].max()}) | "
+        f"test rows={len(test_df)} (month {test_df[month_col].min()}..{test_df[month_col].max()})"
+    )
+    print(
+        f"Prophet -> MAE: {m['mae']:.6f} | RMSE: {m['rmse']:.6f} | "
+        f"R: {m['r']:.6f} | R^2: {m['r2']:.6f} | "
+        f"MAPE: {m['mape_pct']:.2f}% | DirAcc: {m['dir_acc_pct']:.1f}% | "
+        f"MaxErr: {m['max_err']:.6f} | Bias: {m['bias']:+.6f}"
+    )
 
     os.makedirs(config_dir, exist_ok=True)
     model_path = os.path.join(config_dir, "prophet_model.json")
     with open(model_path, "w", encoding="utf-8") as f:
-        f.write(model_to_json(full_model))
+        f.write(model_to_json(model))
 
     cfg = {
         "model_type": "prophet",
-        "experiment_regime": "post_ai_month_gte_120",
         "month_col": month_col,
         "target_col": target_col,
         "base_date": BASE_DATE.strftime("%Y-%m-%d"),
         "days_per_month": DAYS_PER_MONTH,
-        "exp_start_month": EXP_START_MONTH,
+        "split_threshold": 120.0,
         "artifact": "prophet_model.json",
-        "mae": mae,
-        "rmse": rmse,
+        **m,
     }
     cfg_path = os.path.join(config_dir, "config.json")
     with open(cfg_path, "w", encoding="utf-8") as f:
         json.dump(cfg, f, indent=2)
-
-    print(f"[EXP PROPHET] target={target_col} | rows={len(exp_df)} | MAE={mae:.6f}, RMSE={rmse:.6f}")
+    print(f"saved prophet config -> {cfg_path}")
 
 
 if __name__ == "__main__":
